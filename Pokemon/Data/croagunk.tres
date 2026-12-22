@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dctc28kfo07oe"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_ugfb4"]
+
+[resource]
+script = ExtResource("1_ugfb4")
+id = 453
+name = "Croagunk"
+weight = 23.0
+height = 0.7
+catch_rate = 140.0
+abilities = Array[String](["ANTICIPATION", "DRYSKIN"])
+hidden_abilities = Array[String](["POISONTOUCH"])
+specie_category = "Toxic Mouth"
+pokedex_description = "Its cheeks hold poison sacs. It tries to catch foes off guard to jab them with toxic fingers."
+egg_groups = Array[String](["Humanlike"])
+generation = 4
+growth_rate = "Medium"
+base_exp = 60.0
+hatch_steps = 2560

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://c7kuq2jb4s7b7"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_muuno"]
+
+[resource]
+script = ExtResource("1_muuno")
+id = 720
+name = "Hoopa"
+weight = 9.0
+height = 0.5
+catch_rate = 3.0
+abilities = Array[String](["MAGICIAN"])
+specie_category = "Mischief"
+pokedex_description = "This troublemaker sends anything and everything to faraway places using its loop, which can warp space."
+egg_groups = Array[String](["Undiscovered"])
+generation = 6
+growth_rate = "Slow"
+base_exp = 300.0
+hatch_steps = 30720

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://br8nj3jg1t3w1"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_7nkrp"]
+
+[resource]
+script = ExtResource("1_7nkrp")
+id = 417
+name = "Pachirisu"
+weight = 3.9
+height = 0.4
+catch_rate = 200.0
+abilities = Array[String](["RUNAWAY", "PICKUP"])
+hidden_abilities = Array[String](["VOLTABSORB"])
+specie_category = "EleSquirrel"
+pokedex_description = "It makes fur balls that crackle with static electricity. It stores them with berries in tree holes."
+egg_groups = Array[String](["Field", "Fairy"])
+generation = 4
+growth_rate = "Medium"
+base_exp = 142.0
+hatch_steps = 2560

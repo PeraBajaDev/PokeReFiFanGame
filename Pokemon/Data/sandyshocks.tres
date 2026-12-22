@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dvnaj88tdks0g"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_6flw8"]
+
+[resource]
+script = ExtResource("1_6flw8")
+id = 989
+name = "Sandy Shocks"
+weight = 60.0
+height = 2.3
+catch_rate = 30.0
+abilities = Array[String](["PROTOSYNTHESIS"])
+specie_category = "Paradox"
+pokedex_description = "It slightly resembles a Magneton that lived for 10,000 years and was featured in an article in a paranormal magazine."
+egg_groups = Array[String](["Undiscovered"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 285.0
+hatch_steps = 12800

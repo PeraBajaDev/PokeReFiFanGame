@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bltpylktjddnr"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_jfjff"]
+
+[resource]
+script = ExtResource("1_jfjff")
+id = 716
+name = "Xerneas"
+weight = 215.0
+height = 3.0
+catch_rate = 45.0
+abilities = Array[String](["FAIRYAURA"])
+specie_category = "Life"
+pokedex_description = "Legends say it can share eternal life. It slept for a thousand years in the form of a tree before its revival."
+egg_groups = Array[String](["Undiscovered"])
+generation = 6
+growth_rate = "Slow"
+base_exp = 340.0
+hatch_steps = 30720

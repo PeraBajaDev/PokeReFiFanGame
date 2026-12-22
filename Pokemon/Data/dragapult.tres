@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dfw462qv4gefu"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_042vg"]
+
+[resource]
+script = ExtResource("1_042vg")
+id = 887
+name = "Dragapult"
+weight = 50.0
+height = 3.0
+catch_rate = 45.0
+abilities = Array[String](["CLEARBODY", "INFILTRATOR"])
+hidden_abilities = Array[String](["CURSEDBODY"])
+specie_category = "Stealth"
+pokedex_description = "When it isn't battling, it keeps Dreepy in the holes on its horns. Once a fight starts, it launches the Dreepy like supersonic missiles."
+egg_groups = Array[String](["Amorphous", "Dragon"])
+generation = 8
+growth_rate = "Slow"
+base_exp = 300.0
+hatch_steps = 10240

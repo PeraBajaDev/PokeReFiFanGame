@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cip40773cbrvf"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_cl8fq"]
+
+[resource]
+script = ExtResource("1_cl8fq")
+id = 302
+name = "Sableye"
+weight = 11.0
+height = 0.5
+catch_rate = 45.0
+abilities = Array[String](["KEENEYE", "STALL"])
+hidden_abilities = Array[String](["PRANKSTER"])
+specie_category = "Darkness"
+pokedex_description = "It digs branching holes in caves using its sharp claws in search of food--raw gems. A Sableye lurks in darkness and is seen only rarely."
+egg_groups = Array[String](["Humanlike"])
+generation = 3
+growth_rate = "Parabolic"
+base_exp = 133.0
+hatch_steps = 6400

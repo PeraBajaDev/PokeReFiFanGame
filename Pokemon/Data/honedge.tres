@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://b68ggy32wnjuc"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_o8h51"]
+
+[resource]
+script = ExtResource("1_o8h51")
+id = 679
+name = "Honedge"
+weight = 2.0
+height = 0.8
+catch_rate = 180.0
+abilities = Array[String](["NOGUARD"])
+specie_category = "Sword"
+pokedex_description = "Apparently this Pokémon is born when a departed spirit inhabits a sword. It attaches itself to people and drinks their life force."
+egg_groups = Array[String](["Mineral"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 65.0
+hatch_steps = 5120

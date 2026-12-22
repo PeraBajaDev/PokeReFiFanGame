@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://c3hbj7mknpymv"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_0h6l2"]
+
+[resource]
+script = ExtResource("1_0h6l2")
+id = 560
+name = "Scrafty"
+weight = 30.0
+height = 1.1
+catch_rate = 90.0
+abilities = Array[String](["SHEDSKIN", "MOXIE"])
+hidden_abilities = Array[String](["INTIMIDATE"])
+specie_category = "Hoodlum"
+pokedex_description = "It can smash concrete blocks with its kicking attacks. The one with the biggest crest is the group leader."
+egg_groups = Array[String](["Field", "Dragon"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 171.0
+hatch_steps = 3840

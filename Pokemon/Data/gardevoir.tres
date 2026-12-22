@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://gosuqblfwj1g"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_jh5nf"]
+
+[resource]
+script = ExtResource("1_jh5nf")
+id = 282
+name = "Gardevoir"
+weight = 48.4
+height = 1.6
+catch_rate = 45.0
+abilities = Array[String](["SYNCHRONIZE", "TRACE"])
+hidden_abilities = Array[String](["TELEPATHY"])
+specie_category = "Embrace"
+pokedex_description = "It apparently does not feel the pull of gravity because it supports itself with psychic power. It will give its life to protect its trainer."
+egg_groups = Array[String](["Humanlike", "Amorphous"])
+generation = 3
+growth_rate = "Slow"
+base_exp = 259.0
+hatch_steps = 5120

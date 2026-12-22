@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://ywmuismphiry"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_ksfqa"]
+
+[resource]
+script = ExtResource("1_ksfqa")
+id = 905
+name = "Enamorus"
+weight = 48.0
+height = 1.6
+catch_rate = 3.0
+abilities = Array[String](["CUTECHARM"])
+hidden_abilities = Array[String](["CONTRARY"])
+specie_category = "Love-Hate"
+pokedex_description = "When it flies to this land from across the sea, the bitter winter comes to an end. According to legend, this Pokémon's love gives rise to the budding of fresh life across Hisui."
+egg_groups = Array[String](["Undiscovered"])
+generation = 8
+growth_rate = "Slow"
+base_exp = 116.0
+hatch_steps = 30720

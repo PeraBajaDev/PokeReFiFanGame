@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://d3oqk3jdrrdtx"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_gaocy"]
+
+[resource]
+script = ExtResource("1_gaocy")
+id = 601
+name = "Klinklang"
+weight = 81.0
+height = 0.6
+catch_rate = 30.0
+abilities = Array[String](["PLUS", "MINUS"])
+hidden_abilities = Array[String](["CLEARBODY"])
+specie_category = "Gear"
+pokedex_description = "The gear with the red core is rotated at high speed for a rapid energy charge."
+egg_groups = Array[String](["Mineral"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 260.0
+hatch_steps = 5120

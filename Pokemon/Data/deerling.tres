@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bfic1vaf2cd2m"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_5uawk"]
+
+[resource]
+script = ExtResource("1_5uawk")
+id = 585
+name = "Deerling"
+weight = 19.5
+height = 0.6
+catch_rate = 190.0
+abilities = Array[String](["CHLOROPHYLL", "SAPSIPPER"])
+hidden_abilities = Array[String](["SERENEGRACE"])
+specie_category = "Season"
+pokedex_description = "The turning of the seasons changes the color and scent of this Pokémon's fur. People use it to mark the seasons."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 67.0
+hatch_steps = 5120

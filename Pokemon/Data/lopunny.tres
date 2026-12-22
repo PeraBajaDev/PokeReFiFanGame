@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cpovky6bw2ahv"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_p02im"]
+
+[resource]
+script = ExtResource("1_p02im")
+id = 428
+name = "Lopunny"
+weight = 33.3
+height = 1.2
+catch_rate = 60.0
+abilities = Array[String](["CUTECHARM", "KLUTZ"])
+hidden_abilities = Array[String](["LIMBER"])
+specie_category = "Rabbit"
+pokedex_description = "An extremely cautious Pokémon. It cloaks its body with its fluffy ear fur when it senses danger."
+egg_groups = Array[String](["Field", "Humanlike"])
+generation = 4
+growth_rate = "Medium"
+base_exp = 168.0
+hatch_steps = 5120

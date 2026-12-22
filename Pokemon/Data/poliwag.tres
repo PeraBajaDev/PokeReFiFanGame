@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://e2l8kvft031j"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_ucw53"]
+
+[resource]
+script = ExtResource("1_ucw53")
+id = 60
+name = "Poliwag"
+weight = 12.4
+height = 0.6
+catch_rate = 255.0
+abilities = Array[String](["WATERABSORB", "DAMP"])
+hidden_abilities = Array[String](["SWIFTSWIM"])
+specie_category = "Tadpole"
+pokedex_description = "It is possible to see this Pokémon's spiral innards right through its thin skin. However, the skin is also very flexible. Even sharp fangs bounce right off it."
+egg_groups = Array[String](["Water1"])
+generation = 1
+growth_rate = "Parabolic"
+base_exp = 60.0
+hatch_steps = 5120

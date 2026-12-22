@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cnbfnxhfgh3lk"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_omatg"]
+
+[resource]
+script = ExtResource("1_omatg")
+id = 765
+name = "Oranguru"
+weight = 76.0
+height = 1.5
+catch_rate = 45.0
+abilities = Array[String](["INNERFOCUS", "TELEPATHY"])
+hidden_abilities = Array[String](["SYMBIOSIS"])
+specie_category = "Sage"
+pokedex_description = "It normally spends its time meditating in the treetops. It throws Poké Balls and gives other Pokémon orders as it pleases."
+egg_groups = Array[String](["Field"])
+generation = 7
+growth_rate = "Slow"
+base_exp = 172.0
+hatch_steps = 5120

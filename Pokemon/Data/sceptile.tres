@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://6k6mu3xkj7cw"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_gjv2m"]
+
+[resource]
+script = ExtResource("1_gjv2m")
+id = 254
+name = "Sceptile"
+weight = 52.2
+height = 1.7
+catch_rate = 45.0
+abilities = Array[String](["OVERGROW"])
+hidden_abilities = Array[String](["UNBURDEN"])
+specie_category = "Forest"
+pokedex_description = "In the jungle, its power is without equal. This Pokémon carefully grows trees and plants. It regulates its body temperature by basking in sunlight."
+egg_groups = Array[String](["Monster", "Dragon"])
+generation = 3
+growth_rate = "Parabolic"
+base_exp = 265.0
+hatch_steps = 5120

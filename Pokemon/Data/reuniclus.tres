@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bcaq5n3mu8hjk"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_gprii"]
+
+[resource]
+script = ExtResource("1_gprii")
+id = 579
+name = "Reuniclus"
+weight = 20.1
+height = 1.0
+catch_rate = 50.0
+abilities = Array[String](["OVERCOAT", "MAGICGUARD"])
+hidden_abilities = Array[String](["REGENERATOR"])
+specie_category = "Multiplying"
+pokedex_description = "These remarkably intelligent Pokémon fight by controlling arms that can grip with rock-crushing power."
+egg_groups = Array[String](["Amorphous"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 245.0
+hatch_steps = 5120

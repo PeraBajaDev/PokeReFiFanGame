@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dbg602koxekja"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_tu7p1"]
+
+[resource]
+script = ExtResource("1_tu7p1")
+id = 736
+name = "Grubbin"
+weight = 4.4
+height = 0.4
+catch_rate = 255.0
+abilities = Array[String](["SWARM"])
+specie_category = "Larva"
+pokedex_description = "It spits a sticky thread to stop opponents in their tracks, and then it grabs them in its sharp, sturdy mandibles to take them down."
+egg_groups = Array[String](["Bug"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 60.0
+hatch_steps = 3840

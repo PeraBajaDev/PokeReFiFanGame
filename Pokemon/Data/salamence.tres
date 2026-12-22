@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cmysav4lp30lq"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_guscv"]
+
+[resource]
+script = ExtResource("1_guscv")
+id = 373
+name = "Salamence"
+weight = 102.6
+height = 1.5
+catch_rate = 45.0
+abilities = Array[String](["INTIMIDATE"])
+hidden_abilities = Array[String](["MOXIE"])
+specie_category = "Dragon"
+pokedex_description = "After many long years, its cellular structure underwent a sudden mutation to grow wings. When angered, it loses all thought and rampages out of control."
+egg_groups = Array[String](["Dragon"])
+generation = 3
+growth_rate = "Slow"
+base_exp = 300.0
+hatch_steps = 10240

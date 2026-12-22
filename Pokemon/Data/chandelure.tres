@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://7k2tctak4yn6"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_e1m62"]
+
+[resource]
+script = ExtResource("1_e1m62")
+id = 609
+name = "Chandelure"
+weight = 34.3
+height = 1.0
+catch_rate = 45.0
+abilities = Array[String](["FLASHFIRE", "FLAMEBODY"])
+hidden_abilities = Array[String](["INFILTRATOR"])
+specie_category = "Luring"
+pokedex_description = "Being consumed in Chandelure's flame burns up the spirit, leaving the body behind."
+egg_groups = Array[String](["Amorphous"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 260.0
+hatch_steps = 5120

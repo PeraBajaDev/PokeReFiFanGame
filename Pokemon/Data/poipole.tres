@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://divpnn65i83ls"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_tqvw6"]
+
+[resource]
+script = ExtResource("1_tqvw6")
+id = 803
+name = "Poipole"
+weight = 1.8
+height = 0.6
+catch_rate = 45.0
+abilities = Array[String](["BEASTBOOST"])
+specie_category = "Poison Pin"
+pokedex_description = "An Ultra Beast that lives in a different world, it cackles wildly as it sprays its opponents with poison from the needles on its head."
+egg_groups = Array[String](["Undiscovered"])
+generation = 7
+growth_rate = "Slow"
+base_exp = 210.0
+hatch_steps = 30720

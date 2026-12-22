@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cfve6b2ix5wkp"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_4rnqp"]
+
+[resource]
+script = ExtResource("1_4rnqp")
+id = 138
+name = "Omanyte"
+weight = 7.5
+height = 0.4
+catch_rate = 45.0
+abilities = Array[String](["SWIFTSWIM", "SHELLARMOR"])
+hidden_abilities = Array[String](["WEAKARMOR"])
+specie_category = "Spiral"
+pokedex_description = "One of the ancient and long-since-extinct Pokémon that have been regenerated from fossils by humans. If attacked, it withdraws into its hard shell."
+egg_groups = Array[String](["Water1", "Water3"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 71.0
+hatch_steps = 7680

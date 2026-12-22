@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bcurvimnvxhk2"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_5t1cv"]
+
+[resource]
+script = ExtResource("1_5t1cv")
+id = 149
+name = "Dragonite"
+weight = 210.0
+height = 2.2
+catch_rate = 45.0
+abilities = Array[String](["INNERFOCUS"])
+hidden_abilities = Array[String](["MULTISCALE"])
+specie_category = "Dragon"
+pokedex_description = "It can circle the globe in just 16 hours. It is a kindhearted Pokémon that leads lost and foundering ships in a storm to the safety of land."
+egg_groups = Array[String](["Water1", "Dragon"])
+generation = 1
+growth_rate = "Slow"
+base_exp = 300.0
+hatch_steps = 10240

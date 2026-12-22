@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://beo0f7s5bbdj"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_qse8l"]
+
+[resource]
+script = ExtResource("1_qse8l")
+id = 20
+name = "Raticate"
+weight = 18.5
+height = 0.7
+catch_rate = 127.0
+abilities = Array[String](["RUNAWAY", "GUTS"])
+hidden_abilities = Array[String](["HUSTLE"])
+specie_category = "Mouse"
+pokedex_description = "A Raticate's sturdy fangs grow steadily. To keep them ground down, it gnaws on rocks and logs. It may even chew on the walls of houses."
+egg_groups = Array[String](["Field"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 145.0
+hatch_steps = 3840

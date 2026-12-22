@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://ku2q2iqfmdpm"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_87lm2"]
+
+[resource]
+script = ExtResource("1_87lm2")
+id = 47
+name = "Parasect"
+weight = 29.5
+height = 1.0
+catch_rate = 75.0
+abilities = Array[String](["EFFECTSPORE", "DRYSKIN"])
+hidden_abilities = Array[String](["DAMP"])
+specie_category = "Mushroom"
+pokedex_description = "Parasect are known to infest the roots of large trees en masse and drain nutrients. When an infested tree dies, they move onto another tree all at once."
+egg_groups = Array[String](["Bug", "Grass"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 142.0
+hatch_steps = 5120

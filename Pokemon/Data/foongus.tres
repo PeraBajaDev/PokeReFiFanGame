@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://d0a8i8k2k6n7f"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_aada1"]
+
+[resource]
+script = ExtResource("1_aada1")
+id = 590
+name = "Foongus"
+weight = 1.0
+height = 0.2
+catch_rate = 190.0
+abilities = Array[String](["EFFECTSPORE"])
+hidden_abilities = Array[String](["REGENERATOR"])
+specie_category = "Mushroom"
+pokedex_description = "For some reason, this Pokémon resembles a Poké Ball. They release poison spores to repel those who try to catch them."
+egg_groups = Array[String](["Grass"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 59.0
+hatch_steps = 5120

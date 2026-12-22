@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://booyojtffa5eu"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_qc1yf"]
+
+[resource]
+script = ExtResource("1_qc1yf")
+id = 406
+name = "Budew"
+weight = 1.2
+height = 0.2
+catch_rate = 255.0
+abilities = Array[String](["NATURALCURE", "POISONPOINT"])
+hidden_abilities = Array[String](["LEAFGUARD"])
+specie_category = "Bud"
+pokedex_description = "Over the winter, it closes its bud and endures the cold. In spring, the bud opens and releases pollen."
+egg_groups = Array[String](["Undiscovered"])
+generation = 4
+growth_rate = "Parabolic"
+base_exp = 56.0
+hatch_steps = 5120

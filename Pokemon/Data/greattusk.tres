@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://du34d0xcb3afa"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_3j7qx"]
+
+[resource]
+script = ExtResource("1_3j7qx")
+id = 984
+name = "Great Tusk"
+weight = 320.0
+height = 2.2
+catch_rate = 30.0
+abilities = Array[String](["PROTOSYNTHESIS"])
+specie_category = "Paradox"
+pokedex_description = "Sightings of this Pokémon have occurred in recent years. The name Great Tusk was taken from a creature listed in a certain book."
+egg_groups = Array[String](["Undiscovered"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 285.0
+hatch_steps = 12800

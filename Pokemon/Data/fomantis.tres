@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://ct6fmk7ty0skh"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_ea55w"]
+
+[resource]
+script = ExtResource("1_ea55w")
+id = 753
+name = "Fomantis"
+weight = 1.5
+height = 0.3
+catch_rate = 190.0
+abilities = Array[String](["LEAFGUARD"])
+hidden_abilities = Array[String](["CONTRARY"])
+specie_category = "Sickle Grass"
+pokedex_description = "When the sun rises, Fomantis spreads its four leaves and bathes in the sunlight. The tip of its head has a pleasant aroma."
+egg_groups = Array[String](["Grass"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 50.0
+hatch_steps = 5120

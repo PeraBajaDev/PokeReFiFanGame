@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://nk32nkau1378"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_g188c"]
+
+[resource]
+script = ExtResource("1_g188c")
+id = 129
+name = "Magikarp"
+weight = 10.0
+height = 0.9
+catch_rate = 255.0
+abilities = Array[String](["SWIFTSWIM"])
+hidden_abilities = Array[String](["RATTLED"])
+specie_category = "Fish"
+pokedex_description = "Its swimming muscles are weak, so it is easily washed away by currents. In places where water pools, you can see many Magikarp deposited there by the flow."
+egg_groups = Array[String](["Water2", "Dragon"])
+generation = 1
+growth_rate = "Slow"
+base_exp = 40.0
+hatch_steps = 1280

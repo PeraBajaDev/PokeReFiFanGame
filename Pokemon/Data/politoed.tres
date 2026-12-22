@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://choha54ykh7cm"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_2q10t"]
+
+[resource]
+script = ExtResource("1_2q10t")
+id = 186
+name = "Politoed"
+weight = 33.9
+height = 1.1
+catch_rate = 45.0
+abilities = Array[String](["WATERABSORB", "DAMP"])
+hidden_abilities = Array[String](["DRIZZLE"])
+specie_category = "Frog"
+pokedex_description = "The curled hair on its head proves its status as a king. It is said that the longer and curlier the hair, the more respect it earns from its peers."
+egg_groups = Array[String](["Water1"])
+generation = 2
+growth_rate = "Parabolic"
+base_exp = 250.0
+hatch_steps = 5120

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bk6ivl35w1kpn"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_j3jmh"]
+
+[resource]
+script = ExtResource("1_j3jmh")
+id = 777
+name = "Togedemaru"
+weight = 3.3
+height = 0.3
+catch_rate = 180.0
+abilities = Array[String](["IRONBARBS", "LIGHTNINGROD"])
+hidden_abilities = Array[String](["STURDY"])
+specie_category = "Roly-Poly"
+pokedex_description = "The long hairs on its back act as lightning rods. The bolts of lightning it attracts are stored as energy in its electric sac."
+egg_groups = Array[String](["Field", "Fairy"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 152.0
+hatch_steps = 2560

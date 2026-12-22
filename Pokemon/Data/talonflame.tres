@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://b5cg7bjac0w1v"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_iho14"]
+
+[resource]
+script = ExtResource("1_iho14")
+id = 663
+name = "Talonflame"
+weight = 24.5
+height = 1.2
+catch_rate = 45.0
+abilities = Array[String](["FLAMEBODY"])
+hidden_abilities = Array[String](["GALEWINGS"])
+specie_category = "Scorching"
+pokedex_description = "In the fever of an exciting battle, it showers embers from the gaps between its feathers and takes to the air."
+egg_groups = Array[String](["Flying"])
+generation = 6
+growth_rate = "Parabolic"
+base_exp = 175.0
+hatch_steps = 3840

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://ci1d15i70l0js"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_coutq"]
+
+[resource]
+script = ExtResource("1_coutq")
+id = 587
+name = "Emolga"
+weight = 5.0
+height = 0.4
+catch_rate = 200.0
+abilities = Array[String](["STATIC"])
+hidden_abilities = Array[String](["MOTORDRIVE"])
+specie_category = "Sky Squirrel"
+pokedex_description = "They live on treetops and glide using the inside of a cape-like membrane while discharging electricity."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 150.0
+hatch_steps = 5120

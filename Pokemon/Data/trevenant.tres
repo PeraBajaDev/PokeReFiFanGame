@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://de0najtwty8hw"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_fik0s"]
+
+[resource]
+script = ExtResource("1_fik0s")
+id = 709
+name = "Trevenant"
+weight = 71.0
+height = 1.5
+catch_rate = 60.0
+abilities = Array[String](["NATURALCURE", "FRISK"])
+hidden_abilities = Array[String](["HARVEST"])
+specie_category = "Elder Tree"
+pokedex_description = "Through its roots, it exerts control over other trees. A deadly curse falls upon anyone cutting down trees in forests where Trevenant dwell."
+egg_groups = Array[String](["Grass", "Amorphous"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 166.0
+hatch_steps = 5120

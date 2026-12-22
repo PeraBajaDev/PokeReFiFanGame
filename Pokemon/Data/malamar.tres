@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://fyckq41uvrtn"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_cs4f7"]
+
+[resource]
+script = ExtResource("1_cs4f7")
+id = 687
+name = "Malamar"
+weight = 47.0
+height = 1.5
+catch_rate = 80.0
+abilities = Array[String](["CONTRARY", "SUCTIONCUPS"])
+hidden_abilities = Array[String](["INFILTRATOR"])
+specie_category = "Overturning"
+pokedex_description = "It lures prey close with hypnotic motions, then wraps its tentacles around it before finishing it off with digestive fluids."
+egg_groups = Array[String](["Water1", "Water2"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 169.0
+hatch_steps = 5120

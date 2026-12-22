@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://gdej2yc8g1gn"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_nmfwr"]
+
+[resource]
+script = ExtResource("1_nmfwr")
+id = 160
+name = "Feraligatr"
+weight = 88.8
+height = 2.3
+catch_rate = 45.0
+abilities = Array[String](["TORRENT"])
+hidden_abilities = Array[String](["SHEERFORCE"])
+specie_category = "Big Jaw"
+pokedex_description = "It opens its huge mouth to intimidate enemies. In battle, it runs using its thick and powerful hind legs to charge the foe with incredible speed."
+egg_groups = Array[String](["Monster", "Water1"])
+generation = 2
+growth_rate = "Parabolic"
+base_exp = 265.0
+hatch_steps = 5120

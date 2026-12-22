@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://d2w6mtrm5ifl7"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_ktgp2"]
+
+[resource]
+script = ExtResource("1_ktgp2")
+id = 465
+name = "Tangrowth"
+weight = 128.6
+height = 2.0
+catch_rate = 30.0
+abilities = Array[String](["CHLOROPHYLL", "LEAFGUARD"])
+hidden_abilities = Array[String](["REGENERATOR"])
+specie_category = "Vine"
+pokedex_description = "It ensnares prey by extending arms made of vines. Losing arms to predators does not trouble it."
+egg_groups = Array[String](["Grass"])
+generation = 4
+growth_rate = "Medium"
+base_exp = 187.0
+hatch_steps = 5120

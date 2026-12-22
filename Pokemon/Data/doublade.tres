@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cvm6cyq7r043o"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_p3jqk"]
+
+[resource]
+script = ExtResource("1_p3jqk")
+id = 680
+name = "Doublade"
+weight = 4.5
+height = 0.8
+catch_rate = 90.0
+abilities = Array[String](["NOGUARD"])
+specie_category = "Sword"
+pokedex_description = "The complex attack patterns of its two swords are unstoppable, even for an opponent greatly accomplished at swordplay."
+egg_groups = Array[String](["Mineral"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 157.0
+hatch_steps = 5120

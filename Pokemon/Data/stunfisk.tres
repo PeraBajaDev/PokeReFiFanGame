@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://br07m8jk3cci7"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_rmivs"]
+
+[resource]
+script = ExtResource("1_rmivs")
+id = 618
+name = "Stunfisk"
+weight = 11.0
+height = 0.7
+catch_rate = 75.0
+abilities = Array[String](["STATIC", "LIMBER"])
+hidden_abilities = Array[String](["SANDVEIL"])
+specie_category = "Trap"
+pokedex_description = "It conceals itself in the mud of the seashore. Then it waits. When prey touch it, it delivers a jolt of energy."
+egg_groups = Array[String](["Water1", "Amorphous"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 165.0
+hatch_steps = 5120

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://b10g03a1xulb"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_demme"]
+
+[resource]
+script = ExtResource("1_demme")
+id = 574
+name = "Gothita"
+weight = 5.8
+height = 0.4
+catch_rate = 200.0
+abilities = Array[String](["FRISK", "COMPETITIVE"])
+hidden_abilities = Array[String](["SHADOWTAG"])
+specie_category = "Fixation"
+pokedex_description = "They intently observe both Trainers and Pokémon. Apparently, they are looking at something that only Gothita can see."
+egg_groups = Array[String](["Humanlike"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 58.0
+hatch_steps = 5120

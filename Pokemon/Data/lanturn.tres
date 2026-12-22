@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://qqmeqt1rlylb"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_gx1o8"]
+
+[resource]
+script = ExtResource("1_gx1o8")
+id = 171
+name = "Lanturn"
+weight = 22.5
+height = 1.2
+catch_rate = 75.0
+abilities = Array[String](["VOLTABSORB", "ILLUMINATE"])
+hidden_abilities = Array[String](["WATERABSORB"])
+specie_category = "Light"
+pokedex_description = "The light-emitting orbs on its back are very bright. They are formed from a part of its dorsal fin. This Pokémon illuminates the inky darkness of deep seas."
+egg_groups = Array[String](["Water2"])
+generation = 2
+growth_rate = "Slow"
+base_exp = 161.0
+hatch_steps = 5120

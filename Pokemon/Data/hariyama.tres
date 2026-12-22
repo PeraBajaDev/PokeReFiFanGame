@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://d00406o5bh86o"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_row3c"]
+
+[resource]
+script = ExtResource("1_row3c")
+id = 297
+name = "Hariyama"
+weight = 253.8
+height = 2.3
+catch_rate = 200.0
+abilities = Array[String](["THICKFAT", "GUTS"])
+hidden_abilities = Array[String](["SHEERFORCE"])
+specie_category = "Arm Thrust"
+pokedex_description = "It has the habit of challenging others without hesitation to tests of strength. It's been known to stand on train tracks and stop trains using forearm thrusts."
+egg_groups = Array[String](["Humanlike"])
+generation = 3
+growth_rate = "Fluctuating"
+base_exp = 166.0
+hatch_steps = 5120

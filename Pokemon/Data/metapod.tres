@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bnn8bfoemnwno"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_8dse8"]
+
+[resource]
+script = ExtResource("1_8dse8")
+id = 11
+name = "Metapod"
+weight = 9.9
+height = 0.7
+catch_rate = 120.0
+abilities = Array[String](["SHEDSKIN"])
+specie_category = "Cocoon"
+pokedex_description = "Its shell is as hard as an iron slab. A Metapod does not move very much because it is preparing its soft innards for evolution inside the shell."
+egg_groups = Array[String](["Bug"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 72.0
+hatch_steps = 3840

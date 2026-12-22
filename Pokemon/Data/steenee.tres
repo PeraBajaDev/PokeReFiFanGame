@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bqki8ap3q43iu"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_wlf0v"]
+
+[resource]
+script = ExtResource("1_wlf0v")
+id = 762
+name = "Steenee"
+weight = 8.2
+height = 0.7
+catch_rate = 120.0
+abilities = Array[String](["LEAFGUARD", "OBLIVIOUS"])
+hidden_abilities = Array[String](["SWEETVEIL"])
+specie_category = "Fruit"
+pokedex_description = "It's protected by its hard sepals, so it plays with bird Pokémon without worry. They peck it relentlessly, but it doesn't care."
+egg_groups = Array[String](["Grass"])
+generation = 7
+growth_rate = "Parabolic"
+base_exp = 102.0
+hatch_steps = 5120

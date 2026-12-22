@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bw16u7sxnus8d"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_d8316"]
+
+[resource]
+script = ExtResource("1_d8316")
+id = 990
+name = "Iron Treads"
+weight = 240.0
+height = 0.9
+catch_rate = 30.0
+abilities = Array[String](["QUARKDRIVE"])
+specie_category = "Paradox"
+pokedex_description = "This Pokémon closely resembles a scientific weapon that a paranormal magazine claimed was sent to this planet by aliens."
+egg_groups = Array[String](["Undiscovered"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 285.0
+hatch_steps = 12800

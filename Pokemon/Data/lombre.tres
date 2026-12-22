@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bm7b5vsl8pe1s"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_1y8t2"]
+
+[resource]
+script = ExtResource("1_1y8t2")
+id = 271
+name = "Lombre"
+weight = 32.5
+height = 1.2
+catch_rate = 120.0
+abilities = Array[String](["SWIFTSWIM", "RAINDISH"])
+hidden_abilities = Array[String](["OWNTEMPO"])
+specie_category = "Jolly"
+pokedex_description = "In the evening, it takes great delight in popping out of rivers and startling people. It feeds on aquatic moss that grows on rocks in the riverbed."
+egg_groups = Array[String](["Water1", "Grass"])
+generation = 3
+growth_rate = "Parabolic"
+base_exp = 119.0
+hatch_steps = 3840

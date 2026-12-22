@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bkam8x7hmnn3q"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_t0njp"]
+
+[resource]
+script = ExtResource("1_t0njp")
+id = 725
+name = "Litten"
+weight = 4.3
+height = 0.4
+catch_rate = 45.0
+abilities = Array[String](["BLAZE"])
+hidden_abilities = Array[String](["INTIMIDATE"])
+specie_category = "Fire Cat"
+pokedex_description = "Its coat regrows twice a year. When the time comes, Litten sets its own body on fire and burns away the old fur."
+egg_groups = Array[String](["Field"])
+generation = 7
+growth_rate = "Parabolic"
+base_exp = 64.0
+hatch_steps = 3840

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://b0m27gy6mf0lx"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_ace4p"]
+
+[resource]
+script = ExtResource("1_ace4p")
+id = 383
+name = "Groudon"
+weight = 950.0
+height = 3.5
+catch_rate = 3.0
+abilities = Array[String](["DROUGHT"])
+specie_category = "Continent"
+pokedex_description = "Groudon has appeared in mythology as the creator of the land. It sleeps in magma underground and is said to make volcanoes erupt on awakening."
+egg_groups = Array[String](["Undiscovered"])
+generation = 3
+growth_rate = "Slow"
+base_exp = 335.0
+hatch_steps = 30720

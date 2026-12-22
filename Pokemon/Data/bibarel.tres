@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cr4m52ykdbta8"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_of68w"]
+
+[resource]
+script = ExtResource("1_of68w")
+id = 400
+name = "Bibarel"
+weight = 31.5
+height = 1.0
+catch_rate = 127.0
+abilities = Array[String](["SIMPLE", "UNAWARE"])
+hidden_abilities = Array[String](["MOODY"])
+specie_category = "Beaver"
+pokedex_description = "It makes its nest by damming streams with bark and mud. It is known as an industrious worker."
+egg_groups = Array[String](["Water1", "Field"])
+generation = 4
+growth_rate = "Medium"
+base_exp = 144.0
+hatch_steps = 3840

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dk27i621gdlph"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_8bge0"]
+
+[resource]
+script = ExtResource("1_8bge0")
+id = 329
+name = "Vibrava"
+weight = 15.3
+height = 1.1
+catch_rate = 120.0
+abilities = Array[String](["LEVITATE"])
+specie_category = "Vibration"
+pokedex_description = "It looses ultrasonic waves by rubbing its wings together. Since a Vibrava's wings are still in the process of growing, it can only fly short distances."
+egg_groups = Array[String](["Bug", "Dragon"])
+generation = 3
+growth_rate = "Parabolic"
+base_exp = 119.0
+hatch_steps = 5120

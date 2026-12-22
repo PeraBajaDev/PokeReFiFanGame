@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bkvaq2f2m0itf"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_5rtyr"]
+
+[resource]
+script = ExtResource("1_5rtyr")
+id = 627
+name = "Rufflet"
+weight = 10.5
+height = 0.5
+catch_rate = 190.0
+abilities = Array[String](["KEENEYE", "SHEERFORCE"])
+hidden_abilities = Array[String](["HUSTLE"])
+specie_category = "Eaglet"
+pokedex_description = "They will challenge anything, even strong opponents, without fear. Their frequent fights help them become stronger."
+egg_groups = Array[String](["Flying"])
+generation = 5
+growth_rate = "Slow"
+base_exp = 70.0
+hatch_steps = 5120

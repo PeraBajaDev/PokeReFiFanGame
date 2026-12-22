@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bs0usuqeofey2"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_coeke"]
+
+[resource]
+script = ExtResource("1_coeke")
+id = 438
+name = "Bonsly"
+weight = 15.0
+height = 0.5
+catch_rate = 255.0
+abilities = Array[String](["STURDY", "ROCKHEAD"])
+hidden_abilities = Array[String](["RATTLED"])
+specie_category = "Bonsai"
+pokedex_description = "It looks as if it is always crying. It is actually adjusting its body's fluid levels by eliminating excess."
+egg_groups = Array[String](["Undiscovered"])
+generation = 4
+growth_rate = "Medium"
+base_exp = 58.0
+hatch_steps = 5120

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://du8qmab2ketgg"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_njynf"]
+
+[resource]
+script = ExtResource("1_njynf")
+id = 300
+name = "Skitty"
+weight = 11.0
+height = 0.6
+catch_rate = 255.0
+abilities = Array[String](["CUTECHARM", "NORMALIZE"])
+hidden_abilities = Array[String](["WONDERSKIN"])
+specie_category = "Kitten"
+pokedex_description = "A Skitty's adorably cute behavior makes it highly popular. In battle, it makes its tail puff out. It threatens foes with a sharp growl."
+egg_groups = Array[String](["Field", "Fairy"])
+generation = 3
+growth_rate = "Fast"
+base_exp = 52.0
+hatch_steps = 3840

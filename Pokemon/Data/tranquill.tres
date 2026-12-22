@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://2vyvuviflhgq"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_ra3nl"]
+
+[resource]
+script = ExtResource("1_ra3nl")
+id = 520
+name = "Tranquill"
+weight = 15.0
+height = 0.6
+catch_rate = 120.0
+abilities = Array[String](["BIGPECKS", "SUPERLUCK"])
+hidden_abilities = Array[String](["RIVALRY"])
+specie_category = "Wild Pigeon"
+pokedex_description = "Many people believe that, deep in the forest where Tranquill live, there is a peaceful place where there is no war."
+egg_groups = Array[String](["Flying"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 125.0
+hatch_steps = 3840

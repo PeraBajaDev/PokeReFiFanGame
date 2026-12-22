@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://f23cklav2f8x"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_vgtsr"]
+
+[resource]
+script = ExtResource("1_vgtsr")
+id = 971
+name = "Greavard"
+weight = 35.0
+height = 0.6
+catch_rate = 120.0
+abilities = Array[String](["PICKUP"])
+hidden_abilities = Array[String](["FLUFFY"])
+specie_category = "Ghost Dog"
+pokedex_description = "This friendly Pokémon doesn't like being alone. Pay it even the slightest bit of attention, and it will follow you forever."
+egg_groups = Array[String](["Field"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 58.0
+hatch_steps = 5120

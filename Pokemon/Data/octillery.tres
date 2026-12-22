@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://c8g5r42ufelne"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_m5wjx"]
+
+[resource]
+script = ExtResource("1_m5wjx")
+id = 224
+name = "Octillery"
+weight = 28.5
+height = 0.9
+catch_rate = 75.0
+abilities = Array[String](["SUCTIONCUPS", "SNIPER"])
+hidden_abilities = Array[String](["MOODY"])
+specie_category = "Jet"
+pokedex_description = "It ensnares its foe with its suction- cupped tentacles before delivering the finishing blow. If the foe turns out to be too strong, it spews ink to escape."
+egg_groups = Array[String](["Water1", "Water2"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 168.0
+hatch_steps = 5120

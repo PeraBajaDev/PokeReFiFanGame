@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://ddr5a15sjwc38"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_5pmgc"]
+
+[resource]
+script = ExtResource("1_5pmgc")
+id = 82
+name = "Magneton"
+weight = 60.0
+height = 1.0
+catch_rate = 60.0
+abilities = Array[String](["MAGNETPULL", "STURDY"])
+hidden_abilities = Array[String](["ANALYTIC"])
+specie_category = "Magnet"
+pokedex_description = "It is actually three Magnemite linked by magnetism. It generates powerful radio waves that raise temperatures by 3.6 degrees F within a 3,300-foot radius."
+egg_groups = Array[String](["Mineral"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 163.0
+hatch_steps = 5120

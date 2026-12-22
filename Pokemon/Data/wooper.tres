@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bqudtugf77qum"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_xtr2w"]
+
+[resource]
+script = ExtResource("1_xtr2w")
+id = 194
+name = "Wooper"
+weight = 8.5
+height = 0.4
+catch_rate = 255.0
+abilities = Array[String](["DAMP", "WATERABSORB"])
+hidden_abilities = Array[String](["UNAWARE"])
+specie_category = "Water Fish"
+pokedex_description = "Wooper usually live in water but come out onto land seeking food occasionally. On land, they coat their bodies with a gooey, toxic film."
+egg_groups = Array[String](["Water1", "Field"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 42.0
+hatch_steps = 5120

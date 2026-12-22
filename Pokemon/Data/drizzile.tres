@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://b0es6xqyhngra"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_lnngv"]
+
+[resource]
+script = ExtResource("1_lnngv")
+id = 817
+name = "Drizzile"
+weight = 11.5
+height = 0.7
+catch_rate = 45.0
+abilities = Array[String](["TORRENT"])
+hidden_abilities = Array[String](["SNIPER"])
+specie_category = "Water Lizard"
+pokedex_description = "A clever combatant, this Pokémon battles using water balloons created with moisture secreted from its palms."
+egg_groups = Array[String](["Water1", "Field"])
+generation = 8
+growth_rate = "Parabolic"
+base_exp = 147.0
+hatch_steps = 5120

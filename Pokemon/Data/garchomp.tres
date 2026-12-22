@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://6tk3q2moye3t"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_2766f"]
+
+[resource]
+script = ExtResource("1_2766f")
+id = 445
+name = "Garchomp"
+weight = 95.0
+height = 1.9
+catch_rate = 45.0
+abilities = Array[String](["SANDVEIL"])
+hidden_abilities = Array[String](["ROUGHSKIN"])
+specie_category = "Mach"
+pokedex_description = "When it folds up its body and extends its wings, it looks like a jet plane. It flies at sonic speed."
+egg_groups = Array[String](["Monster", "Dragon"])
+generation = 4
+growth_rate = "Slow"
+base_exp = 300.0
+hatch_steps = 10240

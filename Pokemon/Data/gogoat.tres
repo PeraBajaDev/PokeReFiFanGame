@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://xqk5p0jnp07p"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_udfpc"]
+
+[resource]
+script = ExtResource("1_udfpc")
+id = 673
+name = "Gogoat"
+weight = 91.0
+height = 1.7
+catch_rate = 45.0
+abilities = Array[String](["SAPSIPPER"])
+hidden_abilities = Array[String](["GRASSPELT"])
+specie_category = "Mount"
+pokedex_description = "It can tell how its trainer is feeling by subtle shifts in the grip on its horns. This empathetic sense lets them run as if one being."
+egg_groups = Array[String](["Field"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 186.0
+hatch_steps = 5120

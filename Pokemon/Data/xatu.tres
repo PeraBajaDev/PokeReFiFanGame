@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cyw1x2gp1l1bn"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_m183j"]
+
+[resource]
+script = ExtResource("1_m183j")
+id = 178
+name = "Xatu"
+weight = 15.0
+height = 1.5
+catch_rate = 75.0
+abilities = Array[String](["SYNCHRONIZE", "EARLYBIRD"])
+hidden_abilities = Array[String](["MAGICBOUNCE"])
+specie_category = "Mystic"
+pokedex_description = "It has the enigmatic power of foreseeing the future. Some people in different lands have long believed that Xatu are emissaries from another world."
+egg_groups = Array[String](["Flying"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 165.0
+hatch_steps = 5120

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://b74qhnmhm5fiv"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_c2qbf"]
+
+[resource]
+script = ExtResource("1_c2qbf")
+id = 286
+name = "Breloom"
+weight = 39.2
+height = 1.2
+catch_rate = 90.0
+abilities = Array[String](["EFFECTSPORE", "POISONHEAL"])
+hidden_abilities = Array[String](["TECHNICIAN"])
+specie_category = "Mushroom"
+pokedex_description = "It scatters spores from holes in the cap on its head. It loves warm and humid climates. It feeds on trees and plants in fields and forests."
+egg_groups = Array[String](["Fairy", "Grass"])
+generation = 3
+growth_rate = "Fluctuating"
+base_exp = 161.0
+hatch_steps = 3840

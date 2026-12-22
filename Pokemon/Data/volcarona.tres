@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://1uo1po5v4h5e"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_m1wcc"]
+
+[resource]
+script = ExtResource("1_m1wcc")
+id = 637
+name = "Volcarona"
+weight = 46.0
+height = 1.6
+catch_rate = 15.0
+abilities = Array[String](["FLAMEBODY"])
+hidden_abilities = Array[String](["SWARM"])
+specie_category = "Sun"
+pokedex_description = "A sea of fire engulfs the surroundings of their battles, since they use their six wings to scatter their ember scales."
+egg_groups = Array[String](["Bug"])
+generation = 5
+growth_rate = "Slow"
+base_exp = 275.0
+hatch_steps = 10240

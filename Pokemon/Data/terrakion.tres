@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cbbg1no3fh7v"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_dog2x"]
+
+[resource]
+script = ExtResource("1_dog2x")
+id = 639
+name = "Terrakion"
+weight = 260.0
+height = 1.9
+catch_rate = 3.0
+abilities = Array[String](["JUSTIFIED"])
+specie_category = "Cavern"
+pokedex_description = "Its charge is strong enough to break through a giant castle wall in one blow. This Pokémon is spoken of in legends."
+egg_groups = Array[String](["Undiscovered"])
+generation = 5
+growth_rate = "Slow"
+base_exp = 290.0
+hatch_steps = 20480

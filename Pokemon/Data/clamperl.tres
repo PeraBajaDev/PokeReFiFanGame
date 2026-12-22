@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bhw1f0bmr2rgq"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_8rt8q"]
+
+[resource]
+script = ExtResource("1_8rt8q")
+id = 366
+name = "Clamperl"
+weight = 52.5
+height = 0.4
+catch_rate = 255.0
+abilities = Array[String](["SHELLARMOR"])
+hidden_abilities = Array[String](["RATTLED"])
+specie_category = "Bivalve"
+pokedex_description = "A Clamperl slams its shell closed on prey to prevent escape. The pearl it creates upon evolution is said to be infused with a mysterious energy."
+egg_groups = Array[String](["Water1"])
+generation = 3
+growth_rate = "Erratic"
+base_exp = 69.0
+hatch_steps = 5120

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://fsatstw8ead0"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_sxeqb"]
+
+[resource]
+script = ExtResource("1_sxeqb")
+id = 228
+name = "Houndour"
+weight = 10.8
+height = 0.6
+catch_rate = 120.0
+abilities = Array[String](["EARLYBIRD", "FLASHFIRE"])
+hidden_abilities = Array[String](["UNNERVE"])
+specie_category = "Dark"
+pokedex_description = "Houndour communicate with each other using a variety of cries to corner their prey. This Pokémon's remarkable teamwork is simply unparalleled."
+egg_groups = Array[String](["Field"])
+generation = 2
+growth_rate = "Slow"
+base_exp = 66.0
+hatch_steps = 5120

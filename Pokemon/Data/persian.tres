@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bs5x8qyt4f56n"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_wm4xl"]
+
+[resource]
+script = ExtResource("1_wm4xl")
+id = 53
+name = "Persian"
+weight = 32.0
+height = 1.0
+catch_rate = 90.0
+abilities = Array[String](["LIMBER", "TECHNICIAN"])
+hidden_abilities = Array[String](["UNNERVE"])
+specie_category = "Classy Cat"
+pokedex_description = "A Persian's six bold whiskers sense air movements to determine what is in its vicinity. It becomes docile if grabbed by the whiskers."
+egg_groups = Array[String](["Field"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 154.0
+hatch_steps = 5120

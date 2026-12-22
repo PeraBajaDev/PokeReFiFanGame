@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bod11jbba38u8"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_qchaw"]
+
+[resource]
+script = ExtResource("1_qchaw")
+id = 769
+name = "Sandygast"
+weight = 70.0
+height = 0.5
+catch_rate = 140.0
+abilities = Array[String](["WATERCOMPACTION"])
+hidden_abilities = Array[String](["SANDVEIL"])
+specie_category = "Sand Heap"
+pokedex_description = "It likes the shovel on its head, so Sandygast will get serious and fight any children who come to take it back."
+egg_groups = Array[String](["Amorphous"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 64.0
+hatch_steps = 3840

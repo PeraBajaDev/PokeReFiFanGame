@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://beliyx4j5k4a1"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_i1r5d"]
+
+[resource]
+script = ExtResource("1_i1r5d")
+id = 439
+name = "Mime Jr."
+weight = 13.0
+height = 0.6
+catch_rate = 145.0
+abilities = Array[String](["SOUNDPROOF", "FILTER"])
+hidden_abilities = Array[String](["TECHNICIAN"])
+specie_category = "Mime"
+pokedex_description = "It habitually mimics foes. Once mimicked, the foe cannot take its eyes off this Pokémon."
+egg_groups = Array[String](["Undiscovered"])
+generation = 4
+growth_rate = "Medium"
+base_exp = 62.0
+hatch_steps = 6400

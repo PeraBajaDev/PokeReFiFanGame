@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://do5f812g6cssu"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_o4bdd"]
+
+[resource]
+script = ExtResource("1_o4bdd")
+id = 114
+name = "Tangela"
+weight = 35.0
+height = 1.0
+catch_rate = 45.0
+abilities = Array[String](["CHLOROPHYLL", "LEAFGUARD"])
+hidden_abilities = Array[String](["REGENERATOR"])
+specie_category = "Vine"
+pokedex_description = "Its vines snap off easily and painlessly if they are grabbed, allowing it to make a quick getaway. The lost vines are replaced by new growth the very next day."
+egg_groups = Array[String](["Grass"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 87.0
+hatch_steps = 5120

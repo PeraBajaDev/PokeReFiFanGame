@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://2v83nfhe6ww5"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_0x5og"]
+
+[resource]
+script = ExtResource("1_0x5og")
+id = 864
+name = "Cursola"
+weight = 0.4
+height = 1.0
+catch_rate = 30.0
+abilities = Array[String](["WEAKARMOR"])
+hidden_abilities = Array[String](["PERISHBODY"])
+specie_category = "Coral"
+pokedex_description = "Its shell is overflowing with its heightened otherworldly energy. The ectoplasm serves as protection for this Pokémon's core spirit."
+egg_groups = Array[String](["Water1", "Water3"])
+generation = 8
+growth_rate = "Fast"
+base_exp = 179.0
+hatch_steps = 5120

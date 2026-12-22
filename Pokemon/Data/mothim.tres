@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cj5v0iyvll64b"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_70kq7"]
+
+[resource]
+script = ExtResource("1_70kq7")
+id = 414
+name = "Mothim"
+weight = 23.3
+height = 0.9
+catch_rate = 45.0
+abilities = Array[String](["SWARM"])
+hidden_abilities = Array[String](["TINTEDLENS"])
+specie_category = "Moth"
+pokedex_description = "It loves the honey of flowers and steals honey collected by Combee."
+egg_groups = Array[String](["Bug"])
+generation = 4
+growth_rate = "Medium"
+base_exp = 148.0
+hatch_steps = 3840

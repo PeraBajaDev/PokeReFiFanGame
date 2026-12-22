@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cd1c6kvm04qjr"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_4adjh"]
+
+[resource]
+script = ExtResource("1_4adjh")
+id = 515
+name = "Panpour"
+weight = 13.5
+height = 0.6
+catch_rate = 190.0
+abilities = Array[String](["GLUTTONY"])
+hidden_abilities = Array[String](["TORRENT"])
+specie_category = "Spray"
+pokedex_description = "It does not thrive in dry environments. It keeps itself damp by shooting water stored in its head tuft from its tail."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 63.0
+hatch_steps = 5120

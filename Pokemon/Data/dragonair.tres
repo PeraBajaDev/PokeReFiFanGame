@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://qbc50vbfe84f"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_lotpv"]
+
+[resource]
+script = ExtResource("1_lotpv")
+id = 148
+name = "Dragonair"
+weight = 16.5
+height = 4.0
+catch_rate = 45.0
+abilities = Array[String](["SHEDSKIN"])
+hidden_abilities = Array[String](["MARVELSCALE"])
+specie_category = "Dragon"
+pokedex_description = "A Dragonair stores an enormous amount of energy inside its body. It is said to alter the weather around it by loosing energy from the crystals on its neck and tail."
+egg_groups = Array[String](["Water1", "Dragon"])
+generation = 1
+growth_rate = "Slow"
+base_exp = 147.0
+hatch_steps = 10240

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cat5kx2lbmnml"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_raip4"]
+
+[resource]
+script = ExtResource("1_raip4")
+id = 109
+name = "Koffing"
+weight = 1.0
+height = 0.6
+catch_rate = 190.0
+abilities = Array[String](["LEVITATE", "NEUTRALIZINGGAS"])
+hidden_abilities = Array[String](["STENCH"])
+specie_category = "Poison Gas"
+pokedex_description = "Getting up close to a Koffing will give you a chance to observe, through its thin skin, the toxic gases swirling inside. It blows up at the slightest stimulation."
+egg_groups = Array[String](["Amorphous"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 68.0
+hatch_steps = 5120

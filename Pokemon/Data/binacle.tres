@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://babnkd3dlyrag"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_tm7ne"]
+
+[resource]
+script = ExtResource("1_tm7ne")
+id = 688
+name = "Binacle"
+weight = 31.0
+height = 0.5
+catch_rate = 120.0
+abilities = Array[String](["TOUGHCLAWS", "SNIPER"])
+hidden_abilities = Array[String](["PICKPOCKET"])
+specie_category = "Two-Handed"
+pokedex_description = "They stretch and then contract, yanking their rocks along with them in bold hops. They eat seaweed that washes up on the shoreline."
+egg_groups = Array[String](["Water3"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 61.0
+hatch_steps = 5120

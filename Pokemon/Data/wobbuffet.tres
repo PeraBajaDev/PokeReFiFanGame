@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cdj1rxjo4f581"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_7qu04"]
+
+[resource]
+script = ExtResource("1_7qu04")
+id = 202
+name = "Wobbuffet"
+weight = 28.5
+height = 1.3
+catch_rate = 45.0
+abilities = Array[String](["SHADOWTAG"])
+hidden_abilities = Array[String](["TELEPATHY"])
+specie_category = "Patient"
+pokedex_description = "Usually docile, a Wobbuffet strikes back ferociously if its black tail is attacked. It makes its lair in caves where it waits for nightfall."
+egg_groups = Array[String](["Amorphous"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 142.0
+hatch_steps = 5120

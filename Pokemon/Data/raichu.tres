@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dw3i7x5rmlcgt"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_hw3sp"]
+
+[resource]
+script = ExtResource("1_hw3sp")
+id = 26
+name = "Raichu"
+weight = 30.0
+height = 0.8
+catch_rate = 75.0
+abilities = Array[String](["STATIC"])
+hidden_abilities = Array[String](["LIGHTNINGROD"])
+specie_category = "Mouse"
+pokedex_description = "If it stores too much electricity, its behavior turns aggressive. To avoid this, it occasionally discharges excess energy and calms itself down."
+egg_groups = Array[String](["Field", "Fairy"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 243.0
+hatch_steps = 2560

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://d2u7snail73sa"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_qi3ec"]
+
+[resource]
+script = ExtResource("1_qi3ec")
+id = 566
+name = "Archen"
+weight = 9.5
+height = 0.5
+catch_rate = 45.0
+abilities = Array[String](["DEFEATIST"])
+specie_category = "First Bird"
+pokedex_description = "Revived from a fossil, this Pokémon is thought to be the ancestor of all bird Pokémon."
+egg_groups = Array[String](["Flying", "Water3"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 71.0
+hatch_steps = 7680

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://0yduddynfjhk"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_yqypy"]
+
+[resource]
+script = ExtResource("1_yqypy")
+id = 729
+name = "Brionne"
+weight = 17.5
+height = 0.6
+catch_rate = 45.0
+abilities = Array[String](["TORRENT"])
+hidden_abilities = Array[String](["LIQUIDVOICE"])
+specie_category = "Pop Star"
+pokedex_description = "It gets excited when it sees a dance it doesn't know. This hard worker practices diligently until it can learn that dance."
+egg_groups = Array[String](["Water1", "Field"])
+generation = 7
+growth_rate = "Parabolic"
+base_exp = 147.0
+hatch_steps = 3840

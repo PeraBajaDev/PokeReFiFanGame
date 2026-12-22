@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://kw5vm2q5h3tg"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_nc3yk"]
+
+[resource]
+script = ExtResource("1_nc3yk")
+id = 321
+name = "Wailord"
+weight = 398.0
+height = 14.5
+catch_rate = 60.0
+abilities = Array[String](["WATERVEIL", "OBLIVIOUS"])
+hidden_abilities = Array[String](["PRESSURE"])
+specie_category = "Float Whale"
+pokedex_description = "It breathes through nostrils that it raises above the sea. By inhaling to its maximum capacity, a Wailord can dive close to 10,000 feet beneath the waves."
+egg_groups = Array[String](["Field", "Water2"])
+generation = 3
+growth_rate = "Fluctuating"
+base_exp = 175.0
+hatch_steps = 10240

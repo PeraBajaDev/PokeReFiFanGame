@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://d30j1cuppb4hq"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_c3qbb"]
+
+[resource]
+script = ExtResource("1_c3qbb")
+id = 347
+name = "Anorith"
+weight = 12.5
+height = 0.7
+catch_rate = 45.0
+abilities = Array[String](["BATTLEARMOR"])
+hidden_abilities = Array[String](["SWIFTSWIM"])
+specie_category = "Old Shrimp"
+pokedex_description = "It was resurrected from a fossil using the power of science. It swims by undulating the wings at its sides. They were feet that adapted to life in the sea."
+egg_groups = Array[String](["Water3"])
+generation = 3
+growth_rate = "Erratic"
+base_exp = 71.0
+hatch_steps = 7680

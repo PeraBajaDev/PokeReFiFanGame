@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dpdrhiichinqi"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_pwdvg"]
+
+[resource]
+script = ExtResource("1_pwdvg")
+id = 894
+name = "Regieleki"
+weight = 145.0
+height = 1.2
+catch_rate = 3.0
+abilities = Array[String](["TRANSISTOR"])
+specie_category = "Electron"
+pokedex_description = "This Pokémon is a cluster of electrical energy. It's said that removing the rings on Regieleki's body will unleash the Pokémon's latent power."
+egg_groups = Array[String](["Undiscovered"])
+generation = 8
+growth_rate = "Slow"
+base_exp = 290.0
+hatch_steps = 30720

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://mjmyfydyonas"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_co7lo"]
+
+[resource]
+script = ExtResource("1_co7lo")
+id = 711
+name = "Gourgeist"
+weight = 9.5
+height = 0.7
+catch_rate = 60.0
+abilities = Array[String](["PICKUP", "FRISK"])
+specie_category = "Pumpkin"
+pokedex_description = "Small Gourgeist pretend to be children to fool adults. Anyone who falls for the act gets carried away to the hereafter."
+egg_groups = Array[String](["Amorphous"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 173.0
+hatch_steps = 5120

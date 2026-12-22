@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bm5xnnmnu28a6"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_ji17b"]
+
+[resource]
+script = ExtResource("1_ji17b")
+id = 859
+name = "Impidimp"
+weight = 5.5
+height = 0.4
+catch_rate = 255.0
+abilities = Array[String](["PRANKSTER", "FRISK"])
+hidden_abilities = Array[String](["PICKPOCKET"])
+specie_category = "Wily"
+pokedex_description = "Through its nose, it sucks in the emanations produced by people and Pokémon when they feel annoyed. It thrives off this negative energy."
+egg_groups = Array[String](["Fairy", "Humanlike"])
+generation = 8
+growth_rate = "Medium"
+base_exp = 53.0
+hatch_steps = 5120

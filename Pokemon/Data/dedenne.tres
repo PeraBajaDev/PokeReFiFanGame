@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bg1p06xscj8iv"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_h346k"]
+
+[resource]
+script = ExtResource("1_h346k")
+id = 702
+name = "Dedenne"
+weight = 2.2
+height = 0.2
+catch_rate = 180.0
+abilities = Array[String](["CHEEKPOUCH", "PICKUP"])
+hidden_abilities = Array[String](["PLUS"])
+specie_category = "Antenna"
+pokedex_description = "Its whiskers serve as antennas. By sending and receiving electrical waves, it can communicate with others over vast distances."
+egg_groups = Array[String](["Field", "Fairy"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 151.0
+hatch_steps = 5120

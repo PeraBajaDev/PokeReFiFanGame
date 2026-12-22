@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bk83sr4wlpe82"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_gk5kq"]
+
+[resource]
+script = ExtResource("1_gk5kq")
+id = 568
+name = "Trubbish"
+weight = 31.0
+height = 0.6
+catch_rate = 190.0
+abilities = Array[String](["STENCH", "STICKYHOLD"])
+hidden_abilities = Array[String](["AFTERMATH"])
+specie_category = "Trash Bag"
+pokedex_description = "The combination of garbage bags and industrial waste caused the chemical reaction that crated this Pokémon."
+egg_groups = Array[String](["Mineral"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 66.0
+hatch_steps = 5120

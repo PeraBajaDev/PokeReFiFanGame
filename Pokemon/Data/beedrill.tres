@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cirqa3dklm0vc"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_s2474"]
+
+[resource]
+script = ExtResource("1_s2474")
+id = 15
+name = "Beedrill"
+weight = 29.5
+height = 1.0
+catch_rate = 45.0
+abilities = Array[String](["SWARM"])
+hidden_abilities = Array[String](["SNIPER"])
+specie_category = "Poison Bee"
+pokedex_description = "A Beedrill is extremely territorial. For safety reasons, no one should ever approach its nest. If angered, they will attack in a swarm."
+egg_groups = Array[String](["Bug"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 198.0
+hatch_steps = 3840

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://s2abug4cokdy"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_aua1m"]
+
+[resource]
+script = ExtResource("1_aua1m")
+id = 492
+name = "Shaymin"
+weight = 2.1
+height = 0.2
+catch_rate = 45.0
+abilities = Array[String](["NATURALCURE"])
+specie_category = "Gratitude"
+pokedex_description = "It lives in flower patches and avoids detection by curling up to look like a flowering plant."
+egg_groups = Array[String](["Undiscovered"])
+generation = 4
+growth_rate = "Parabolic"
+base_exp = 300.0
+hatch_steps = 30720

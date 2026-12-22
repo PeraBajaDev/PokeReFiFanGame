@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://b0ksjc0otm78q"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_ge8gq"]
+
+[resource]
+script = ExtResource("1_ge8gq")
+id = 754
+name = "Lurantis"
+weight = 18.5
+height = 0.9
+catch_rate = 75.0
+abilities = Array[String](["LEAFGUARD"])
+hidden_abilities = Array[String](["CONTRARY"])
+specie_category = "Bloom Sickle"
+pokedex_description = "It requires a lot of effort to maintain Lurantis's vivid coloring, but some collectors enjoy this work and treat it as their hobby."
+egg_groups = Array[String](["Grass"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 168.0
+hatch_steps = 5120

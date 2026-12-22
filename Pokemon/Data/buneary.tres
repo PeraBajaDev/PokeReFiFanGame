@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bm3clkv10o22e"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_hgs1l"]
+
+[resource]
+script = ExtResource("1_hgs1l")
+id = 427
+name = "Buneary"
+weight = 5.5
+height = 0.4
+catch_rate = 190.0
+abilities = Array[String](["RUNAWAY", "KLUTZ"])
+hidden_abilities = Array[String](["LIMBER"])
+specie_category = "Rabbit"
+pokedex_description = "It slams foes by sharply uncoiling its rolled ears. It stings enough to make a grown-up cry in pain."
+egg_groups = Array[String](["Field", "Humanlike"])
+generation = 4
+growth_rate = "Medium"
+base_exp = 70.0
+hatch_steps = 5120

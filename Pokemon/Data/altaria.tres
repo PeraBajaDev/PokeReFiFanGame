@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dt4buykq0iu74"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_3i8uf"]
+
+[resource]
+script = ExtResource("1_3i8uf")
+id = 334
+name = "Altaria"
+weight = 20.6
+height = 1.1
+catch_rate = 45.0
+abilities = Array[String](["NATURALCURE"])
+hidden_abilities = Array[String](["CLOUDNINE"])
+specie_category = "Humming"
+pokedex_description = "It hums in a beautiful soprano voice. It flies among white clouds in the blue sky. It launches intensely hot fireballs from its mouth."
+egg_groups = Array[String](["Flying", "Dragon"])
+generation = 3
+growth_rate = "Erratic"
+base_exp = 172.0
+hatch_steps = 5120

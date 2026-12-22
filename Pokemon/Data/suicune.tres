@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dd3xm7nt2gvvq"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_8qi67"]
+
+[resource]
+script = ExtResource("1_8qi67")
+id = 245
+name = "Suicune"
+weight = 187.0
+height = 2.0
+catch_rate = 3.0
+abilities = Array[String](["PRESSURE"])
+hidden_abilities = Array[String](["INNERFOCUS"])
+specie_category = "Aurora"
+pokedex_description = "Suicune embodies the compassion of a pure spring of water. It runs across the land with gliding elegance. It has the power to purify dirty water."
+egg_groups = Array[String](["Undiscovered"])
+generation = 2
+growth_rate = "Slow"
+base_exp = 290.0
+hatch_steps = 20480

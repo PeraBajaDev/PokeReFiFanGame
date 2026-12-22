@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://tjm4q27a36c"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_4ca7y"]
+
+[resource]
+script = ExtResource("1_4ca7y")
+id = 369
+name = "Relicanth"
+weight = 23.4
+height = 1.0
+catch_rate = 25.0
+abilities = Array[String](["SWIFTSWIM", "ROCKHEAD"])
+hidden_abilities = Array[String](["STURDY"])
+specie_category = "Longevity"
+pokedex_description = "A Pokémon that was once believed to be extinct. The species has not changed its form for 100 million years. It walks on the seafloor using its pectoral fins."
+egg_groups = Array[String](["Water1", "Water2"])
+generation = 3
+growth_rate = "Slow"
+base_exp = 170.0
+hatch_steps = 10240

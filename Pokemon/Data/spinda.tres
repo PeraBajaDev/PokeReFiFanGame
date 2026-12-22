@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://whciivd2k28x"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_tvwkv"]
+
+[resource]
+script = ExtResource("1_tvwkv")
+id = 327
+name = "Spinda"
+weight = 5.0
+height = 1.1
+catch_rate = 255.0
+abilities = Array[String](["OWNTEMPO", "TANGLEDFEET"])
+hidden_abilities = Array[String](["CONTRARY"])
+specie_category = "Spot Panda"
+pokedex_description = "It is distinguished by a pattern of spots that is always different. Its unsteady, tottering walk has the effect of fouling its foe's aim."
+egg_groups = Array[String](["Field", "Humanlike"])
+generation = 3
+growth_rate = "Fast"
+base_exp = 126.0
+hatch_steps = 3840

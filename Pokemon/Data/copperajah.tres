@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://c0xp827npv23c"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_gph50"]
+
+[resource]
+script = ExtResource("1_gph50")
+id = 879
+name = "Copperajah"
+weight = 650.0
+height = 3.0
+catch_rate = 90.0
+abilities = Array[String](["SHEERFORCE"])
+hidden_abilities = Array[String](["HEAVYMETAL"])
+specie_category = "Copperderm"
+pokedex_description = "These Pokémon live in herds. Their trunks have incredible grip strength, strong enough to crush giant rocks into powder."
+egg_groups = Array[String](["Field", "Mineral"])
+generation = 8
+growth_rate = "Medium"
+base_exp = 175.0
+hatch_steps = 6400

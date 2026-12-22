@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://c3j3ksvffrl0h"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_qdnvk"]
+
+[resource]
+script = ExtResource("1_qdnvk")
+id = 223
+name = "Remoraid"
+weight = 12.0
+height = 0.6
+catch_rate = 190.0
+abilities = Array[String](["HUSTLE", "SNIPER"])
+hidden_abilities = Array[String](["MOODY"])
+specie_category = "Jet"
+pokedex_description = "A Remoraid uses its abdominal muscles to forcefully expel swallowed water, then shoot down flying prey. When evolution approaches, it travels down rivers."
+egg_groups = Array[String](["Water1", "Water2"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 60.0
+hatch_steps = 5120

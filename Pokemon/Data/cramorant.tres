@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://ckluklnbpxa8t"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_1q5ex"]
+
+[resource]
+script = ExtResource("1_1q5ex")
+id = 845
+name = "Cramorant"
+weight = 18.0
+height = 0.8
+catch_rate = 45.0
+abilities = Array[String](["GULPMISSILE"])
+specie_category = "Gulp"
+pokedex_description = "It's so strong that it can knock out some opponents in a single hit, but it also may forget what it's battling midfight."
+egg_groups = Array[String](["Water1", "Flying"])
+generation = 8
+growth_rate = "Medium"
+base_exp = 166.0
+hatch_steps = 5120

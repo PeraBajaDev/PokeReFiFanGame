@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bjwfnhclr4gf"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_xt6iw"]
+
+[resource]
+script = ExtResource("1_xt6iw")
+id = 285
+name = "Shroomish"
+weight = 4.5
+height = 0.4
+catch_rate = 255.0
+abilities = Array[String](["EFFECTSPORE", "POISONHEAL"])
+hidden_abilities = Array[String](["QUICKFEET"])
+specie_category = "Mushroom"
+pokedex_description = "It loves to eat damp, composted soil in forests. If you enter a forest after a long rain, you can see many Shroomish feasting on composted soil."
+egg_groups = Array[String](["Fairy", "Grass"])
+generation = 3
+growth_rate = "Fluctuating"
+base_exp = 59.0
+hatch_steps = 3840

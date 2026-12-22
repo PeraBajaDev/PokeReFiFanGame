@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://c01fonnkiius"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_ue1js"]
+
+[resource]
+script = ExtResource("1_ue1js")
+id = 91
+name = "Cloyster"
+weight = 132.5
+height = 1.5
+catch_rate = 60.0
+abilities = Array[String](["SHELLARMOR", "SKILLLINK"])
+hidden_abilities = Array[String](["OVERCOAT"])
+specie_category = "Bivalve"
+pokedex_description = "It swims in the sea by swallowing water, then jetting it out toward the rear. The Cloyster shoots spikes from its shell using the same system."
+egg_groups = Array[String](["Water3"])
+generation = 1
+growth_rate = "Slow"
+base_exp = 184.0
+hatch_steps = 5120

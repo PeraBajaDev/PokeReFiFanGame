@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bmfs1hhxkh4to"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_8oqva"]
+
+[resource]
+script = ExtResource("1_8oqva")
+id = 730
+name = "Primarina"
+weight = 44.0
+height = 1.8
+catch_rate = 45.0
+abilities = Array[String](["TORRENT"])
+hidden_abilities = Array[String](["LIQUIDVOICE"])
+specie_category = "Soloist"
+pokedex_description = "It controls its water balloons with song. The melody is learned from others of its kind and is passed down from one generation to the next."
+egg_groups = Array[String](["Water1", "Field"])
+generation = 7
+growth_rate = "Parabolic"
+base_exp = 265.0
+hatch_steps = 3840

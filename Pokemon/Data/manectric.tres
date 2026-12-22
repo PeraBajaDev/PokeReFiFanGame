@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://c0mkhk52et26q"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_xs216"]
+
+[resource]
+script = ExtResource("1_xs216")
+id = 310
+name = "Manectric"
+weight = 40.2
+height = 1.5
+catch_rate = 45.0
+abilities = Array[String](["STATIC", "LIGHTNINGROD"])
+hidden_abilities = Array[String](["MINUS"])
+specie_category = "Discharge"
+pokedex_description = "Because lightning falls in their vicinities, Manectric were thought to have been born from lightning. In battle, they create thunderclouds."
+egg_groups = Array[String](["Field"])
+generation = 3
+growth_rate = "Slow"
+base_exp = 166.0
+hatch_steps = 5120

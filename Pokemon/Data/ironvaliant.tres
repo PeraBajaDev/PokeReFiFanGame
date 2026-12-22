@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://c5uayqt3lfxum"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_747ca"]
+
+[resource]
+script = ExtResource("1_747ca")
+id = 1006
+name = "Iron Valiant"
+weight = 35.0
+height = 1.4
+catch_rate = 10.0
+abilities = Array[String](["QUARKDRIVE"])
+specie_category = "Paradox"
+pokedex_description = "It has some similarities to a mad scientist's invention covered in a paranormal magazine."
+egg_groups = Array[String](["Undiscovered"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 295.0
+hatch_steps = 12800

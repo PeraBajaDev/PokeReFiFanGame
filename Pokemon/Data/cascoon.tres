@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://r0cfglr6x6jg"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_il4kt"]
+
+[resource]
+script = ExtResource("1_il4kt")
+id = 268
+name = "Cascoon"
+weight = 11.5
+height = 0.7
+catch_rate = 120.0
+abilities = Array[String](["SHEDSKIN"])
+specie_category = "Cocoon"
+pokedex_description = "To avoid detection by its enemies, it hides motionlessly beneath large leaves and in the gaps of branches. It also attaches dead leaves to its body for camouflage."
+egg_groups = Array[String](["Bug"])
+generation = 3
+growth_rate = "Medium"
+base_exp = 72.0
+hatch_steps = 3840

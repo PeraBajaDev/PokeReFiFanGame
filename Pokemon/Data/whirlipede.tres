@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dnv5ooaoqrpv0"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_6qp62"]
+
+[resource]
+script = ExtResource("1_6qp62")
+id = 544
+name = "Whirlipede"
+weight = 58.5
+height = 1.2
+catch_rate = 120.0
+abilities = Array[String](["POISONPOINT", "SWARM"])
+hidden_abilities = Array[String](["SPEEDBOOST"])
+specie_category = "Curlipede"
+pokedex_description = "It is usually motionless, but when attacked, it rotates at high speed and then crashes into its opponent."
+egg_groups = Array[String](["Bug"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 126.0
+hatch_steps = 3840

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://8p8gfdblldgn"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_lfd2u"]
+
+[resource]
+script = ExtResource("1_lfd2u")
+id = 274
+name = "Nuzleaf"
+weight = 28.0
+height = 1.0
+catch_rate = 120.0
+abilities = Array[String](["CHLOROPHYLL", "EARLYBIRD"])
+hidden_abilities = Array[String](["PICKPOCKET"])
+specie_category = "Wily"
+pokedex_description = "A forest-dwelling Pokémon that is skilled at climbing trees. Its long and pointed nose is its weak point. It loses power if the nose is gripped."
+egg_groups = Array[String](["Field", "Grass"])
+generation = 3
+growth_rate = "Parabolic"
+base_exp = 119.0
+hatch_steps = 3840

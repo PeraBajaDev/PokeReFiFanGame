@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bplmyyhi1u67d"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_6flll"]
+
+[resource]
+script = ExtResource("1_6flll")
+id = 684
+name = "Swirlix"
+weight = 3.5
+height = 0.4
+catch_rate = 200.0
+abilities = Array[String](["SWEETVEIL"])
+hidden_abilities = Array[String](["UNBURDEN"])
+specie_category = "Cotton Candy"
+pokedex_description = "To entangle its opponents in battle, it extrudes white threads as sweet and sticky as cotton candy."
+egg_groups = Array[String](["Fairy"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 68.0
+hatch_steps = 5120

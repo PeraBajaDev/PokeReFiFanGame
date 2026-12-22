@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://denbq0xk42o3q"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_bv8ie"]
+
+[resource]
+script = ExtResource("1_bv8ie")
+id = 423
+name = "Gastrodon"
+weight = 29.9
+height = 0.9
+catch_rate = 75.0
+abilities = Array[String](["STICKYHOLD", "STORMDRAIN"])
+hidden_abilities = Array[String](["SANDFORCE"])
+specie_category = "Sea Slug"
+pokedex_description = "Its search for food sometimes leads it onto land, where it leaves behind a sticky trail of slime as it passes through."
+egg_groups = Array[String](["Water1", "Amorphous"])
+generation = 4
+growth_rate = "Medium"
+base_exp = 166.0
+hatch_steps = 5120

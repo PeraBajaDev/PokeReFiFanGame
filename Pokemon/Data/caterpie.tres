@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cnj7hume86p7w"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_cddyo"]
+
+[resource]
+script = ExtResource("1_cddyo")
+id = 10
+name = "Caterpie"
+weight = 2.9
+height = 0.3
+catch_rate = 255.0
+abilities = Array[String](["SHIELDDUST"])
+hidden_abilities = Array[String](["RUNAWAY"])
+specie_category = "Worm"
+pokedex_description = "Its voracious appetite compels it to devour leaves bigger than itself without hesitation. It releases a terribly strong odor from its antennae."
+egg_groups = Array[String](["Bug"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 39.0
+hatch_steps = 3840

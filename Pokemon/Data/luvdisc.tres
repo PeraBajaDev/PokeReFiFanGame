@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://2yndgrt08vor"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_sibqg"]
+
+[resource]
+script = ExtResource("1_sibqg")
+id = 370
+name = "Luvdisc"
+weight = 8.7
+height = 0.6
+catch_rate = 225.0
+abilities = Array[String](["SWIFTSWIM"])
+hidden_abilities = Array[String](["HYDRATION"])
+specie_category = "Rendezvous"
+pokedex_description = "Luvdisc make the branches of Corsola their nests. There is a custom from long ago of giving a Luvdisc as a gift to express one's feelings of love."
+egg_groups = Array[String](["Water2"])
+generation = 3
+growth_rate = "Fast"
+base_exp = 116.0
+hatch_steps = 5120

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://be0rcok7tb74k"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_1mqp5"]
+
+[resource]
+script = ExtResource("1_1mqp5")
+id = 125
+name = "Electabuzz"
+weight = 30.0
+height = 1.1
+catch_rate = 45.0
+abilities = Array[String](["STATIC"])
+hidden_abilities = Array[String](["VITALSPIRIT"])
+specie_category = "Electric"
+pokedex_description = "When a storm approaches, it competes with others to scale heights that are likely to be stricken by lightning. Some towns use Electabuzz as lightning rods."
+egg_groups = Array[String](["Humanlike"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 172.0
+hatch_steps = 6400

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://oibv4bheayls"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_50mi3"]
+
+[resource]
+script = ExtResource("1_50mi3")
+id = 113
+name = "Chansey"
+weight = 34.6
+height = 1.1
+catch_rate = 30.0
+abilities = Array[String](["NATURALCURE", "SERENEGRACE"])
+hidden_abilities = Array[String](["HEALER"])
+specie_category = "Egg"
+pokedex_description = "Chansey lay nutritionally excellent eggs every day. The eggs are so delicious, they are eagerly devoured by even those who have lost their appetite."
+egg_groups = Array[String](["Fairy"])
+generation = 1
+growth_rate = "Fast"
+base_exp = 395.0
+hatch_steps = 10240

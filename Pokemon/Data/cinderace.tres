@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dvepealhjwmdf"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_xcnmn"]
+
+[resource]
+script = ExtResource("1_xcnmn")
+id = 815
+name = "Cinderace"
+weight = 33.0
+height = 1.4
+catch_rate = 45.0
+abilities = Array[String](["BLAZE"])
+hidden_abilities = Array[String](["LIBERO"])
+specie_category = "Striker"
+pokedex_description = "It juggles a pebble with its feet, turning it into a burning soccer ball. Its shots strike opponents hard and leave them scorched."
+egg_groups = Array[String](["Field", "Humanlike"])
+generation = 8
+growth_rate = "Parabolic"
+base_exp = 265.0
+hatch_steps = 5120

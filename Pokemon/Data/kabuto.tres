@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dctlnb4j7clqm"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_fyr7x"]
+
+[resource]
+script = ExtResource("1_fyr7x")
+id = 140
+name = "Kabuto"
+weight = 11.5
+height = 0.5
+catch_rate = 45.0
+abilities = Array[String](["SWIFTSWIM", "BATTLEARMOR"])
+hidden_abilities = Array[String](["WEAKARMOR"])
+specie_category = "Shellfish"
+pokedex_description = "This Pokémon has been regenerated from a fossil. However, in rare cases, living examples have been discovered. Kabuto have not changed for 300 million years."
+egg_groups = Array[String](["Water1", "Water3"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 71.0
+hatch_steps = 7680

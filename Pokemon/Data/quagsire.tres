@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://d2fbv3vv2tjme"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_wwshc"]
+
+[resource]
+script = ExtResource("1_wwshc")
+id = 195
+name = "Quagsire"
+weight = 75.0
+height = 1.4
+catch_rate = 90.0
+abilities = Array[String](["DAMP", "WATERABSORB"])
+hidden_abilities = Array[String](["UNAWARE"])
+specie_category = "Water Fish"
+pokedex_description = "A Quagsire hunts by leaving its mouth wide open in water and waiting for its prey to blunder in. Because it doesn't move, it does not get very hungry."
+egg_groups = Array[String](["Water1", "Field"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 151.0
+hatch_steps = 5120

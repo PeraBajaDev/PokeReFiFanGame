@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://b3hpu18evxs1j"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_fh0un"]
+
+[resource]
+script = ExtResource("1_fh0un")
+id = 380
+name = "Latias"
+weight = 40.0
+height = 1.4
+catch_rate = 3.0
+abilities = Array[String](["LEVITATE"])
+specie_category = "Eon"
+pokedex_description = "They make a small herd of only several members. They rarely make contact with people or other Pokémon. They disappear if they sense enemies."
+egg_groups = Array[String](["Undiscovered"])
+generation = 3
+growth_rate = "Slow"
+base_exp = 300.0
+hatch_steps = 30720

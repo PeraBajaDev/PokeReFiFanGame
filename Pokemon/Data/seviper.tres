@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cj3g4ckiw0uy0"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_k2cdr"]
+
+[resource]
+script = ExtResource("1_k2cdr")
+id = 336
+name = "Seviper"
+weight = 52.5
+height = 2.7
+catch_rate = 90.0
+abilities = Array[String](["SHEDSKIN"])
+hidden_abilities = Array[String](["INFILTRATOR"])
+specie_category = "Fang Snake"
+pokedex_description = "Seviper and Zangoose are eternal rivals. It counters a Zangoose's dazzling agility with its swordlike tail, which also oozes a horrible poison."
+egg_groups = Array[String](["Field", "Dragon"])
+generation = 3
+growth_rate = "Fluctuating"
+base_exp = 160.0
+hatch_steps = 5120

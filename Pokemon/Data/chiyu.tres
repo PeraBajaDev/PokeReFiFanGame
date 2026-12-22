@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dsd65rwo3b0i6"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_f0cck"]
+
+[resource]
+script = ExtResource("1_f0cck")
+id = 1004
+name = "Chi-Yu"
+weight = 4.9
+height = 0.4
+catch_rate = 6.0
+abilities = Array[String](["BEADSOFRUIN"])
+specie_category = "Ruinous"
+pokedex_description = "The envy accumulated within curved beads that sparked multiple conflicts has clad itself in fire and become a Pokémon."
+egg_groups = Array[String](["Undiscovered"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 285.0
+hatch_steps = 12800

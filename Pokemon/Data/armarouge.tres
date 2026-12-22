@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://byr851k8b616g"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_vngsp"]
+
+[resource]
+script = ExtResource("1_vngsp")
+id = 936
+name = "Armarouge"
+weight = 85.0
+height = 1.5
+catch_rate = 25.0
+abilities = Array[String](["FLASHFIRE"])
+hidden_abilities = Array[String](["WEAKARMOR"])
+specie_category = "Fire Warrior"
+pokedex_description = "Armarouge evolved through the use of a set of armor that belonged to a distinguished warrior. This Pokémon is incredibly loyal."
+egg_groups = Array[String](["Humanlike"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 263.0
+hatch_steps = 8960

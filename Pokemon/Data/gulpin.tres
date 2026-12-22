@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://ci4d3xwwdlh0v"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_66q3x"]
+
+[resource]
+script = ExtResource("1_66q3x")
+id = 316
+name = "Gulpin"
+weight = 10.3
+height = 0.4
+catch_rate = 225.0
+abilities = Array[String](["LIQUIDOOZE", "STICKYHOLD"])
+hidden_abilities = Array[String](["GLUTTONY"])
+specie_category = "Stomach"
+pokedex_description = "This Pokémon's stomach fluid can even digest scrap iron. In one gulp, it can swallow something that is as large as itself."
+egg_groups = Array[String](["Amorphous"])
+generation = 3
+growth_rate = "Fluctuating"
+base_exp = 60.0
+hatch_steps = 5120

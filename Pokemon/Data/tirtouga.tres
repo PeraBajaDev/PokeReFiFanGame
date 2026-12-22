@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dm1r30uc3q3mm"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_ksoij"]
+
+[resource]
+script = ExtResource("1_ksoij")
+id = 564
+name = "Tirtouga"
+weight = 16.5
+height = 0.7
+catch_rate = 45.0
+abilities = Array[String](["SOLIDROCK", "STURDY"])
+hidden_abilities = Array[String](["SWIFTSWIM"])
+specie_category = "Prototurtle"
+pokedex_description = "About 100 million years ago, these Pokémon swam in oceans. It is thought they also went on land to attack prey."
+egg_groups = Array[String](["Water1", "Water3"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 71.0
+hatch_steps = 7680

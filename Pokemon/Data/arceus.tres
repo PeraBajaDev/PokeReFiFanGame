@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://c8ntjl3ecwouu"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_anfja"]
+
+[resource]
+script = ExtResource("1_anfja")
+id = 493
+name = "Arceus"
+weight = 320.0
+height = 3.2
+catch_rate = 3.0
+abilities = Array[String](["MULTITYPE"])
+specie_category = "Alpha"
+pokedex_description = "It is described in mythology as the Pokémon that shaped the universe with its 1,000 arms."
+egg_groups = Array[String](["Undiscovered"])
+generation = 4
+growth_rate = "Slow"
+base_exp = 360.0
+hatch_steps = 30720

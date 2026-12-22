@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://df8xfsyt1bpl0"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_cybk4"]
+
+[resource]
+script = ExtResource("1_cybk4")
+id = 911
+name = "Skeledirge"
+weight = 326.5
+height = 1.6
+catch_rate = 45.0
+abilities = Array[String](["BLAZE"])
+hidden_abilities = Array[String](["UNAWARE"])
+specie_category = "Singer"
+pokedex_description = "The fiery bird changes shape when Skeledirge sings. Rumor has it that the bird was born when the fireball on Skeledirge's head gained a soul."
+egg_groups = Array[String](["Field"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 265.0
+hatch_steps = 5120

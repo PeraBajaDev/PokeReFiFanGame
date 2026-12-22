@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://csinl8tlcwpwi"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_fvstx"]
+
+[resource]
+script = ExtResource("1_fvstx")
+id = 93
+name = "Haunter"
+weight = 0.1
+height = 1.6
+catch_rate = 90.0
+abilities = Array[String](["LEVITATE"])
+specie_category = "Gas"
+pokedex_description = "If a Haunter beckons you while it is floating in darkness, don't approach it. This Pokémon will try to lick you with its tongue and steal your life away."
+egg_groups = Array[String](["Amorphous"])
+generation = 1
+growth_rate = "Parabolic"
+base_exp = 142.0
+hatch_steps = 5120

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bldar253im5ml"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_28rse"]
+
+[resource]
+script = ExtResource("1_28rse")
+id = 242
+name = "Blissey"
+weight = 46.8
+height = 1.5
+catch_rate = 30.0
+abilities = Array[String](["NATURALCURE", "SERENEGRACE"])
+hidden_abilities = Array[String](["HEALER"])
+specie_category = "Happiness"
+pokedex_description = "If it senses sadness with its fluffy fur, a Blissey will rush over to the sad person, however far away, to share an egg of happiness that brings a smile to any face."
+egg_groups = Array[String](["Fairy"])
+generation = 2
+growth_rate = "Fast"
+base_exp = 635.0
+hatch_steps = 10240

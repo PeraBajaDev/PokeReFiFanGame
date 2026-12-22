@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cdoxiy5dy0hqa"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_hmjis"]
+
+[resource]
+script = ExtResource("1_hmjis")
+id = 611
+name = "Fraxure"
+weight = 36.0
+height = 1.0
+catch_rate = 60.0
+abilities = Array[String](["RIVALRY", "MOLDBREAKER"])
+hidden_abilities = Array[String](["UNNERVE"])
+specie_category = "Axe Jaw"
+pokedex_description = "Their tusks can shatter rocks. Territory battles between Fraxure can be intensely violent."
+egg_groups = Array[String](["Monster", "Dragon"])
+generation = 5
+growth_rate = "Slow"
+base_exp = 144.0
+hatch_steps = 10240

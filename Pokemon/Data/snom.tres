@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://curg21e70e214"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_x7m2g"]
+
+[resource]
+script = ExtResource("1_x7m2g")
+id = 872
+name = "Snom"
+weight = 3.8
+height = 0.3
+catch_rate = 190.0
+abilities = Array[String](["SHIELDDUST"])
+hidden_abilities = Array[String](["ICESCALES"])
+specie_category = "Worm"
+pokedex_description = "It spits out thread imbued with a frigid sort of energy and uses it to tie its body to branches, disguising itself as an icicle while it sleeps."
+egg_groups = Array[String](["Bug"])
+generation = 8
+growth_rate = "Medium"
+base_exp = 37.0
+hatch_steps = 5120

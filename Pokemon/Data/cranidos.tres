@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://du5u7ehs67dex"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_cenac"]
+
+[resource]
+script = ExtResource("1_cenac")
+id = 408
+name = "Cranidos"
+weight = 31.5
+height = 0.9
+catch_rate = 45.0
+abilities = Array[String](["MOLDBREAKER"])
+hidden_abilities = Array[String](["SHEERFORCE"])
+specie_category = "Head Butt"
+pokedex_description = "It lived in jungles around 100 million years ago. Its skull is as hard as iron."
+egg_groups = Array[String](["Monster"])
+generation = 4
+growth_rate = "Erratic"
+base_exp = 70.0
+hatch_steps = 7680

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://drd70gvog2nhg"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_l433r"]
+
+[resource]
+script = ExtResource("1_l433r")
+id = 825
+name = "Dottler"
+weight = 19.5
+height = 0.4
+catch_rate = 120.0
+abilities = Array[String](["SWARM", "COMPOUNDEYES"])
+hidden_abilities = Array[String](["TELEPATHY"])
+specie_category = "Radome"
+pokedex_description = "It barely moves, but it's still alive. Hiding in its shell without food or water seems to have awakened its psychic powers."
+egg_groups = Array[String](["Bug"])
+generation = 8
+growth_rate = "Medium"
+base_exp = 117.0
+hatch_steps = 3840

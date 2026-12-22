@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://b6vmwjgdaajst"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_g5brk"]
+
+[resource]
+script = ExtResource("1_g5brk")
+id = 800
+name = "Necrozma"
+weight = 230.0
+height = 2.4
+catch_rate = 255.0
+abilities = Array[String](["PRISMARMOR"])
+specie_category = "Prism"
+pokedex_description = "Light is apparently the source of its energy. It has an extraordinarily vicious disposition and is constantly firing off laser beams."
+egg_groups = Array[String](["Undiscovered"])
+generation = 7
+growth_rate = "Slow"
+base_exp = 300.0
+hatch_steps = 30720

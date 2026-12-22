@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://b604gjr22plwt"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_8hpi1"]
+
+[resource]
+script = ExtResource("1_8hpi1")
+id = 24
+name = "Arbok"
+weight = 65.0
+height = 3.5
+catch_rate = 90.0
+abilities = Array[String](["INTIMIDATE", "SHEDSKIN"])
+hidden_abilities = Array[String](["UNNERVE"])
+specie_category = "Cobra"
+pokedex_description = "This Pokémon has a terrifically strong constricting power. It can even flatten steel oil drums. Once it wraps its body around its foe, escaping is impossible."
+egg_groups = Array[String](["Field", "Dragon"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 157.0
+hatch_steps = 5120

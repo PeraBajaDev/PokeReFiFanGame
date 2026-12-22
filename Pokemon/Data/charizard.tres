@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cbmcmdtj5cee0"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_3w642"]
+
+[resource]
+script = ExtResource("1_3w642")
+id = 6
+name = "Charizard"
+weight = 90.5
+height = 1.7
+catch_rate = 45.0
+abilities = Array[String](["BLAZE"])
+hidden_abilities = Array[String](["SOLARPOWER"])
+specie_category = "Flame"
+pokedex_description = "A Charizard flies about in search of strong opponents. It breathes intense flames that can melt any material. However, it will never torch a weaker foe."
+egg_groups = Array[String](["Monster", "Dragon"])
+generation = 1
+growth_rate = "Parabolic"
+base_exp = 267.0
+hatch_steps = 5120

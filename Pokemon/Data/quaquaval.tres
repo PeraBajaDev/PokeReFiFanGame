@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dwwndof27in2l"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_6o1bu"]
+
+[resource]
+script = ExtResource("1_6o1bu")
+id = 914
+name = "Quaquaval"
+weight = 61.9
+height = 1.8
+catch_rate = 45.0
+abilities = Array[String](["TORRENT"])
+hidden_abilities = Array[String](["MOXIE"])
+specie_category = "Dancer"
+pokedex_description = "A single kick from a Quaquaval can send a truck rolling. This Pokémon uses its powerful legs to perform striking dances from far-off lands."
+egg_groups = Array[String](["Flying", "Water1"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 265.0
+hatch_steps = 5120

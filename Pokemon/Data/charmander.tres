@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cd24r5ne233ov"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_ouxi2"]
+
+[resource]
+script = ExtResource("1_ouxi2")
+id = 4
+name = "Charmander"
+weight = 8.5
+height = 0.6
+catch_rate = 45.0
+abilities = Array[String](["BLAZE"])
+hidden_abilities = Array[String](["SOLARPOWER"])
+specie_category = "Lizard"
+pokedex_description = "The flame that burns at the tip of its tail is an indication of its emotions. The flame wavers when Charmander is happy, and blazes when it is enraged."
+egg_groups = Array[String](["Monster", "Dragon"])
+generation = 1
+growth_rate = "Parabolic"
+base_exp = 62.0
+hatch_steps = 5120

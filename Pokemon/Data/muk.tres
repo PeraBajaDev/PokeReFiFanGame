@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://djvqqphc077xp"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_4ixoy"]
+
+[resource]
+script = ExtResource("1_4ixoy")
+id = 89
+name = "Muk"
+weight = 30.0
+height = 1.2
+catch_rate = 75.0
+abilities = Array[String](["STENCH", "STICKYHOLD"])
+hidden_abilities = Array[String](["POISONTOUCH"])
+specie_category = "Sludge"
+pokedex_description = "It prefers warm and humid habitats. In the summertime, the toxic substances in its body intensify, making Muk reek like putrid kitchen garbage."
+egg_groups = Array[String](["Amorphous"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 175.0
+hatch_steps = 5120

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dao0mgx31b0ul"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_8wdu8"]
+
+[resource]
+script = ExtResource("1_8wdu8")
+id = 592
+name = "Frillish"
+weight = 33.0
+height = 1.2
+catch_rate = 190.0
+abilities = Array[String](["WATERABSORB", "CURSEDBODY"])
+hidden_abilities = Array[String](["DAMP"])
+specie_category = "Floating"
+pokedex_description = "They paralyze prey with poison, then drag them down to their lairs, five miles below the surface."
+egg_groups = Array[String](["Amorphous"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 67.0
+hatch_steps = 5120

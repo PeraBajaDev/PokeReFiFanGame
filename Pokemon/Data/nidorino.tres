@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://xe183sijxk7u"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_roiil"]
+
+[resource]
+script = ExtResource("1_roiil")
+id = 33
+name = "Nidorino"
+weight = 19.5
+height = 0.9
+catch_rate = 120.0
+abilities = Array[String](["POISONPOINT", "RIVALRY"])
+hidden_abilities = Array[String](["HUSTLE"])
+specie_category = "Poison Pin"
+pokedex_description = "Its horn is harder than a diamond. If it senses a hostile presence, all the barbs on its back bristle up at once, and it challenges the foe with all its might."
+egg_groups = Array[String](["Monster", "Field"])
+generation = 1
+growth_rate = "Parabolic"
+base_exp = 128.0
+hatch_steps = 5120

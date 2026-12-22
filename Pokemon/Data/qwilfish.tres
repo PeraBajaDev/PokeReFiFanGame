@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cajdcgf3o2t7x"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_fsxr5"]
+
+[resource]
+script = ExtResource("1_fsxr5")
+id = 211
+name = "Qwilfish"
+weight = 3.9
+height = 0.5
+catch_rate = 45.0
+abilities = Array[String](["POISONPOINT", "SWIFTSWIM"])
+hidden_abilities = Array[String](["INTIMIDATE"])
+specie_category = "Balloon"
+pokedex_description = "A Qwilfish uses the pressure of water it swallows to shoot toxic quills all at once from all over its body. It finds swimming to be somewhat challenging."
+egg_groups = Array[String](["Water2"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 88.0
+hatch_steps = 5120

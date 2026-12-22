@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://1b83mnrdwgug"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_y7oa1"]
+
+[resource]
+script = ExtResource("1_y7oa1")
+id = 1017
+name = "Ogerpon"
+weight = 39.8
+height = 1.2
+catch_rate = 5.0
+abilities = Array[String](["DEFIANT"])
+specie_category = "Mask"
+pokedex_description = "This mischief-loving Pokémon is full of curiosity. It battles by drawing out the type-based energy contained within its masks."
+egg_groups = Array[String](["Undiscovered"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 275.0
+hatch_steps = 2560

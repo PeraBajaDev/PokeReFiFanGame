@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://db6igl20cxxrk"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_gxl2x"]
+
+[resource]
+script = ExtResource("1_gxl2x")
+id = 354
+name = "Banette"
+weight = 12.5
+height = 1.1
+catch_rate = 45.0
+abilities = Array[String](["INSOMNIA", "FRISK"])
+hidden_abilities = Array[String](["CURSEDBODY"])
+specie_category = "Marionette"
+pokedex_description = "An abandoned plush doll became this Pokémon. They are said to live in garbage dumps and wander about in search of the children that threw them away."
+egg_groups = Array[String](["Amorphous"])
+generation = 3
+growth_rate = "Fast"
+base_exp = 159.0
+hatch_steps = 6400

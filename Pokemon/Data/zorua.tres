@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://b0pn2hagl51ds"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_4rmdl"]
+
+[resource]
+script = ExtResource("1_4rmdl")
+id = 570
+name = "Zorua"
+weight = 12.5
+height = 0.7
+catch_rate = 75.0
+abilities = Array[String](["ILLUSION"])
+specie_category = "Tricky Fox"
+pokedex_description = "To protect themselves from danger, they hide their true identities by transforming into people and Pokémon."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 66.0
+hatch_steps = 6400

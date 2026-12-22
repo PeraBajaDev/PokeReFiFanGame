@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://c7rh3wq7xaeb3"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_dprnq"]
+
+[resource]
+script = ExtResource("1_dprnq")
+id = 674
+name = "Pancham"
+weight = 8.0
+height = 0.6
+catch_rate = 220.0
+abilities = Array[String](["IRONFIST", "MOLDBREAKER"])
+hidden_abilities = Array[String](["SCRAPPY"])
+specie_category = "Playful"
+pokedex_description = "It does its best to be taken seriously by its enemies, but its glare is not sufficiently intimidating. Chewing on a leaf is its trademark."
+egg_groups = Array[String](["Field", "Humanlike"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 70.0
+hatch_steps = 6400

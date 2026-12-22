@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dit7q1chy7yi8"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_yykkl"]
+
+[resource]
+script = ExtResource("1_yykkl")
+id = 795
+name = "Pheromosa"
+weight = 25.0
+height = 1.8
+catch_rate = 45.0
+abilities = Array[String](["BEASTBOOST"])
+specie_category = "Lissome"
+pokedex_description = "One of the Ultra Beasts. It refuses to touch anything, perhaps because it senses some uncleanness in this world."
+egg_groups = Array[String](["Undiscovered"])
+generation = 7
+growth_rate = "Slow"
+base_exp = 285.0
+hatch_steps = 30720

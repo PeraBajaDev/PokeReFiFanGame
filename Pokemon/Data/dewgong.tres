@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://ptsras15pa4x"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_sph6o"]
+
+[resource]
+script = ExtResource("1_sph6o")
+id = 87
+name = "Dewgong"
+weight = 120.0
+height = 1.7
+catch_rate = 75.0
+abilities = Array[String](["THICKFAT", "HYDRATION"])
+hidden_abilities = Array[String](["ICEBODY"])
+specie_category = "Sea Lion"
+pokedex_description = "It loves to snooze on bitterly cold ice. The sight of this Pokémon sleeping on a glacier was mistakenly thought to be a mermaid by a mariner long ago."
+egg_groups = Array[String](["Water1", "Field"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 166.0
+hatch_steps = 5120

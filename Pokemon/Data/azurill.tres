@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cwggbfgdycdmp"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_1wafc"]
+
+[resource]
+script = ExtResource("1_1wafc")
+id = 298
+name = "Azurill"
+weight = 2.0
+height = 0.2
+catch_rate = 150.0
+abilities = Array[String](["THICKFAT", "HUGEPOWER"])
+hidden_abilities = Array[String](["SAPSIPPER"])
+specie_category = "Polka Dot"
+pokedex_description = "Its tail, which is packed with nutrition, is very bouncy like a rubber ball. On sunny days they gather at the edge of water and splash about for fun."
+egg_groups = Array[String](["Undiscovered"])
+generation = 3
+growth_rate = "Fast"
+base_exp = 38.0
+hatch_steps = 2560

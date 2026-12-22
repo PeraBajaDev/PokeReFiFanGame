@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://b7svath81omcc"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_2fcc7"]
+
+[resource]
+script = ExtResource("1_2fcc7")
+id = 21
+name = "Spearow"
+weight = 2.0
+height = 0.3
+catch_rate = 255.0
+abilities = Array[String](["KEENEYE"])
+hidden_abilities = Array[String](["SNIPER"])
+specie_category = "Tiny Bird"
+pokedex_description = "Its loud cry can be heard over half a mile away. If its high, keening cry is heard echoing all around, it is a sign that they are warning each other of danger."
+egg_groups = Array[String](["Flying"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 52.0
+hatch_steps = 3840

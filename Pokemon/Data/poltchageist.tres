@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://oqr5gro68u0s"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_qynkx"]
+
+[resource]
+script = ExtResource("1_qynkx")
+id = 1012
+name = "Poltchageist"
+weight = 1.1
+height = 0.1
+catch_rate = 120.0
+abilities = Array[String](["HOSPITALITY"])
+hidden_abilities = Array[String](["HEATPROOF"])
+specie_category = "Matcha"
+pokedex_description = "Supposedly, the regrets of a tea ceremony master who died before perfecting his craft lingered in some matcha and became a Pokémon."
+egg_groups = Array[String](["Mineral", "Amorphous"])
+generation = 9
+growth_rate = "Medium"
+base_exp = 62.0
+hatch_steps = 5120

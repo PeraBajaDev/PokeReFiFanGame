@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://mk6bd1jjo3jw"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_igcdg"]
+
+[resource]
+script = ExtResource("1_igcdg")
+id = 64
+name = "Kadabra"
+weight = 56.5
+height = 1.3
+catch_rate = 100.0
+abilities = Array[String](["SYNCHRONIZE", "INNERFOCUS"])
+hidden_abilities = Array[String](["MAGICGUARD"])
+specie_category = "Psi"
+pokedex_description = "It is rumored that a boy with psychic abilities suddenly transformed into Kadabra while he was assisting research into extrasensory powers."
+egg_groups = Array[String](["Humanlike"])
+generation = 1
+growth_rate = "Parabolic"
+base_exp = 140.0
+hatch_steps = 5120

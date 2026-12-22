@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://du5vgc77d00n0"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_0ntbn"]
+
+[resource]
+script = ExtResource("1_0ntbn")
+id = 787
+name = "Tapu Bulu"
+weight = 45.5
+height = 1.9
+catch_rate = 3.0
+abilities = Array[String](["GRASSYSURGE"])
+hidden_abilities = Array[String](["TELEPATHY"])
+specie_category = "Land Spirit"
+pokedex_description = "It pulls large trees up by the roots and swings them around. It causes vegetation to grow, and then it absorbs energy from the growth."
+egg_groups = Array[String](["Undiscovered"])
+generation = 7
+growth_rate = "Slow"
+base_exp = 285.0
+hatch_steps = 3840

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dr56cvueuci1y"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_inc8a"]
+
+[resource]
+script = ExtResource("1_inc8a")
+id = 634
+name = "Zweilous"
+weight = 50.0
+height = 1.4
+catch_rate = 45.0
+abilities = Array[String](["HUSTLE"])
+specie_category = "Hostile"
+pokedex_description = "Since their two heads do not get along and compete with each other for food, they always eat too much."
+egg_groups = Array[String](["Dragon"])
+generation = 5
+growth_rate = "Slow"
+base_exp = 147.0
+hatch_steps = 10240

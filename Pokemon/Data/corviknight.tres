@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bj221ho4rcvuk"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_5ah5x"]
+
+[resource]
+script = ExtResource("1_5ah5x")
+id = 823
+name = "Corviknight"
+weight = 75.0
+height = 2.2
+catch_rate = 45.0
+abilities = Array[String](["PRESSURE", "UNNERVE"])
+hidden_abilities = Array[String](["MIRRORARMOR"])
+specie_category = "Raven"
+pokedex_description = "This Pokémon reigns supreme in the skies. The black luster of its steel body could drive terror into the heart of any foe."
+egg_groups = Array[String](["Flying"])
+generation = 8
+growth_rate = "Parabolic"
+base_exp = 248.0
+hatch_steps = 3840

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dhx76303a3ojd"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_b61ad"]
+
+[resource]
+script = ExtResource("1_b61ad")
+id = 591
+name = "Amoonguss"
+weight = 10.5
+height = 0.6
+catch_rate = 75.0
+abilities = Array[String](["EFFECTSPORE"])
+hidden_abilities = Array[String](["REGENERATOR"])
+specie_category = "Mushroom"
+pokedex_description = "They show off their Poké Ball caps to lure prey, but very few Pokémon are fooled by this."
+egg_groups = Array[String](["Grass"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 162.0
+hatch_steps = 5120

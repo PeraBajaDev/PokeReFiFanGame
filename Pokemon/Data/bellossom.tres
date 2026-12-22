@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://d2tmi7o616vu6"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_hnjo3"]
+
+[resource]
+script = ExtResource("1_hnjo3")
+id = 182
+name = "Bellossom"
+weight = 5.8
+height = 0.4
+catch_rate = 45.0
+abilities = Array[String](["CHLOROPHYLL"])
+hidden_abilities = Array[String](["HEALER"])
+specie_category = "Flower"
+pokedex_description = "Its flower petals deepen in color through exposure to sunlight. When cloudy weather persists, it does a dance that is thought to be a sun-summoning ritual."
+egg_groups = Array[String](["Grass"])
+generation = 2
+growth_rate = "Parabolic"
+base_exp = 245.0
+hatch_steps = 5120

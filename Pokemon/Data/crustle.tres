@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://d0hmi4cvxdkiy"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_038af"]
+
+[resource]
+script = ExtResource("1_038af")
+id = 558
+name = "Crustle"
+weight = 200.0
+height = 1.4
+catch_rate = 75.0
+abilities = Array[String](["STURDY", "SHELLARMOR"])
+hidden_abilities = Array[String](["WEAKARMOR"])
+specie_category = "Stone Home"
+pokedex_description = "It possesses legs of enormous strength, enabling it to carry heavy slabs for many days, even when crossing arid land."
+egg_groups = Array[String](["Bug", "Mineral"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 170.0
+hatch_steps = 5120

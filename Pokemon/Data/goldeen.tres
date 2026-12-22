@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dj5lyvas6dlkc"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_iyent"]
+
+[resource]
+script = ExtResource("1_iyent")
+id = 118
+name = "Goldeen"
+weight = 15.0
+height = 0.6
+catch_rate = 225.0
+abilities = Array[String](["SWIFTSWIM", "WATERVEIL"])
+hidden_abilities = Array[String](["LIGHTNINGROD"])
+specie_category = "Goldfish"
+pokedex_description = "In the springtime, schools of Goldeen can be seen swimming up falls and rivers. It metes out staggering damage with its single horn."
+egg_groups = Array[String](["Water2"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 64.0
+hatch_steps = 5120

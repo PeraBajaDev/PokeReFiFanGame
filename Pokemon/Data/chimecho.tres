@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cv0p0spah2g3o"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_jvw43"]
+
+[resource]
+script = ExtResource("1_jvw43")
+id = 358
+name = "Chimecho"
+weight = 1.0
+height = 0.6
+catch_rate = 45.0
+abilities = Array[String](["LEVITATE"])
+specie_category = "Wind Chime"
+pokedex_description = "They fly about very actively when the hot season arrives. They communicate among themselves using seven different and distinguishing cries."
+egg_groups = Array[String](["Amorphous"])
+generation = 3
+growth_rate = "Fast"
+base_exp = 159.0
+hatch_steps = 6400

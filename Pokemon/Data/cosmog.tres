@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dkmu3srpm03ss"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_tmfas"]
+
+[resource]
+script = ExtResource("1_tmfas")
+id = 789
+name = "Cosmog"
+weight = 0.1
+height = 0.2
+catch_rate = 45.0
+abilities = Array[String](["UNAWARE"])
+specie_category = "Nebula"
+pokedex_description = "Whether or not it's a Pokémon from this world is a mystery. When it's in a jam, it warps away to a safe place to hide."
+egg_groups = Array[String](["Undiscovered"])
+generation = 7
+growth_rate = "Slow"
+base_exp = 40.0
+hatch_steps = 30720

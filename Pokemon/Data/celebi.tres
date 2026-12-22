@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://b18ibrkpqgir1"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_gva2c"]
+
+[resource]
+script = ExtResource("1_gva2c")
+id = 251
+name = "Celebi"
+weight = 5.0
+height = 0.6
+catch_rate = 45.0
+abilities = Array[String](["NATURALCURE"])
+specie_category = "Time Travel"
+pokedex_description = "This Pokémon came from the future by crossing over time. It is thought that so long as Celebi appears, a bright and shining future awaits us."
+egg_groups = Array[String](["Undiscovered"])
+generation = 2
+growth_rate = "Parabolic"
+base_exp = 300.0
+hatch_steps = 30720

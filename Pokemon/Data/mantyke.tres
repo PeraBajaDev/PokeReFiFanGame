@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bvqbbk22didha"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_iiri5"]
+
+[resource]
+script = ExtResource("1_iiri5")
+id = 458
+name = "Mantyke"
+weight = 65.0
+height = 1.0
+catch_rate = 25.0
+abilities = Array[String](["SWIFTSWIM", "WATERABSORB"])
+hidden_abilities = Array[String](["WATERVEIL"])
+specie_category = "Kite"
+pokedex_description = "A friendly Pokémon that captures the subtle flows of seawater using its two antennae."
+egg_groups = Array[String](["Undiscovered"])
+generation = 4
+growth_rate = "Slow"
+base_exp = 69.0
+hatch_steps = 6400

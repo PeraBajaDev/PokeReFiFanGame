@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dyqlansk8k042"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_jhv5q"]
+
+[resource]
+script = ExtResource("1_jhv5q")
+id = 86
+name = "Seel"
+weight = 90.0
+height = 1.1
+catch_rate = 190.0
+abilities = Array[String](["THICKFAT", "HYDRATION"])
+hidden_abilities = Array[String](["ICEBODY"])
+specie_category = "Sea Lion"
+pokedex_description = "Seel hunt for prey in frigid, ice-covered seas. When it needs to breathe, it punches a hole through the ice with the sharply protruding section of its head."
+egg_groups = Array[String](["Water1", "Field"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 65.0
+hatch_steps = 5120

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dtacyk341am3r"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_ss28f"]
+
+[resource]
+script = ExtResource("1_ss28f")
+id = 735
+name = "Gumshoos"
+weight = 14.2
+height = 0.7
+catch_rate = 127.0
+abilities = Array[String](["STAKEOUT", "STRONGJAW"])
+hidden_abilities = Array[String](["ADAPTABILITY"])
+specie_category = "Stakeout"
+pokedex_description = "When it finds a trace of its prey, it patiently stakes out the location... but it's always snoozing by nightfall."
+egg_groups = Array[String](["Field"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 146.0
+hatch_steps = 3840

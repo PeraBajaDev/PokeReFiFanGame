@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dn47w1o1k6kln"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_bv3gh"]
+
+[resource]
+script = ExtResource("1_bv3gh")
+id = 625
+name = "Bisharp"
+weight = 70.0
+height = 1.6
+catch_rate = 45.0
+abilities = Array[String](["DEFIANT", "INNERFOCUS"])
+hidden_abilities = Array[String](["PRESSURE"])
+specie_category = "Sword Blade"
+pokedex_description = "Bisharp pursues prey in the company of a large group of Pawniard. Then Bisharp finishes off the prey."
+egg_groups = Array[String](["Humanlike"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 172.0
+hatch_steps = 5120

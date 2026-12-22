@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bdh5p36ct77xx"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_ww622"]
+
+[resource]
+script = ExtResource("1_ww622")
+id = 779
+name = "Bruxish"
+weight = 19.0
+height = 0.9
+catch_rate = 80.0
+abilities = Array[String](["DAZZLING", "STRONGJAW"])
+hidden_abilities = Array[String](["WONDERSKIN"])
+specie_category = "Gnash Teeth"
+pokedex_description = "When it unleashes its psychic power from the protuberance on its head, the grating sound of grinding teeth echoes through the area."
+egg_groups = Array[String](["Water2"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 166.0
+hatch_steps = 3840

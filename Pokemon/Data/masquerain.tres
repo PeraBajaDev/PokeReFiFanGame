@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bd5wycegx12px"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_7vhh2"]
+
+[resource]
+script = ExtResource("1_7vhh2")
+id = 284
+name = "Masquerain"
+weight = 3.6
+height = 0.8
+catch_rate = 75.0
+abilities = Array[String](["INTIMIDATE"])
+hidden_abilities = Array[String](["UNNERVE"])
+specie_category = "Eyeball"
+pokedex_description = "It intimidates foes with the large eyelike patterns on its antennae. Because it can't fly if its wings get wet, it shelters from rain under large trees and eaves."
+egg_groups = Array[String](["Water1", "Bug"])
+generation = 3
+growth_rate = "Medium"
+base_exp = 159.0
+hatch_steps = 3840

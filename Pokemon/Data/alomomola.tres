@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://6a0quf7yppc0"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_cxedm"]
+
+[resource]
+script = ExtResource("1_cxedm")
+id = 594
+name = "Alomomola"
+weight = 31.6
+height = 1.2
+catch_rate = 75.0
+abilities = Array[String](["HEALER", "HYDRATION"])
+hidden_abilities = Array[String](["REGENERATOR"])
+specie_category = "Caring"
+pokedex_description = "Floating in the open sea is how they live. When they find a wounded Pokémon, they embrace it and bring it to shore."
+egg_groups = Array[String](["Water1", "Water2"])
+generation = 5
+growth_rate = "Fast"
+base_exp = 165.0
+hatch_steps = 10240

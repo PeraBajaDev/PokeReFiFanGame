@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://5rhaqtc6s0dk"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_0do4e"]
+
+[resource]
+script = ExtResource("1_0do4e")
+id = 16
+name = "Pidgey"
+weight = 1.8
+height = 0.3
+catch_rate = 255.0
+abilities = Array[String](["KEENEYE", "TANGLEDFEET"])
+hidden_abilities = Array[String](["BIGPECKS"])
+specie_category = "Tiny Bird"
+pokedex_description = "It has an extremely sharp sense of direction. It can unerringly return home to its nest, however far it may be removed from its familiar surroundings."
+egg_groups = Array[String](["Flying"])
+generation = 1
+growth_rate = "Parabolic"
+base_exp = 50.0
+hatch_steps = 3840

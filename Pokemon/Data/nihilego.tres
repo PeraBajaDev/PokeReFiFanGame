@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cj0hbtxen8hnh"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_87prr"]
+
+[resource]
+script = ExtResource("1_87prr")
+id = 793
+name = "Nihilego"
+weight = 55.5
+height = 1.2
+catch_rate = 45.0
+abilities = Array[String](["BEASTBOOST"])
+specie_category = "Parasite"
+pokedex_description = "One of several mysterious Ultra Beasts. People on the street report observing those infested by it suddenly becoming violent."
+egg_groups = Array[String](["Undiscovered"])
+generation = 7
+growth_rate = "Slow"
+base_exp = 285.0
+hatch_steps = 30720

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://m6r4lsbhbono"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_kl6r8"]
+
+[resource]
+script = ExtResource("1_kl6r8")
+id = 420
+name = "Cherubi"
+weight = 3.3
+height = 0.4
+catch_rate = 190.0
+abilities = Array[String](["CHLOROPHYLL"])
+specie_category = "Cherry"
+pokedex_description = "The small ball holds the nutrients needed for evolution. Apparently, it is very sweet and tasty."
+egg_groups = Array[String](["Fairy", "Grass"])
+generation = 4
+growth_rate = "Medium"
+base_exp = 55.0
+hatch_steps = 5120

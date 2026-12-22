@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://mqyk3buvfa6p"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_64fj1"]
+
+[resource]
+script = ExtResource("1_64fj1")
+id = 805
+name = "Stakataka"
+weight = 820.0
+height = 5.5
+catch_rate = 30.0
+abilities = Array[String](["BEASTBOOST"])
+specie_category = "Rampart"
+pokedex_description = "When stone walls started moving and attacking, the brute's true identity was this mysterious life-form, which brings to mind an Ultra Beast."
+egg_groups = Array[String](["Undiscovered"])
+generation = 7
+growth_rate = "Slow"
+base_exp = 285.0
+hatch_steps = 30720

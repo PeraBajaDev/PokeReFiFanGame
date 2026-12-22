@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bhi4cijd6sjx6"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_yrrcm"]
+
+[resource]
+script = ExtResource("1_yrrcm")
+id = 761
+name = "Bounsweet"
+weight = 3.2
+height = 0.3
+catch_rate = 235.0
+abilities = Array[String](["LEAFGUARD", "OBLIVIOUS"])
+hidden_abilities = Array[String](["SWEETVEIL"])
+specie_category = "Fruit"
+pokedex_description = "Because of its sweet, delicious aroma, bird Pokémon are always after it, but it's not intelligent enough to care."
+egg_groups = Array[String](["Grass"])
+generation = 7
+growth_rate = "Parabolic"
+base_exp = 42.0
+hatch_steps = 5120

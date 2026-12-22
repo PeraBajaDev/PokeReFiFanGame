@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://brf1mevt38q1p"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_i8irg"]
+
+[resource]
+script = ExtResource("1_i8irg")
+id = 198
+name = "Murkrow"
+weight = 2.1
+height = 0.5
+catch_rate = 30.0
+abilities = Array[String](["INSOMNIA", "SUPERLUCK"])
+hidden_abilities = Array[String](["PRANKSTER"])
+specie_category = "Darkness"
+pokedex_description = "Murkrow were feared as the alleged bearers of ill fortune. It shows strong interest in anything that sparkles. It will even try to steal rings from women."
+egg_groups = Array[String](["Flying"])
+generation = 2
+growth_rate = "Parabolic"
+base_exp = 81.0
+hatch_steps = 5120

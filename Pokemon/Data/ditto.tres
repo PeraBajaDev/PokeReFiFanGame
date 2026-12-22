@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cwgvgf0uwglc7"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_tdlx4"]
+
+[resource]
+script = ExtResource("1_tdlx4")
+id = 132
+name = "Ditto"
+weight = 4.0
+height = 0.3
+catch_rate = 35.0
+abilities = Array[String](["LIMBER"])
+hidden_abilities = Array[String](["IMPOSTER"])
+specie_category = "Transform"
+pokedex_description = "A Ditto rearranges its cell structure to transform itself. However, if it tries to change based on its memory, it will get details wrong."
+egg_groups = Array[String](["Ditto"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 101.0
+hatch_steps = 5120

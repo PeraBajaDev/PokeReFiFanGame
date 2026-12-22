@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://db0x0gvm1861"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_1u146"]
+
+[resource]
+script = ExtResource("1_1u146")
+id = 499
+name = "Pignite"
+weight = 55.5
+height = 1.0
+catch_rate = 45.0
+abilities = Array[String](["BLAZE"])
+hidden_abilities = Array[String](["THICKFAT"])
+specie_category = "Fire Pig"
+pokedex_description = "Whatever it eats becomes fuel for the flame in its stomach. When it is angered, the intensity of the flame increases."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 146.0
+hatch_steps = 5120

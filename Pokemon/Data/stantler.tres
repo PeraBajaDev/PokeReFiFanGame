@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://f7thss21cvct"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_uxym0"]
+
+[resource]
+script = ExtResource("1_uxym0")
+id = 234
+name = "Stantler"
+weight = 71.2
+height = 1.4
+catch_rate = 45.0
+abilities = Array[String](["INTIMIDATE", "FRISK"])
+hidden_abilities = Array[String](["SAPSIPPER"])
+specie_category = "Big Horn"
+pokedex_description = "Stantler's magnificent antlers were once traded at high prices as works of art. As a result, this Pokémon was hunted close to extinction."
+egg_groups = Array[String](["Field"])
+generation = 2
+growth_rate = "Slow"
+base_exp = 163.0
+hatch_steps = 5120

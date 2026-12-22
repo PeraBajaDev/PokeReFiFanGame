@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://b708rqv54on68"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_6rolk"]
+
+[resource]
+script = ExtResource("1_6rolk")
+id = 184
+name = "Azumarill"
+weight = 28.5
+height = 0.8
+catch_rate = 75.0
+abilities = Array[String](["THICKFAT", "HUGEPOWER"])
+hidden_abilities = Array[String](["SAPSIPPER"])
+specie_category = "Aqua Rabbit"
+pokedex_description = "It lives in water virtually all day long. Its body color and pattern act as camouflage that makes it tough for enemies to spot in water."
+egg_groups = Array[String](["Water1", "Fairy"])
+generation = 2
+growth_rate = "Fast"
+base_exp = 210.0
+hatch_steps = 2560

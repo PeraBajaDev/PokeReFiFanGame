@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cuuxij7r5xby5"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_5jx22"]
+
+[resource]
+script = ExtResource("1_5jx22")
+id = 9
+name = "Blastoise"
+weight = 85.5
+height = 1.6
+catch_rate = 45.0
+abilities = Array[String](["TORRENT"])
+hidden_abilities = Array[String](["RAINDISH"])
+specie_category = "Shellfish"
+pokedex_description = "The waterspouts that protrude from its shell are highly accurate. Their bullets of water can precisely nail tin cans from a distance of over 160 feet."
+egg_groups = Array[String](["Monster", "Water1"])
+generation = 1
+growth_rate = "Parabolic"
+base_exp = 265.0
+hatch_steps = 5120

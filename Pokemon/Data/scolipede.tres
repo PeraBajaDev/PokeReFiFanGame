@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bbo1qy0w3xrcx"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_5y4no"]
+
+[resource]
+script = ExtResource("1_5y4no")
+id = 545
+name = "Scolipede"
+weight = 200.5
+height = 2.5
+catch_rate = 45.0
+abilities = Array[String](["POISONPOINT", "SWARM"])
+hidden_abilities = Array[String](["SPEEDBOOST"])
+specie_category = "Megapede"
+pokedex_description = "Highly aggressive, it uses the claws near its neck to dig into its opponents and poison them."
+egg_groups = Array[String](["Bug"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 243.0
+hatch_steps = 5120

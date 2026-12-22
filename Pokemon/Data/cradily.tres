@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dmupwuqs1qloc"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_ljc4t"]
+
+[resource]
+script = ExtResource("1_ljc4t")
+id = 346
+name = "Cradily"
+weight = 60.4
+height = 1.5
+catch_rate = 45.0
+abilities = Array[String](["SUCTIONCUPS"])
+hidden_abilities = Array[String](["STORMDRAIN"])
+specie_category = "Barnacle"
+pokedex_description = "It drags its heavy body along the seafloor. It makes its nest in the shallows of warm seas. Cradily can be seen on beaches when the tide goes out."
+egg_groups = Array[String](["Water3"])
+generation = 3
+growth_rate = "Erratic"
+base_exp = 173.0
+hatch_steps = 7680

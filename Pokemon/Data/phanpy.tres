@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cho4aqp7xdo0m"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_a85rf"]
+
+[resource]
+script = ExtResource("1_a85rf")
+id = 231
+name = "Phanpy"
+weight = 33.5
+height = 0.5
+catch_rate = 120.0
+abilities = Array[String](["PICKUP"])
+hidden_abilities = Array[String](["SANDVEIL"])
+specie_category = "Long Nose"
+pokedex_description = "Phanpy's big ears serve as broad fans. When it becomes hot, it flaps the ears busily to cool down. Even the young are very strong."
+egg_groups = Array[String](["Field"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 66.0
+hatch_steps = 5120

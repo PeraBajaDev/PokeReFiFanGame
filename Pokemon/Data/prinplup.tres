@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://budpe2u4g3okq"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_kqwg1"]
+
+[resource]
+script = ExtResource("1_kqwg1")
+id = 394
+name = "Prinplup"
+weight = 23.0
+height = 0.8
+catch_rate = 45.0
+abilities = Array[String](["TORRENT"])
+hidden_abilities = Array[String](["COMPETITIVE"])
+specie_category = "Penguin"
+pokedex_description = "It lives alone, away from others. Apparently, every one of them believes it is the most important."
+egg_groups = Array[String](["Water1", "Field"])
+generation = 4
+growth_rate = "Parabolic"
+base_exp = 142.0
+hatch_steps = 5120

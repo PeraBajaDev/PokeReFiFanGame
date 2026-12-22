@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dhxw5kfbi6hxd"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_ttd03"]
+
+[resource]
+script = ExtResource("1_ttd03")
+id = 259
+name = "Marshtomp"
+weight = 28.0
+height = 0.7
+catch_rate = 45.0
+abilities = Array[String](["TORRENT"])
+hidden_abilities = Array[String](["DAMP"])
+specie_category = "Mud Fish"
+pokedex_description = "Its toughened hind legs enable it to stand upright. Because it weakens if its skin dries out, it replenishes fluids by playing in mud."
+egg_groups = Array[String](["Monster", "Water1"])
+generation = 3
+growth_rate = "Parabolic"
+base_exp = 142.0
+hatch_steps = 5120

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://b7y1a644jcwjg"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_pbsdy"]
+
+[resource]
+script = ExtResource("1_pbsdy")
+id = 12
+name = "Butterfree"
+weight = 32.0
+height = 1.1
+catch_rate = 45.0
+abilities = Array[String](["COMPOUNDEYES"])
+hidden_abilities = Array[String](["TINTEDLENS"])
+specie_category = "Butterfly"
+pokedex_description = "It has a superior ability to search for delicious honey from flowers. It can seek, extract, and carry honey from flowers blooming over six miles away."
+egg_groups = Array[String](["Bug"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 198.0
+hatch_steps = 3840

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dkk5mkvfgkju7"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_nho6a"]
+
+[resource]
+script = ExtResource("1_nho6a")
+id = 19
+name = "Rattata"
+weight = 3.5
+height = 0.3
+catch_rate = 255.0
+abilities = Array[String](["RUNAWAY", "GUTS"])
+hidden_abilities = Array[String](["HUSTLE"])
+specie_category = "Mouse"
+pokedex_description = "A Rattata is cautious in the extreme. Even while it is asleep, it constantly moves its ears and listens for danger. It will make its nest anywhere."
+egg_groups = Array[String](["Field"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 51.0
+hatch_steps = 3840

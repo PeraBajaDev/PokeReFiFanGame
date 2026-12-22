@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://uk7j8h3yx8bn"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_ndo5m"]
+
+[resource]
+script = ExtResource("1_ndo5m")
+id = 486
+name = "Regigigas"
+weight = 420.0
+height = 3.7
+catch_rate = 3.0
+abilities = Array[String](["SLOWSTART"])
+specie_category = "Colossal"
+pokedex_description = "There is an enduring legend that states this Pokémon towed continents with ropes."
+egg_groups = Array[String](["Undiscovered"])
+generation = 4
+growth_rate = "Slow"
+base_exp = 335.0
+hatch_steps = 30720

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://7x2nwlw6egsw"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_gqnt4"]
+
+[resource]
+script = ExtResource("1_gqnt4")
+id = 589
+name = "Escavalier"
+weight = 33.0
+height = 1.0
+catch_rate = 75.0
+abilities = Array[String](["SWARM", "SHELLARMOR"])
+hidden_abilities = Array[String](["OVERCOAT"])
+specie_category = "Cavalry"
+pokedex_description = "These Pokémon evolve by wearing the shell covering of a Shelmet. The steel armor protects their whole body."
+egg_groups = Array[String](["Bug"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 173.0
+hatch_steps = 3840

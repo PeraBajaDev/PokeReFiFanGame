@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://b8vudiwhltmwf"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_qyuqi"]
+
+[resource]
+script = ExtResource("1_qyuqi")
+id = 628
+name = "Braviary"
+weight = 41.0
+height = 1.5
+catch_rate = 60.0
+abilities = Array[String](["KEENEYE", "SHEERFORCE"])
+hidden_abilities = Array[String](["DEFIANT"])
+specie_category = "Valiant"
+pokedex_description = "The more scars they have, the more respect these brave soldiers of the sky get from their peers."
+egg_groups = Array[String](["Flying"])
+generation = 5
+growth_rate = "Slow"
+base_exp = 179.0
+hatch_steps = 5120

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://b8bmbujwnteh"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_ivbof"]
+
+[resource]
+script = ExtResource("1_ivbof")
+id = 239
+name = "Elekid"
+weight = 23.5
+height = 0.6
+catch_rate = 45.0
+abilities = Array[String](["STATIC"])
+hidden_abilities = Array[String](["VITALSPIRIT"])
+specie_category = "Electric"
+pokedex_description = "If it touches metal and discharges the electricity it has stored in its body, an Elekid begins swinging its arms in circles to recharge itself."
+egg_groups = Array[String](["Undiscovered"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 72.0
+hatch_steps = 6400

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://docieo6ym3kub"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_tswv3"]
+
+[resource]
+script = ExtResource("1_tswv3")
+id = 776
+name = "Turtonator"
+weight = 212.0
+height = 2.0
+catch_rate = 70.0
+abilities = Array[String](["SHELLARMOR"])
+specie_category = "Blast Turtle"
+pokedex_description = "It lives in volcanoes and eats sulfur and other minerals. Materials from the food it eats form the basis of its explosive shell."
+egg_groups = Array[String](["Monster", "Dragon"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 170.0
+hatch_steps = 5120

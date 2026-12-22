@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://okcndgpabvoa"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_74sgx"]
+
+[resource]
+script = ExtResource("1_74sgx")
+id = 173
+name = "Cleffa"
+weight = 3.0
+height = 0.3
+catch_rate = 150.0
+abilities = Array[String](["CUTECHARM", "MAGICGUARD"])
+hidden_abilities = Array[String](["FRIENDGUARD"])
+specie_category = "Star Shape"
+pokedex_description = "On nights with many shooting stars, Cleffa can be seen dancing in a ring. They dance until daybreak, when they quench their thirst with the morning dew."
+egg_groups = Array[String](["Undiscovered"])
+generation = 2
+growth_rate = "Fast"
+base_exp = 44.0
+hatch_steps = 2560

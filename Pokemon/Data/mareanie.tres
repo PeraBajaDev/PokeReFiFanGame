@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://ddxgq8r0nm50r"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_lt6h5"]
+
+[resource]
+script = ExtResource("1_lt6h5")
+id = 747
+name = "Mareanie"
+weight = 8.0
+height = 0.4
+catch_rate = 190.0
+abilities = Array[String](["MERCILESS", "LIMBER"])
+hidden_abilities = Array[String](["REGENERATOR"])
+specie_category = "Brutal Star"
+pokedex_description = "It plunges the poison spike on its head into its prey. When the prey has weakened, Mareanie deals the finishing blow with its 10 tentacles."
+egg_groups = Array[String](["Water1"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 61.0
+hatch_steps = 5120

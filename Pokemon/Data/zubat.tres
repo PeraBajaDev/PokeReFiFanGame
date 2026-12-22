@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://c4p2j6cmpsabm"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_bfr6l"]
+
+[resource]
+script = ExtResource("1_bfr6l")
+id = 41
+name = "Zubat"
+weight = 7.5
+height = 0.8
+catch_rate = 255.0
+abilities = Array[String](["INNERFOCUS"])
+hidden_abilities = Array[String](["INFILTRATOR"])
+specie_category = "Bat"
+pokedex_description = "While living in pitch-black caverns, their eyes gradually grew shut and deprived them of vision. They use ultrasonic waves to detect obstacles."
+egg_groups = Array[String](["Flying"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 49.0
+hatch_steps = 3840

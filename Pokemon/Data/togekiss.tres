@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://q2sfxkn88ky0"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_khmuk"]
+
+[resource]
+script = ExtResource("1_khmuk")
+id = 468
+name = "Togekiss"
+weight = 38.0
+height = 1.5
+catch_rate = 30.0
+abilities = Array[String](["HUSTLE", "SERENEGRACE"])
+hidden_abilities = Array[String](["SUPERLUCK"])
+specie_category = "Jubilee"
+pokedex_description = "It will never appear where there is strife. Its sightings have become rare recently."
+egg_groups = Array[String](["Flying", "Fairy"])
+generation = 4
+growth_rate = "Fast"
+base_exp = 273.0
+hatch_steps = 2560

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://c1idax4f46ggp"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_cg5l2"]
+
+[resource]
+script = ExtResource("1_cg5l2")
+id = 112
+name = "Rhydon"
+weight = 120.0
+height = 1.9
+catch_rate = 60.0
+abilities = Array[String](["LIGHTNINGROD", "ROCKHEAD"])
+hidden_abilities = Array[String](["RECKLESS"])
+specie_category = "Drill"
+pokedex_description = "Its horn, which rotates like a drill, destroys tall buildings with one strike. It stands on its hind legs, and its brain is well developed."
+egg_groups = Array[String](["Monster", "Field"])
+generation = 1
+growth_rate = "Slow"
+base_exp = 170.0
+hatch_steps = 5120

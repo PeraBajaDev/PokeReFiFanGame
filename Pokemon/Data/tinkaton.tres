@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://w4omfrax8m6r"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_w3q25"]
+
+[resource]
+script = ExtResource("1_w3q25")
+id = 959
+name = "Tinkaton"
+weight = 112.8
+height = 0.7
+catch_rate = 45.0
+abilities = Array[String](["MOLDBREAKER", "OWNTEMPO"])
+hidden_abilities = Array[String](["PICKPOCKET"])
+specie_category = "Hammer"
+pokedex_description = "This intelligent Pokémon has a very daring disposition. It knocks rocks into the sky with its hammer, aiming for flying Corviknight."
+egg_groups = Array[String](["Fairy"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 253.0
+hatch_steps = 5120

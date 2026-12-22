@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://enpgsijso1bs"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_gkq8h"]
+
+[resource]
+script = ExtResource("1_gkq8h")
+id = 207
+name = "Gligar"
+weight = 64.8
+height = 1.1
+catch_rate = 60.0
+abilities = Array[String](["HYPERCUTTER", "SANDVEIL"])
+hidden_abilities = Array[String](["IMMUNITY"])
+specie_category = "Fly Scorpion"
+pokedex_description = "It glides without making a single sound. It grasps the face of its foe using its hind and large front claws, then stabs with its poison barb."
+egg_groups = Array[String](["Bug"])
+generation = 2
+growth_rate = "Parabolic"
+base_exp = 86.0
+hatch_steps = 5120

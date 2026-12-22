@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://0rfrkneaq650"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_wcsco"]
+
+[resource]
+script = ExtResource("1_wcsco")
+id = 215
+name = "Sneasel"
+weight = 28.0
+height = 0.9
+catch_rate = 60.0
+abilities = Array[String](["INNERFOCUS", "KEENEYE"])
+hidden_abilities = Array[String](["PICKPOCKET"])
+specie_category = "Sharp Claw"
+pokedex_description = "A Sneasel scales trees by punching its hooked claws into the bark. It seeks out unguarded nests and steals eggs for food while the parents are away."
+egg_groups = Array[String](["Field"])
+generation = 2
+growth_rate = "Parabolic"
+base_exp = 86.0
+hatch_steps = 5120

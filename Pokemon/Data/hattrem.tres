@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cq84t5bx6lyhg"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_3354w"]
+
+[resource]
+script = ExtResource("1_3354w")
+id = 857
+name = "Hattrem"
+weight = 4.8
+height = 0.6
+catch_rate = 120.0
+abilities = Array[String](["HEALER", "ANTICIPATION"])
+hidden_abilities = Array[String](["MAGICBOUNCE"])
+specie_category = "Serene"
+pokedex_description = "Using the braids on its head, it pummels foes to get them to quiet down. One blow from those braids would knock out a professional boxer."
+egg_groups = Array[String](["Fairy"])
+generation = 8
+growth_rate = "Slow"
+base_exp = 130.0
+hatch_steps = 5120

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://p73dnulrl0lp"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_7m0nk"]
+
+[resource]
+script = ExtResource("1_7m0nk")
+id = 264
+name = "Linoone"
+weight = 32.5
+height = 0.5
+catch_rate = 90.0
+abilities = Array[String](["PICKUP", "GLUTTONY"])
+hidden_abilities = Array[String](["QUICKFEET"])
+specie_category = "Rushing"
+pokedex_description = "It is exceedingly fast if it only has to run in a straight line. When it spots pond- dwelling prey underwater, it quickly leaps in and catches it with its sharp claws."
+egg_groups = Array[String](["Field"])
+generation = 3
+growth_rate = "Medium"
+base_exp = 147.0
+hatch_steps = 3840

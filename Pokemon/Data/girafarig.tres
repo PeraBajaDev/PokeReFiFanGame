@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://2aeu7m17chku"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_f41oj"]
+
+[resource]
+script = ExtResource("1_f41oj")
+id = 203
+name = "Girafarig"
+weight = 41.5
+height = 1.5
+catch_rate = 60.0
+abilities = Array[String](["INNERFOCUS", "EARLYBIRD"])
+hidden_abilities = Array[String](["SAPSIPPER"])
+specie_category = "Long Neck"
+pokedex_description = "A Girafarig is an herbivore--it eats grass and tree shoots. While it is eating, its tail makes chewing and swallowing motions as if it were also eating."
+egg_groups = Array[String](["Field"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 159.0
+hatch_steps = 5120

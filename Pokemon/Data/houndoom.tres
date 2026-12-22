@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://ciq8fo4rpawpo"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_5iswt"]
+
+[resource]
+script = ExtResource("1_5iswt")
+id = 229
+name = "Houndoom"
+weight = 35.0
+height = 1.4
+catch_rate = 45.0
+abilities = Array[String](["EARLYBIRD", "FLASHFIRE"])
+hidden_abilities = Array[String](["UNNERVE"])
+specie_category = "Dark"
+pokedex_description = "In a Houndoom pack, the one with its horns raked sharply back serves a leadership role. They choose their leader by fighting among themselves."
+egg_groups = Array[String](["Field"])
+generation = 2
+growth_rate = "Slow"
+base_exp = 175.0
+hatch_steps = 5120

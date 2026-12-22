@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://boekwt7jxdqa8"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_x5ys5"]
+
+[resource]
+script = ExtResource("1_x5ys5")
+id = 425
+name = "Drifloon"
+weight = 1.2
+height = 0.4
+catch_rate = 125.0
+abilities = Array[String](["AFTERMATH", "UNBURDEN"])
+hidden_abilities = Array[String](["FLAREBOOST"])
+specie_category = "Balloon"
+pokedex_description = "A Pokémon formed by the spirits of people and Pokémon. It loves damp, humid seasons."
+egg_groups = Array[String](["Amorphous"])
+generation = 4
+growth_rate = "Fluctuating"
+base_exp = 70.0
+hatch_steps = 7680

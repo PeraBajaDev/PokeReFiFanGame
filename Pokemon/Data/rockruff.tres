@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bm3dcwi0wl66n"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_rj2t2"]
+
+[resource]
+script = ExtResource("1_rj2t2")
+id = 744
+name = "Rockruff"
+weight = 9.2
+height = 0.5
+catch_rate = 190.0
+abilities = Array[String](["KEENEYE", "VITALSPIRIT"])
+hidden_abilities = Array[String](["STEADFAST"])
+specie_category = "Puppy"
+pokedex_description = "This Pokémon has lived with people since times long ago. It can sense when its Trainer is in the dumps and will stick close by its Trainer's side."
+egg_groups = Array[String](["Field"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 56.0
+hatch_steps = 3840

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://3kicgbe1uuae"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_x3ywa"]
+
+[resource]
+script = ExtResource("1_x3ywa")
+id = 727
+name = "Incineroar"
+weight = 83.0
+height = 1.8
+catch_rate = 45.0
+abilities = Array[String](["BLAZE"])
+hidden_abilities = Array[String](["INTIMIDATE"])
+specie_category = "Heel"
+pokedex_description = "Although it's rough mannered and egotistical, it finds beating down unworthy opponents boring. It gets motivated for stronger opponents."
+egg_groups = Array[String](["Field"])
+generation = 7
+growth_rate = "Parabolic"
+base_exp = 265.0
+hatch_steps = 3840

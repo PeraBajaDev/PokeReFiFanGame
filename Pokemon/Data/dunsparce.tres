@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dj4c8duhg55ac"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_bvvwf"]
+
+[resource]
+script = ExtResource("1_bvvwf")
+id = 206
+name = "Dunsparce"
+weight = 14.0
+height = 1.5
+catch_rate = 190.0
+abilities = Array[String](["SERENEGRACE", "RUNAWAY"])
+hidden_abilities = Array[String](["RATTLED"])
+specie_category = "Land Snake"
+pokedex_description = "Its drill-tipped tail is used to burrow into the ground backwards. This Pokémon is known to make its nest in complex shapes deep under the ground."
+egg_groups = Array[String](["Field"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 145.0
+hatch_steps = 5120

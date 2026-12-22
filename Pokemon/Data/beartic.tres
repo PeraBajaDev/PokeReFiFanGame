@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cn0rf8q56fpuy"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_0id2r"]
+
+[resource]
+script = ExtResource("1_0id2r")
+id = 614
+name = "Beartic"
+weight = 260.0
+height = 2.6
+catch_rate = 60.0
+abilities = Array[String](["SNOWCLOAK", "SLUSHRUSH"])
+hidden_abilities = Array[String](["SWIFTSWIM"])
+specie_category = "Freezing"
+pokedex_description = "It freezes its breath to create fangs and claws of ice to fight with. Cold northern areas are its habitat."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 177.0
+hatch_steps = 5120

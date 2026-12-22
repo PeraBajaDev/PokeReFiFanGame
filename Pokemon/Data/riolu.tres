@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://jo20u5kfnkic"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_sj37a"]
+
+[resource]
+script = ExtResource("1_sj37a")
+id = 447
+name = "Riolu"
+weight = 20.2
+height = 0.7
+catch_rate = 75.0
+abilities = Array[String](["STEADFAST", "INNERFOCUS"])
+hidden_abilities = Array[String](["PRANKSTER"])
+specie_category = "Emanation"
+pokedex_description = "The aura that emanates from its body intensifies to alert others if it is afraid or sad."
+egg_groups = Array[String](["Undiscovered"])
+generation = 4
+growth_rate = "Parabolic"
+base_exp = 57.0
+hatch_steps = 6400

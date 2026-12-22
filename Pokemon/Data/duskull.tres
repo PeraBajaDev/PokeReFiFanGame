@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cqyo7ida4y5fj"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_57hre"]
+
+[resource]
+script = ExtResource("1_57hre")
+id = 355
+name = "Duskull"
+weight = 15.0
+height = 0.8
+catch_rate = 190.0
+abilities = Array[String](["LEVITATE"])
+hidden_abilities = Array[String](["FRISK"])
+specie_category = "Requiem"
+pokedex_description = "A glare from its single scarlet eye makes even burly grown-ups freeze in utter fear. It is a nocturnal Pokémon that roams about under the cloak of darkness."
+egg_groups = Array[String](["Amorphous"])
+generation = 3
+growth_rate = "Fast"
+base_exp = 59.0
+hatch_steps = 6400

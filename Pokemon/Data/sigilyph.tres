@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://3tnjia84i5m"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_04wre"]
+
+[resource]
+script = ExtResource("1_04wre")
+id = 561
+name = "Sigilyph"
+weight = 14.0
+height = 1.4
+catch_rate = 45.0
+abilities = Array[String](["WONDERSKIN", "MAGICGUARD"])
+hidden_abilities = Array[String](["TINTEDLENS"])
+specie_category = "Avianoid"
+pokedex_description = "The guardians of an ancient city, they use their psychic power to attack enemies that invade their territory."
+egg_groups = Array[String](["Flying"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 172.0
+hatch_steps = 5120

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://hkdksn6v7lbv"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_ox5do"]
+
+[resource]
+script = ExtResource("1_ox5do")
+id = 718
+name = "Zygarde"
+weight = 305.0
+height = 5.0
+catch_rate = 3.0
+abilities = Array[String](["AURABREAK", "POWERCONSTRUCT"])
+specie_category = "Order"
+pokedex_description = "It's thought to be monitoring the ecosystem. There are rumors that even greater power lies hidden within it."
+egg_groups = Array[String](["Undiscovered"])
+generation = 6
+growth_rate = "Slow"
+base_exp = 300.0
+hatch_steps = 30720

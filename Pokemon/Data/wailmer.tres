@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://d3l1xolg7a8cx"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_6ywsn"]
+
+[resource]
+script = ExtResource("1_6ywsn")
+id = 320
+name = "Wailmer"
+weight = 130.0
+height = 2.0
+catch_rate = 125.0
+abilities = Array[String](["WATERVEIL", "OBLIVIOUS"])
+hidden_abilities = Array[String](["PRESSURE"])
+specie_category = "Ball Whale"
+pokedex_description = "While this Pokémon usually lives in the sea, it can survive on land, although not too long. It loses vitality if its body becomes dried out."
+egg_groups = Array[String](["Field", "Water2"])
+generation = 3
+growth_rate = "Fluctuating"
+base_exp = 80.0
+hatch_steps = 10240

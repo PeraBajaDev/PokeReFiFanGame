@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://buwl566da5xtr"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_bumr4"]
+
+[resource]
+script = ExtResource("1_bumr4")
+id = 535
+name = "Tympole"
+weight = 4.5
+height = 0.5
+catch_rate = 255.0
+abilities = Array[String](["SWIFTSWIM", "HYDRATION"])
+hidden_abilities = Array[String](["WATERABSORB"])
+specie_category = "Tadpole"
+pokedex_description = "By vibrating its cheeks, it emits sound waves imperceptible to humans. It uses the rhythm of these sounds to talk."
+egg_groups = Array[String](["Water1"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 59.0
+hatch_steps = 5120

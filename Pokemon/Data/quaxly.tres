@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dnf1jlgrtfcod"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_rm4we"]
+
+[resource]
+script = ExtResource("1_rm4we")
+id = 912
+name = "Quaxly"
+weight = 6.1
+height = 0.5
+catch_rate = 45.0
+abilities = Array[String](["TORRENT"])
+hidden_abilities = Array[String](["MOXIE"])
+specie_category = "Duckling"
+pokedex_description = "Its strong legs let it easily swim around in even fast-flowing rivers. It likes to keep things tidy and is prone to overthinking things."
+egg_groups = Array[String](["Flying", "Water1"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 62.0
+hatch_steps = 5120

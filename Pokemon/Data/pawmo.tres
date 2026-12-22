@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dpc8nehcnm5ur"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_gmyw3"]
+
+[resource]
+script = ExtResource("1_gmyw3")
+id = 922
+name = "Pawmo"
+weight = 6.5
+height = 0.4
+catch_rate = 80.0
+abilities = Array[String](["VOLTABSORB", "NATURALCURE"])
+hidden_abilities = Array[String](["IRONFIST"])
+specie_category = "Mouse"
+pokedex_description = "When its group is attacked, Pawmo is the first to leap into battle, defeating enemies with a fighting technique that utilizes electric shocks."
+egg_groups = Array[String](["Field"])
+generation = 9
+growth_rate = "Medium"
+base_exp = 123.0
+hatch_steps = 3840

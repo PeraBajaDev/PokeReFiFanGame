@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://huw3p8c2dhdd"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_3l7af"]
+
+[resource]
+script = ExtResource("1_3l7af")
+id = 667
+name = "Litleo"
+weight = 13.5
+height = 0.6
+catch_rate = 220.0
+abilities = Array[String](["RIVALRY", "UNNERVE"])
+hidden_abilities = Array[String](["MOXIE"])
+specie_category = "Lion Cub"
+pokedex_description = "They set off on their own from their pride and live by themselves to become stronger. These hot-blooded Pokémon are quick to fight."
+egg_groups = Array[String](["Field"])
+generation = 6
+growth_rate = "Parabolic"
+base_exp = 74.0
+hatch_steps = 5120

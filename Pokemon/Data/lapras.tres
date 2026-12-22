@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bhjael3p7a8aa"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_1yth1"]
+
+[resource]
+script = ExtResource("1_1yth1")
+id = 131
+name = "Lapras"
+weight = 220.0
+height = 2.5
+catch_rate = 45.0
+abilities = Array[String](["WATERABSORB", "SHELLARMOR"])
+hidden_abilities = Array[String](["HYDRATION"])
+specie_category = "Transport"
+pokedex_description = "People have driven Lapras almost to the point of extinction. In the evenings, it is said to sing plaintively as it seeks what few others of its kind still remain."
+egg_groups = Array[String](["Monster", "Water1"])
+generation = 1
+growth_rate = "Slow"
+base_exp = 187.0
+hatch_steps = 10240

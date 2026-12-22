@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bpqyciabmt5vf"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_7ao0q"]
+
+[resource]
+script = ExtResource("1_7ao0q")
+id = 875
+name = "Eiscue"
+weight = 89.0
+height = 1.4
+catch_rate = 60.0
+abilities = Array[String](["ICEFACE"])
+specie_category = "Penguin"
+pokedex_description = "It drifted in on the flow of ocean waters from a frigid place. It keeps its head iced constantly to make sure it stays nice and cold."
+egg_groups = Array[String](["Water1", "Field"])
+generation = 8
+growth_rate = "Slow"
+base_exp = 165.0
+hatch_steps = 6400

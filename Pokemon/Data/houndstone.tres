@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cb2xiq6j0hjfr"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_6o3pf"]
+
+[resource]
+script = ExtResource("1_6o3pf")
+id = 972
+name = "Houndstone"
+weight = 15.0
+height = 2.0
+catch_rate = 60.0
+abilities = Array[String](["SANDRUSH"])
+hidden_abilities = Array[String](["FLUFFY"])
+specie_category = "Ghost Dog"
+pokedex_description = "Houndstone spends most of its time sleeping in graveyards. Among all the dog Pokémon, this one is most loyal to its master."
+egg_groups = Array[String](["Field"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 171.0
+hatch_steps = 5120

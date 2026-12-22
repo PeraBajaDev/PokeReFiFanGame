@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cscc7goqorhkh"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_ng8pd"]
+
+[resource]
+script = ExtResource("1_ng8pd")
+id = 172
+name = "Pichu"
+weight = 2.0
+height = 0.3
+catch_rate = 190.0
+abilities = Array[String](["STATIC"])
+hidden_abilities = Array[String](["LIGHTNINGROD"])
+specie_category = "Tiny Mouse"
+pokedex_description = "It is still inept at retaining electricity. When it is startled, it discharges power accidentally. It gets better at holding power as it grows older."
+egg_groups = Array[String](["Undiscovered"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 41.0
+hatch_steps = 2560

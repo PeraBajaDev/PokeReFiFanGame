@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://0w70hid82psf"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_ewsoh"]
+
+[resource]
+script = ExtResource("1_ewsoh")
+id = 116
+name = "Horsea"
+weight = 8.0
+height = 0.4
+catch_rate = 225.0
+abilities = Array[String](["SWIFTSWIM", "SNIPER"])
+hidden_abilities = Array[String](["DAMP"])
+specie_category = "Dragon"
+pokedex_description = "By cleverly flicking the fins on its back side to side, it moves in any direction while facing forward. It spits ink to escape if it senses danger."
+egg_groups = Array[String](["Water1", "Dragon"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 59.0
+hatch_steps = 5120

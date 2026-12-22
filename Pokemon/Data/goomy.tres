@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bug77m6qjikeg"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_pse5k"]
+
+[resource]
+script = ExtResource("1_pse5k")
+id = 704
+name = "Goomy"
+weight = 2.8
+height = 0.3
+catch_rate = 45.0
+abilities = Array[String](["SAPSIPPER", "HYDRATION"])
+hidden_abilities = Array[String](["GOOEY"])
+specie_category = "Soft Tissue"
+pokedex_description = "Its source of protection is its slimy, germ-laden mucous membrane. Anyone who touches it needs some thorough hand-washing."
+egg_groups = Array[String](["Dragon"])
+generation = 6
+growth_rate = "Slow"
+base_exp = 60.0
+hatch_steps = 10240

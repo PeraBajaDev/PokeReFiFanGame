@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bgrush5bh05an"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_agtrk"]
+
+[resource]
+script = ExtResource("1_agtrk")
+id = 841
+name = "Flapple"
+weight = 1.0
+height = 0.3
+catch_rate = 45.0
+abilities = Array[String](["RIPEN", "GLUTTONY"])
+hidden_abilities = Array[String](["HUSTLE"])
+specie_category = "Apple Wing"
+pokedex_description = "It ate a sour apple, and that induced its evolution. In its cheeks, it stores an acid capable of causing chemical burns."
+egg_groups = Array[String](["Grass", "Dragon"])
+generation = 8
+growth_rate = "Erratic"
+base_exp = 170.0
+hatch_steps = 5120

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dj700e20v08ag"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_re4bm"]
+
+[resource]
+script = ExtResource("1_re4bm")
+id = 180
+name = "Flaaffy"
+weight = 13.3
+height = 0.8
+catch_rate = 120.0
+abilities = Array[String](["STATIC"])
+hidden_abilities = Array[String](["PLUS"])
+specie_category = "Wool"
+pokedex_description = "Its fleece quality changes to generate strong static electricity with a small amount of wool. The bare, slick parts of its hide are shielded against electricity."
+egg_groups = Array[String](["Monster", "Field"])
+generation = 2
+growth_rate = "Parabolic"
+base_exp = 128.0
+hatch_steps = 5120

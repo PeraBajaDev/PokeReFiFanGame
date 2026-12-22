@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bhi4rbd52lpnx"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_ve6iv"]
+
+[resource]
+script = ExtResource("1_ve6iv")
+id = 840
+name = "Applin"
+weight = 0.5
+height = 0.2
+catch_rate = 255.0
+abilities = Array[String](["RIPEN", "GLUTTONY"])
+hidden_abilities = Array[String](["BULLETPROOF"])
+specie_category = "Apple Core"
+pokedex_description = "It spends its entire life inside an apple. It hides from its natural enemies, bird Pokémon, by pretending it's just an apple and nothing more."
+egg_groups = Array[String](["Grass", "Dragon"])
+generation = 8
+growth_rate = "Erratic"
+base_exp = 52.0
+hatch_steps = 5120

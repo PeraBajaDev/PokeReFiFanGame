@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dqyjgvbid8nro"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_ru168"]
+
+[resource]
+script = ExtResource("1_ru168")
+id = 643
+name = "Reshiram"
+weight = 330.0
+height = 3.2
+catch_rate = 3.0
+abilities = Array[String](["TURBOBLAZE"])
+specie_category = "Vast White"
+pokedex_description = "When Reshiram's tail flares, the heat energy moves the atmosphere and changes the world's weather."
+egg_groups = Array[String](["Undiscovered"])
+generation = 5
+growth_rate = "Slow"
+base_exp = 340.0
+hatch_steps = 30720

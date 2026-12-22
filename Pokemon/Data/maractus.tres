@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cak8377y1lqox"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_hl8wl"]
+
+[resource]
+script = ExtResource("1_hl8wl")
+id = 556
+name = "Maractus"
+weight = 28.0
+height = 1.0
+catch_rate = 255.0
+abilities = Array[String](["WATERABSORB", "CHLOROPHYLL"])
+hidden_abilities = Array[String](["STORMDRAIN"])
+specie_category = "Cactus"
+pokedex_description = "Arid regions are their habitat. They move rhythmically, making a sound similar to maracas."
+egg_groups = Array[String](["Grass"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 161.0
+hatch_steps = 5120

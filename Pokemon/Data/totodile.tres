@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://c3oxr0tcop7pc"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_6i5rj"]
+
+[resource]
+script = ExtResource("1_6i5rj")
+id = 158
+name = "Totodile"
+weight = 9.5
+height = 0.6
+catch_rate = 45.0
+abilities = Array[String](["TORRENT"])
+hidden_abilities = Array[String](["SHEERFORCE"])
+specie_category = "Big Jaw"
+pokedex_description = "Despite its small body, Totodile's jaws are very powerful. While it may think it is just playfully nipping, its bite has enough strength to cause serious injury."
+egg_groups = Array[String](["Monster", "Water1"])
+generation = 2
+growth_rate = "Parabolic"
+base_exp = 63.0
+hatch_steps = 5120

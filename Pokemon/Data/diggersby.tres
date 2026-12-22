@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://wdq75waoo74p"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_yley6"]
+
+[resource]
+script = ExtResource("1_yley6")
+id = 660
+name = "Diggersby"
+weight = 42.4
+height = 1.0
+catch_rate = 127.0
+abilities = Array[String](["PICKUP", "CHEEKPOUCH"])
+hidden_abilities = Array[String](["HUGEPOWER"])
+specie_category = "Digging"
+pokedex_description = "As powerful as an excavator, its ears can reduce dense bedrock to rubble. When it's finished digging, it lounges lazily."
+egg_groups = Array[String](["Field"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 148.0
+hatch_steps = 3840

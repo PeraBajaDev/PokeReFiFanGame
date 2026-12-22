@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://c6s7bryii2nnu"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_n1bep"]
+
+[resource]
+script = ExtResource("1_n1bep")
+id = 757
+name = "Salandit"
+weight = 4.8
+height = 0.6
+catch_rate = 120.0
+abilities = Array[String](["CORROSION"])
+hidden_abilities = Array[String](["OBLIVIOUS"])
+specie_category = "Toxic Lizard"
+pokedex_description = "It burns its bodily fluids to create a poisonous gas. When its enemies become disoriented from inhaling the gas, it attacks them."
+egg_groups = Array[String](["Monster", "Dragon"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 64.0
+hatch_steps = 5120

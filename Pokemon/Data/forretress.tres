@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://57jxw2q4vywp"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_lahv7"]
+
+[resource]
+script = ExtResource("1_lahv7")
+id = 205
+name = "Forretress"
+weight = 125.8
+height = 1.2
+catch_rate = 75.0
+abilities = Array[String](["STURDY"])
+hidden_abilities = Array[String](["OVERCOAT"])
+specie_category = "Bagworm"
+pokedex_description = "It keeps itself inside its steel shell. The shell is opened when it is catching prey, but it is so quick that the shell's inside cannot be seen."
+egg_groups = Array[String](["Bug"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 163.0
+hatch_steps = 5120

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cpleetpfm3uuo"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_0sg4m"]
+
+[resource]
+script = ExtResource("1_0sg4m")
+id = 213
+name = "Shuckle"
+weight = 20.5
+height = 0.6
+catch_rate = 190.0
+abilities = Array[String](["STURDY", "GLUTTONY"])
+hidden_abilities = Array[String](["CONTRARY"])
+specie_category = "Mold"
+pokedex_description = "A Shuckle hides under rocks, keeping its body concealed inside its shell while eating stored berries. The berries mix with its body fluids to become a juice."
+egg_groups = Array[String](["Bug"])
+generation = 2
+growth_rate = "Parabolic"
+base_exp = 177.0
+hatch_steps = 5120

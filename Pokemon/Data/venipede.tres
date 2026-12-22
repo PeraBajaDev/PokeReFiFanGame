@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://2m7qi5kpquy8"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_2kjq6"]
+
+[resource]
+script = ExtResource("1_2kjq6")
+id = 543
+name = "Venipede"
+weight = 5.3
+height = 0.4
+catch_rate = 255.0
+abilities = Array[String](["POISONPOINT", "SWARM"])
+hidden_abilities = Array[String](["SPEEDBOOST"])
+specie_category = "Centipede"
+pokedex_description = "It discovers what is going on around it by using the feelers on its head and tail. It is brutally aggresive."
+egg_groups = Array[String](["Bug"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 52.0
+hatch_steps = 3840

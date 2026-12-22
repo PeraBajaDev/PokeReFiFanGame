@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cfio0kdbgjsrw"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_uj8ty"]
+
+[resource]
+script = ExtResource("1_uj8ty")
+id = 665
+name = "Spewpa"
+weight = 8.4
+height = 0.3
+catch_rate = 120.0
+abilities = Array[String](["SHEDSKIN"])
+hidden_abilities = Array[String](["FRIENDGUARD"])
+specie_category = "Scatterdust"
+pokedex_description = "It lives hidden within thicket shadows. When predators attack, it quickly bristles the fur covering its body in an effort to threaten them."
+egg_groups = Array[String](["Bug"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 75.0
+hatch_steps = 3840

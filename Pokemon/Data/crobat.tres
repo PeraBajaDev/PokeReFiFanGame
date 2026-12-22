@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cge2x3bx8xmmr"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_s0a48"]
+
+[resource]
+script = ExtResource("1_s0a48")
+id = 169
+name = "Crobat"
+weight = 75.0
+height = 1.8
+catch_rate = 90.0
+abilities = Array[String](["INNERFOCUS"])
+hidden_abilities = Array[String](["INFILTRATOR"])
+specie_category = "Bat"
+pokedex_description = "Over the course of evolution, its hind legs turned into wings. By alternately resting its front and rear wings, it can fly all day without having to stop."
+egg_groups = Array[String](["Flying"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 268.0
+hatch_steps = 3840

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://ew32k3kwk7ln"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_0k2qo"]
+
+[resource]
+script = ExtResource("1_0k2qo")
+id = 487
+name = "Giratina"
+weight = 750.0
+height = 4.5
+catch_rate = 3.0
+abilities = Array[String](["PRESSURE"])
+hidden_abilities = Array[String](["TELEPATHY"])
+specie_category = "Renegade"
+pokedex_description = "A Pokémon that is said to live in a world on the reverse side of ours. It appears in an ancient cemetery."
+egg_groups = Array[String](["Undiscovered"])
+generation = 4
+growth_rate = "Slow"
+base_exp = 340.0
+hatch_steps = 30720

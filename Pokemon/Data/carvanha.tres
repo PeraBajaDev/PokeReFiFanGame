@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cnfo8frbyxurn"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_rnu6c"]
+
+[resource]
+script = ExtResource("1_rnu6c")
+id = 318
+name = "Carvanha"
+weight = 20.8
+height = 0.8
+catch_rate = 225.0
+abilities = Array[String](["ROUGHSKIN"])
+hidden_abilities = Array[String](["SPEEDBOOST"])
+specie_category = "Savage"
+pokedex_description = "Carvanha attack ships in swarms, making them sink. Although it is said to be a very vicious Pokémon, it timidly flees as soon as it finds itself alone."
+egg_groups = Array[String](["Water2"])
+generation = 3
+growth_rate = "Slow"
+base_exp = 61.0
+hatch_steps = 5120

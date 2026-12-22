@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dfbi5dgrsp8bi"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_x6hr6"]
+
+[resource]
+script = ExtResource("1_x6hr6")
+id = 751
+name = "Dewpider"
+weight = 4.0
+height = 0.3
+catch_rate = 200.0
+abilities = Array[String](["WATERBUBBLE"])
+hidden_abilities = Array[String](["WATERABSORB"])
+specie_category = "Water Bubble"
+pokedex_description = "When two Dewpider meet, they display their water bubbles to each other. Then the one with the smaller bubble gets out of the other's way."
+egg_groups = Array[String](["Water1", "Bug"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 54.0
+hatch_steps = 3840

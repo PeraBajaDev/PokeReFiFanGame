@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://drn8qxg6fna61"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_2l3km"]
+
+[resource]
+script = ExtResource("1_2l3km")
+id = 782
+name = "Jangmo-o"
+weight = 29.7
+height = 0.6
+catch_rate = 45.0
+abilities = Array[String](["BULLETPROOF", "SOUNDPROOF"])
+hidden_abilities = Array[String](["OVERCOAT"])
+specie_category = "Scaly"
+pokedex_description = "It expresses its feelings by smacking its scales. Metallic sounds echo through the tall mountains where Jangmo-o lives."
+egg_groups = Array[String](["Dragon"])
+generation = 7
+growth_rate = "Slow"
+base_exp = 60.0
+hatch_steps = 10240

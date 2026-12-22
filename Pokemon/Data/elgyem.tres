@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bsasiw131v4bf"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_hed53"]
+
+[resource]
+script = ExtResource("1_hed53")
+id = 605
+name = "Elgyem"
+weight = 9.0
+height = 0.5
+catch_rate = 255.0
+abilities = Array[String](["TELEPATHY", "SYNCHRONIZE"])
+hidden_abilities = Array[String](["ANALYTIC"])
+specie_category = "Cerebral"
+pokedex_description = "This Pokémon had never been seen until it appeared from far in the desert 50 years ago."
+egg_groups = Array[String](["Humanlike"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 67.0
+hatch_steps = 5120

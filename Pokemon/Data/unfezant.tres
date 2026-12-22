@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dotxrliiqwwy5"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_fqc62"]
+
+[resource]
+script = ExtResource("1_fqc62")
+id = 521
+name = "Unfezant"
+weight = 29.0
+height = 1.2
+catch_rate = 45.0
+abilities = Array[String](["BIGPECKS", "SUPERLUCK"])
+hidden_abilities = Array[String](["RIVALRY"])
+specie_category = "Proud"
+pokedex_description = "Males have plumage on their heads. They will never let themselves feel close to anyone other than their Trainers."
+egg_groups = Array[String](["Flying"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 244.0
+hatch_steps = 3840

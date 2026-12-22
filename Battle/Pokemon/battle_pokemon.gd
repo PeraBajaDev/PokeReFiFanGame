@@ -45,7 +45,6 @@ func _init(pokemon_resource: PokemonResource) -> void:
 	_special_defense = pokemon_resource.base_stats.special_defense
 	_speed = pokemon_resource.base_stats.speed
 	name = pokemon_resource.info.name
-	moves.assign(pokemon_resource.learnset)
 
 
 func apply_damage(amount: int) -> void:

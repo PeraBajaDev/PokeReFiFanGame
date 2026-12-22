@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://qelfrldo4b72"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_p6x0h"]
+
+[resource]
+script = ExtResource("1_p6x0h")
+id = 635
+name = "Hydreigon"
+weight = 160.0
+height = 1.8
+catch_rate = 45.0
+abilities = Array[String](["LEVITATE"])
+specie_category = "Brutal"
+pokedex_description = "The heads on their arms do not have brains. They use all three heads to consume and destroy everything."
+egg_groups = Array[String](["Dragon"])
+generation = 5
+growth_rate = "Slow"
+base_exp = 300.0
+hatch_steps = 10240

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dtx44wjiywru3"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_5o4sn"]
+
+[resource]
+script = ExtResource("1_5o4sn")
+id = 462
+name = "Magnezone"
+weight = 180.0
+height = 1.2
+catch_rate = 30.0
+abilities = Array[String](["MAGNETPULL", "STURDY"])
+hidden_abilities = Array[String](["ANALYTIC"])
+specie_category = "Magnet Area"
+pokedex_description = "It evolved from exposure to a special magnetic field. Three units generate magnetism."
+egg_groups = Array[String](["Mineral"])
+generation = 4
+growth_rate = "Medium"
+base_exp = 268.0
+hatch_steps = 5120

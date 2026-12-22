@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://c1mn6pbkvjtx6"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_rt6bv"]
+
+[resource]
+script = ExtResource("1_rt6bv")
+id = 505
+name = "Watchog"
+weight = 27.0
+height = 1.1
+catch_rate = 255.0
+abilities = Array[String](["ILLUMINATE", "KEENEYE"])
+hidden_abilities = Array[String](["ANALYTIC"])
+specie_category = "Lookout"
+pokedex_description = "They make the patterns on their bodies shine in order to threaten predators. Keen eyesight lets them see in the dark."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 147.0
+hatch_steps = 5120

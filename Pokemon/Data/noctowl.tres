@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://hpwmremvrtnm"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_mrwwp"]
+
+[resource]
+script = ExtResource("1_mrwwp")
+id = 164
+name = "Noctowl"
+weight = 40.8
+height = 1.6
+catch_rate = 90.0
+abilities = Array[String](["INSOMNIA", "KEENEYE"])
+hidden_abilities = Array[String](["TINTEDLENS"])
+specie_category = "Owl"
+pokedex_description = "It unfailingly catches prey in darkness. Noctowl owe their success to superior vision that allows them to see in minimal light, and to their supple and silent wings."
+egg_groups = Array[String](["Flying"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 158.0
+hatch_steps = 3840

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://c8atsfppfmso4"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_u3qy7"]
+
+[resource]
+script = ExtResource("1_u3qy7")
+id = 785
+name = "Tapu Koko"
+weight = 20.5
+height = 1.8
+catch_rate = 3.0
+abilities = Array[String](["ELECTRICSURGE"])
+hidden_abilities = Array[String](["TELEPATHY"])
+specie_category = "Land Spirit"
+pokedex_description = "Although it's called a guardian deity, if a person or Pokémon puts it in a bad mood, it will become a malevolent deity and attack."
+egg_groups = Array[String](["Undiscovered"])
+generation = 7
+growth_rate = "Slow"
+base_exp = 285.0
+hatch_steps = 3840

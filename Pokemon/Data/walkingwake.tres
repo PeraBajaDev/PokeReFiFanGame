@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cpnsdhsk2qgu2"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_1eaok"]
+
+[resource]
+script = ExtResource("1_1eaok")
+id = 1009
+name = "Walking Wake"
+weight = 280.0
+height = 3.5
+catch_rate = 5.0
+abilities = Array[String](["PROTOSYNTHESIS"])
+specie_category = "Paradox"
+pokedex_description = "This ferocious creature is shrouded in mystery. It's named after an aquatic monster mentioned in an old expedition journal."
+egg_groups = Array[String](["Undiscovered"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 295.0
+hatch_steps = 12800

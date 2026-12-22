@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dadyiaa6l1cye"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_ahmnj"]
+
+[resource]
+script = ExtResource("1_ahmnj")
+id = 253
+name = "Grovyle"
+weight = 21.6
+height = 0.9
+catch_rate = 45.0
+abilities = Array[String](["OVERGROW"])
+hidden_abilities = Array[String](["UNBURDEN"])
+specie_category = "Wood Gecko"
+pokedex_description = "Leaves grow out of this Pokémon's body. They help obscure a Grovyle from the eyes of its enemies while it is in a thickly overgrown forest."
+egg_groups = Array[String](["Monster", "Dragon"])
+generation = 3
+growth_rate = "Parabolic"
+base_exp = 142.0
+hatch_steps = 5120

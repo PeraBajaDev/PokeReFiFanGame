@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://5r3m4c8bjuri"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_wlqxs"]
+
+[resource]
+script = ExtResource("1_wlqxs")
+id = 343
+name = "Baltoy"
+weight = 21.5
+height = 0.5
+catch_rate = 255.0
+abilities = Array[String](["LEVITATE"])
+specie_category = "Clay Doll"
+pokedex_description = "A Baltoy moves by spinning on its single foot. It has been depicted in murals adorning the walls of a once-bustling city in an ancient age."
+egg_groups = Array[String](["Mineral"])
+generation = 3
+growth_rate = "Medium"
+base_exp = 60.0
+hatch_steps = 5120

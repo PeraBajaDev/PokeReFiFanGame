@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://db2xawpcqt0s6"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_qa5li"]
+
+[resource]
+script = ExtResource("1_qa5li")
+id = 390
+name = "Chimchar"
+weight = 6.2
+height = 0.5
+catch_rate = 45.0
+abilities = Array[String](["BLAZE"])
+hidden_abilities = Array[String](["IRONFIST"])
+specie_category = "Chimp"
+pokedex_description = "It agilely scales sheer cliffs to live atop craggy mountains. Its fire is put out when it sleeps."
+egg_groups = Array[String](["Field", "Humanlike"])
+generation = 4
+growth_rate = "Parabolic"
+base_exp = 62.0
+hatch_steps = 5120

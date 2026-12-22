@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://o7324wv1joj"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_xe5tr"]
+
+[resource]
+script = ExtResource("1_xe5tr")
+id = 1024
+name = "Terapagos"
+weight = 6.5
+height = 0.2
+catch_rate = 255.0
+abilities = Array[String](["TERASHIFT"])
+specie_category = "Tera"
+pokedex_description = "Terapagos protects itself using its power to transform energy into hard crystals. This Pokémon is the source of the Terastal phenomenon."
+egg_groups = Array[String](["Undiscovered"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 90.0
+hatch_steps = 1280

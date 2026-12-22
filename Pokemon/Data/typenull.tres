@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://calgfgju0evnt"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_putvh"]
+
+[resource]
+script = ExtResource("1_putvh")
+id = 772
+name = "Type: Null"
+weight = 120.5
+height = 1.9
+catch_rate = 3.0
+abilities = Array[String](["BATTLEARMOR"])
+specie_category = "Synthetic"
+pokedex_description = "The heavy control mask it wears suppresses its intrinsic capabilities. This Pokémon has some hidden special power."
+egg_groups = Array[String](["Undiscovered"])
+generation = 7
+growth_rate = "Slow"
+base_exp = 107.0
+hatch_steps = 30720

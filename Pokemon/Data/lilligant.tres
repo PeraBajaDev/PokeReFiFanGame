@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://c8rmecxnw3k6h"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_61u4a"]
+
+[resource]
+script = ExtResource("1_61u4a")
+id = 549
+name = "Lilligant"
+weight = 16.3
+height = 1.1
+catch_rate = 75.0
+abilities = Array[String](["CHLOROPHYLL", "OWNTEMPO"])
+hidden_abilities = Array[String](["LEAFGUARD"])
+specie_category = "Flowering"
+pokedex_description = "The fragrance of the garland on its head has a relaxing effect. It withers if a Trainer does not take good care of it."
+egg_groups = Array[String](["Grass"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 168.0
+hatch_steps = 5120

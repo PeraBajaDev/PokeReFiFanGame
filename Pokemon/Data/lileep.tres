@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://7urbcupf0n54"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_l5ug2"]
+
+[resource]
+script = ExtResource("1_l5ug2")
+id = 345
+name = "Lileep"
+weight = 23.8
+height = 1.0
+catch_rate = 45.0
+abilities = Array[String](["SUCTIONCUPS"])
+hidden_abilities = Array[String](["STORMDRAIN"])
+specie_category = "Sea Lily"
+pokedex_description = "It disguises itself as seaweed by making its tentacles sway. Unsuspecting prey that come too close are swallowed whole. It became extinct 100 million years ago."
+egg_groups = Array[String](["Water3"])
+generation = 3
+growth_rate = "Erratic"
+base_exp = 71.0
+hatch_steps = 7680

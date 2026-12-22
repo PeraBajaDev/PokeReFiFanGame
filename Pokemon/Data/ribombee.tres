@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://d1k260b0mlosr"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_mn5do"]
+
+[resource]
+script = ExtResource("1_mn5do")
+id = 743
+name = "Ribombee"
+weight = 0.5
+height = 0.2
+catch_rate = 75.0
+abilities = Array[String](["HONEYGATHER", "SHIELDDUST"])
+hidden_abilities = Array[String](["SWEETVEIL"])
+specie_category = "Bee Fly"
+pokedex_description = "Rain makes pollen damp, so Ribombee hates rain. When it sees ominous clouds, it finds a hollow in a tree, where it waits stock-still."
+egg_groups = Array[String](["Bug", "Fairy"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 162.0
+hatch_steps = 5120

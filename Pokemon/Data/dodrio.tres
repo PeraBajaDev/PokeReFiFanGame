@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://lt6a8t3fjacr"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_yoxxu"]
+
+[resource]
+script = ExtResource("1_yoxxu")
+id = 85
+name = "Dodrio"
+weight = 85.2
+height = 1.8
+catch_rate = 45.0
+abilities = Array[String](["RUNAWAY", "EARLYBIRD"])
+hidden_abilities = Array[String](["TANGLEDFEET"])
+specie_category = "Triple Bird"
+pokedex_description = "A peculiar Pokémon species with three heads. It vigorously races across grassy plains even in arid seasons with little rainfall."
+egg_groups = Array[String](["Flying"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 165.0
+hatch_steps = 5120

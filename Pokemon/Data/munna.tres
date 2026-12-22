@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://dtt2f14rf7g3s"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_gggug"]
+
+[resource]
+script = ExtResource("1_gggug")
+id = 517
+name = "Munna"
+weight = 23.3
+height = 0.6
+catch_rate = 190.0
+abilities = Array[String](["FOREWARN", "SYNCHRONIZE"])
+hidden_abilities = Array[String](["TELEPATHY"])
+specie_category = "Dream Eater"
+pokedex_description = "It eats the dreams of people and Pokémon. When it eats a pleasant dreams, it expels pink-colored mist."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Fast"
+base_exp = 58.0
+hatch_steps = 2560

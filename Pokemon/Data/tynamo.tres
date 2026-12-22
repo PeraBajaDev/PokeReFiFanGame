@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cnbvcrty2pda6"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_olmlp"]
+
+[resource]
+script = ExtResource("1_olmlp")
+id = 602
+name = "Tynamo"
+weight = 0.3
+height = 0.2
+catch_rate = 190.0
+abilities = Array[String](["LEVITATE"])
+specie_category = "EleFish"
+pokedex_description = "These Pokémon move in schools. They have an electricity-generating organ, so they discharge electricity if in danger."
+egg_groups = Array[String](["Amorphous"])
+generation = 5
+growth_rate = "Slow"
+base_exp = 55.0
+hatch_steps = 5120

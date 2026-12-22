@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://be6mjniwkg4e8"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_jevvh"]
+
+[resource]
+script = ExtResource("1_jevvh")
+id = 104
+name = "Cubone"
+weight = 6.5
+height = 0.4
+catch_rate = 190.0
+abilities = Array[String](["ROCKHEAD", "LIGHTNINGROD"])
+hidden_abilities = Array[String](["BATTLEARMOR"])
+specie_category = "Lonely"
+pokedex_description = "It pines for the mother it will never see again. Seeing a likeness of its mother in the full moon, it cries. The stains on the skull it wears are from its tears."
+egg_groups = Array[String](["Monster"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 64.0
+hatch_steps = 5120

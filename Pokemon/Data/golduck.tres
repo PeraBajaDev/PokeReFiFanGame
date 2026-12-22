@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://upsimiafe7ah"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_c07rr"]
+
+[resource]
+script = ExtResource("1_c07rr")
+id = 55
+name = "Golduck"
+weight = 76.6
+height = 1.7
+catch_rate = 75.0
+abilities = Array[String](["DAMP", "CLOUDNINE"])
+hidden_abilities = Array[String](["SWIFTSWIM"])
+specie_category = "Duck"
+pokedex_description = "A Golduck is an adept swimmer. It sometimes joins competitive swimmers in training. It uses psychic powers when its forehead shimmers with light."
+egg_groups = Array[String](["Water1", "Field"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 175.0
+hatch_steps = 5120

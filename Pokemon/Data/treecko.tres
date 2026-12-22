@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://cy6ag831c1hmy"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_fpaks"]
+
+[resource]
+script = ExtResource("1_fpaks")
+id = 252
+name = "Treecko"
+weight = 5.0
+height = 0.5
+catch_rate = 45.0
+abilities = Array[String](["OVERGROW"])
+hidden_abilities = Array[String](["UNBURDEN"])
+specie_category = "Wood Gecko"
+pokedex_description = "It makes its nest in a giant tree in the forest. It ferociously guards against anything nearing its territory. It is said to be the protector of the trees."
+egg_groups = Array[String](["Monster", "Dragon"])
+generation = 3
+growth_rate = "Parabolic"
+base_exp = 62.0
+hatch_steps = 5120

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://djomuaw182u81"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_k1tbg"]
+
+[resource]
+script = ExtResource("1_k1tbg")
+id = 137
+name = "Porygon"
+weight = 36.5
+height = 0.8
+catch_rate = 45.0
+abilities = Array[String](["TRACE", "DOWNLOAD"])
+hidden_abilities = Array[String](["ANALYTIC"])
+specie_category = "Virtual"
+pokedex_description = "It is capable of reverting itself entirely back to program data in order to enter cyberspace. A Porygon is copy-protected so it cannot be duplicated."
+egg_groups = Array[String](["Mineral"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 79.0
+hatch_steps = 5120

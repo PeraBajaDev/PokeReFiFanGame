@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://bytawli2fj5b5"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_7ky5k"]
+
+[resource]
+script = ExtResource("1_7ky5k")
+id = 651
+name = "Quilladin"
+weight = 29.0
+height = 0.7
+catch_rate = 45.0
+abilities = Array[String](["OVERGROW"])
+hidden_abilities = Array[String](["BULLETPROOF"])
+specie_category = "Spiny Armor"
+pokedex_description = "They strengthen their lower bodies by running into one another. They are very kind and won't start fights."
+egg_groups = Array[String](["Field"])
+generation = 6
+growth_rate = "Parabolic"
+base_exp = 142.0
+hatch_steps = 5120

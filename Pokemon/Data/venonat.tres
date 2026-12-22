@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://iwq0ldarmc0f"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_7s7m8"]
+
+[resource]
+script = ExtResource("1_7s7m8")
+id = 48
+name = "Venonat"
+weight = 30.0
+height = 1.0
+catch_rate = 190.0
+abilities = Array[String](["COMPOUNDEYES", "TINTEDLENS"])
+hidden_abilities = Array[String](["RUNAWAY"])
+specie_category = "Insect"
+pokedex_description = "Its coat of thin, stiff hair that covers its entire body is said to have evolved for protection. Its large eyes never fail to spot even miniscule prey."
+egg_groups = Array[String](["Bug"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 61.0
+hatch_steps = 5120

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://n8sb1hkrxp1m"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_jc2qk"]
+
+[resource]
+script = ExtResource("1_jc2qk")
+id = 68
+name = "Machamp"
+weight = 130.0
+height = 1.6
+catch_rate = 45.0
+abilities = Array[String](["GUTS", "NOGUARD"])
+hidden_abilities = Array[String](["STEADFAST"])
+specie_category = "Superpower"
+pokedex_description = "It is impossible to defend against punches and chops doled out by its four arms. Its fighting spirit flares up when it faces a tough opponent."
+egg_groups = Array[String](["Humanlike"])
+generation = 1
+growth_rate = "Parabolic"
+base_exp = 253.0
+hatch_steps = 5120

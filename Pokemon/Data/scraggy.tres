@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="PokemonInfoResource" format=3 uid="uid://byanvkw3qrjqn"]
+
+[ext_resource type="Script" uid="uid://bd6ljbhr4fiwj" path="res://Pokemon/Scripts/pokemon_info_resource.gd" id="1_q52ks"]
+
+[resource]
+script = ExtResource("1_q52ks")
+id = 559
+name = "Scraggy"
+weight = 11.8
+height = 0.6
+catch_rate = 180.0
+abilities = Array[String](["SHEDSKIN", "MOXIE"])
+hidden_abilities = Array[String](["INTIMIDATE"])
+specie_category = "Shedding"
+pokedex_description = "It immediately headbutts anyone that makes eye contact with it. Its skull is massively thick."
+egg_groups = Array[String](["Field", "Dragon"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 70.0
+hatch_steps = 3840
