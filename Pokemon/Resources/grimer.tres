@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://b3eit0c8x6b06"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_um3mx"]
+
+[resource]
+script = ExtResource("1_um3mx")
+types = Array[int]([7])
+id = 88
+name = "Grimer"
+weight = 30.0
+height = 0.9
+abilities = Array[String](["STENCH", "STICKYHOLD"])
+hidden_abilities = Array[String](["POISONTOUCH"])
+catch_rate = 190.0
+specie_category = "Sludge"
+pokedex_description = "Born from polluted sludge in the sea, Grimer's favorite food is anything filthy. They feed on wastewater pumped out from factories."
+egg_groups = Array[String](["Amorphous"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 65.0
+hatch_steps = 5120
+health_points = 80
+attack = 80
+defense = 50
+special_attack = 40
+special_defense = 50
+speed = 25

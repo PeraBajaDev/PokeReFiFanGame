@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://rvupesrrqrb8"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_fom35"]
+
+[resource]
+script = ExtResource("1_fom35")
+types = Array[int]([11, 15])
+id = 920
+name = "Lokix"
+weight = 17.5
+height = 1.0
+abilities = Array[String](["SWARM"])
+hidden_abilities = Array[String](["TINTEDLENS"])
+catch_rate = 30.0
+specie_category = "Grasshopper"
+pokedex_description = "When it decides to fight all out, it stands on its previously folded legs to enter Showdown Mode. It neutralizes its enemies in short order."
+egg_groups = Array[String](["Bug"])
+generation = 9
+growth_rate = "Medium"
+base_exp = 158.0
+hatch_steps = 5120
+health_points = 71
+attack = 102
+defense = 78
+special_attack = 52
+special_defense = 55
+speed = 92

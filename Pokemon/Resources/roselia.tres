@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://lrbo3m0t17hh"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_r62cr"]
+
+[resource]
+script = ExtResource("1_r62cr")
+types = Array[int]([4, 7])
+id = 315
+name = "Roselia"
+weight = 2.0
+height = 0.3
+abilities = Array[String](["NATURALCURE", "POISONPOINT"])
+hidden_abilities = Array[String](["LEAFGUARD"])
+catch_rate = 150.0
+specie_category = "Thorn"
+pokedex_description = "A Roselia that drinks nutritionally rich springwater blooms with lovely flowers. The fragrance of its flowers has the effect of making its foes careless."
+egg_groups = Array[String](["Fairy", "Grass"])
+generation = 3
+growth_rate = "Parabolic"
+base_exp = 140.0
+hatch_steps = 5120
+health_points = 50
+attack = 60
+defense = 45
+special_attack = 100
+special_defense = 80
+speed = 65

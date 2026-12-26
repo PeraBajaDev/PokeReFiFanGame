@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://8msddklerb4v"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_0niqj"]
+
+[resource]
+script = ExtResource("1_0niqj")
+types = Array[int]([6])
+id = 766
+name = "Passimian"
+weight = 82.8
+height = 2.0
+abilities = Array[String](["RECEIVER"])
+hidden_abilities = Array[String](["DEFIANT"])
+catch_rate = 45.0
+specie_category = "Teamwork"
+pokedex_description = "Berries are its weapons as well as the staple of its diet. The one that can throw a berry the farthest is the boss of the troop."
+egg_groups = Array[String](["Field"])
+generation = 7
+growth_rate = "Slow"
+base_exp = 172.0
+hatch_steps = 5120
+health_points = 100
+attack = 120
+defense = 90
+special_attack = 40
+special_defense = 60
+speed = 80

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://unbo53vq84la"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_g3prh"]
+
+[resource]
+script = ExtResource("1_g3prh")
+types = Array[int]([13, 15])
+id = 442
+name = "Spiritomb"
+weight = 108.0
+height = 1.0
+abilities = Array[String](["PRESSURE"])
+hidden_abilities = Array[String](["INFILTRATOR"])
+catch_rate = 100.0
+specie_category = "Forbidden"
+pokedex_description = "A Pokémon that was formed by 108 spirits. It is bound to a fissure in an odd keystone."
+egg_groups = Array[String](["Amorphous"])
+generation = 4
+growth_rate = "Medium"
+base_exp = 170.0
+hatch_steps = 7680
+health_points = 50
+attack = 92
+defense = 108
+special_attack = 92
+special_defense = 108
+speed = 35

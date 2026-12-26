@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://7uv5hs0t3aqy"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_tju3d"]
+
+[resource]
+script = ExtResource("1_tju3d")
+types = Array[int]([14, 9])
+id = 384
+name = "Rayquaza"
+weight = 206.5
+height = 7.0
+abilities = Array[String](["AIRLOCK"])
+catch_rate = 45.0
+specie_category = "Sky High"
+pokedex_description = "A Pokémon that flies endlessly in the ozone layer. It is said it would descend to the ground if Kyogre and Groudon were to fight."
+egg_groups = Array[String](["Undiscovered"])
+generation = 3
+growth_rate = "Slow"
+base_exp = 340.0
+hatch_steps = 30720
+health_points = 105
+attack = 150
+defense = 90
+special_attack = 150
+special_defense = 90
+speed = 95

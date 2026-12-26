@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cdnmyhbipac0p"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_7l534"]
+
+[resource]
+script = ExtResource("1_7l534")
+types = Array[int]([4, 0])
+id = 930
+name = "Arboliva"
+weight = 48.2
+height = 1.4
+abilities = Array[String](["SEEDSOWER"])
+hidden_abilities = Array[String](["HARVEST"])
+catch_rate = 45.0
+specie_category = "Olive"
+pokedex_description = "This calm Pokémon is very compassionate. It will share its delicious, nutrient-rich oil with weakened Pokémon."
+egg_groups = Array[String](["Grass"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 255.0
+hatch_steps = 5120
+health_points = 78
+attack = 69
+defense = 90
+special_attack = 125
+special_defense = 109
+speed = 39

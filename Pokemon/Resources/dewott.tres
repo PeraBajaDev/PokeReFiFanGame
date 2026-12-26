@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cev1jtcbdc8ip"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_p5jso"]
+
+[resource]
+script = ExtResource("1_p5jso")
+types = Array[int]([2])
+id = 502
+name = "Dewott"
+weight = 24.5
+height = 0.8
+abilities = Array[String](["TORRENT"])
+hidden_abilities = Array[String](["SHELLARMOR"])
+catch_rate = 45.0
+specie_category = "Discipline"
+pokedex_description = "Scalchop techniques differ from one Dewott to another. It never neglects maintaining its scalchops."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 145.0
+hatch_steps = 5120
+health_points = 75
+attack = 75
+defense = 60
+special_attack = 83
+special_defense = 60
+speed = 60

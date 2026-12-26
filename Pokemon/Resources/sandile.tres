@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://d3amnfy55koq1"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_4p0oq"]
+
+[resource]
+script = ExtResource("1_4p0oq")
+types = Array[int]([8, 15])
+id = 551
+name = "Sandile"
+weight = 15.2
+height = 0.7
+abilities = Array[String](["INTIMIDATE", "MOXIE"])
+hidden_abilities = Array[String](["ANGERPOINT"])
+catch_rate = 180.0
+specie_category = "Desert Croc"
+pokedex_description = "It moves along below the sand's surface, except for its nose and eyes. A dark membrane shields its eyes from the sun."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 58.0
+hatch_steps = 5120
+health_points = 50
+attack = 72
+defense = 35
+special_attack = 35
+special_defense = 35
+speed = 65

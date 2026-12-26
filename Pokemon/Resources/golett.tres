@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cya5d55hpxwim"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_r1p5t"]
+
+[resource]
+script = ExtResource("1_r1p5t")
+types = Array[int]([8, 13])
+id = 622
+name = "Golett"
+weight = 92.0
+height = 1.0
+abilities = Array[String](["IRONFIST", "KLUTZ"])
+hidden_abilities = Array[String](["NOGUARD"])
+catch_rate = 190.0
+specie_category = "Automaton"
+pokedex_description = "These Pokémon are thought to have been created by the science of an ancient and mysterious civilization."
+egg_groups = Array[String](["Mineral"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 61.0
+hatch_steps = 6400
+health_points = 59
+attack = 74
+defense = 50
+special_attack = 35
+special_defense = 50
+speed = 35

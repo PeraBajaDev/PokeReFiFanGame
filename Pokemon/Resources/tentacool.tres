@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dwtdnkxho5lkh"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ls80s"]
+
+[resource]
+script = ExtResource("1_ls80s")
+types = Array[int]([2, 7])
+id = 72
+name = "Tentacool"
+weight = 45.5
+height = 0.9
+abilities = Array[String](["CLEARBODY", "LIQUIDOOZE"])
+hidden_abilities = Array[String](["RAINDISH"])
+catch_rate = 190.0
+specie_category = "Jellyfish"
+pokedex_description = "Its body is almost entirely composed of water. It ensnares its foe with its two long tentacles, then stabs with the poison stingers at their tips."
+egg_groups = Array[String](["Water3"])
+generation = 1
+growth_rate = "Slow"
+base_exp = 67.0
+hatch_steps = 5120
+health_points = 40
+attack = 40
+defense = 35
+special_attack = 50
+special_defense = 100
+speed = 70

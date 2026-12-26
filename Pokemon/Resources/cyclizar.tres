@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cpt6qyoif8o43"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_hp0jv"]
+
+[resource]
+script = ExtResource("1_hp0jv")
+types = Array[int]([14, 0])
+id = 967
+name = "Cyclizar"
+weight = 63.0
+height = 1.6
+abilities = Array[String](["SHEDSKIN"])
+hidden_abilities = Array[String](["REGENERATOR"])
+catch_rate = 190.0
+specie_category = "Mount"
+pokedex_description = "Apparently Cyclizar has been allowing people to ride on its back since ancient times. Depictions of this have been found in 10,000-year-old murals."
+egg_groups = Array[String](["Field"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 175.0
+hatch_steps = 7680
+health_points = 70
+attack = 95
+defense = 65
+special_attack = 85
+special_defense = 65
+speed = 121

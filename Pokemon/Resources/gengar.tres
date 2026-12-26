@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://wbgpvnm8m27w"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_r1h3p"]
+
+[resource]
+script = ExtResource("1_r1h3p")
+types = Array[int]([13, 7])
+id = 94
+name = "Gengar"
+weight = 40.5
+height = 1.5
+abilities = Array[String](["CURSEDBODY"])
+catch_rate = 45.0
+specie_category = "Shadow"
+pokedex_description = "Deep in the night, your shadow cast by a streetlight may suddenly overtake you. It is actually a Gengar running past you, pretending to be your shadow."
+egg_groups = Array[String](["Amorphous"])
+generation = 1
+growth_rate = "Parabolic"
+base_exp = 250.0
+hatch_steps = 5120
+health_points = 60
+attack = 65
+defense = 60
+special_attack = 130
+special_defense = 75
+speed = 110

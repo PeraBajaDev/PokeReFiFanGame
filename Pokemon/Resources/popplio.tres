@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://ddok35x2bw3h4"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_bco70"]
+
+[resource]
+script = ExtResource("1_bco70")
+types = Array[int]([2])
+id = 728
+name = "Popplio"
+weight = 7.5
+height = 0.4
+abilities = Array[String](["TORRENT"])
+hidden_abilities = Array[String](["LIQUIDVOICE"])
+catch_rate = 45.0
+specie_category = "Sea Lion"
+pokedex_description = "This Pokémon snorts body fluids from its nose, blowing balloons to smash into its foes. It's famous for being a hard worker."
+egg_groups = Array[String](["Water1", "Field"])
+generation = 7
+growth_rate = "Parabolic"
+base_exp = 64.0
+hatch_steps = 3840
+health_points = 50
+attack = 54
+defense = 54
+special_attack = 66
+special_defense = 56
+speed = 40

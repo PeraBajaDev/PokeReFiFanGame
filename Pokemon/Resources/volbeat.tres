@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://jnhw1j7bwq1"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_47sj0"]
+
+[resource]
+script = ExtResource("1_47sj0")
+types = Array[int]([11])
+id = 313
+name = "Volbeat"
+weight = 17.7
+height = 0.7
+abilities = Array[String](["ILLUMINATE", "SWARM"])
+hidden_abilities = Array[String](["PRANKSTER"])
+catch_rate = 150.0
+specie_category = "Firefly"
+pokedex_description = "With their taillights lit, Volbeat fly in a swarm, drawing geometric designs in the night sky. They move their nests if their pond water becomes dirty."
+egg_groups = Array[String](["Bug", "Humanlike"])
+generation = 3
+growth_rate = "Erratic"
+base_exp = 151.0
+hatch_steps = 3840
+health_points = 65
+attack = 73
+defense = 75
+special_attack = 47
+special_defense = 85
+speed = 85

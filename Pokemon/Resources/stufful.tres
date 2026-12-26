@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://8klgckoyr2ft"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_j5wju"]
+
+[resource]
+script = ExtResource("1_j5wju")
+types = Array[int]([0, 6])
+id = 759
+name = "Stufful"
+weight = 6.8
+height = 0.5
+abilities = Array[String](["FLUFFY", "KLUTZ"])
+hidden_abilities = Array[String](["CUTECHARM"])
+catch_rate = 140.0
+specie_category = "Flailing"
+pokedex_description = "Despite its adorable appearance, when it gets angry and flails about, its arms and legs could knock a pro wrestler sprawling."
+egg_groups = Array[String](["Field"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 68.0
+hatch_steps = 3840
+health_points = 70
+attack = 75
+defense = 50
+special_attack = 45
+special_defense = 50
+speed = 50

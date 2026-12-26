@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://841evbqw0nwe"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ycddp"]
+
+[resource]
+script = ExtResource("1_ycddp")
+types = Array[int]([3, 14])
+id = 880
+name = "Dracozolt"
+weight = 190.0
+height = 1.8
+abilities = Array[String](["VOLTABSORB", "HUSTLE"])
+hidden_abilities = Array[String](["SANDRUSH"])
+catch_rate = 45.0
+specie_category = "Fossil"
+pokedex_description = "In ancient times, it was unbeatable thanks to its powerful lower body, but it went extinct anyway after it depleted all its plant-based food sources."
+egg_groups = Array[String](["Undiscovered"])
+generation = 8
+growth_rate = "Slow"
+base_exp = 177.0
+hatch_steps = 8960
+health_points = 90
+attack = 100
+defense = 90
+special_attack = 80
+special_defense = 70
+speed = 75

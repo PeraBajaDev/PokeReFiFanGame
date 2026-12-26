@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://ba8cly5jmubjt"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_5keld"]
+
+[resource]
+script = ExtResource("1_5keld")
+types = Array[int]([1])
+id = 498
+name = "Tepig"
+weight = 9.9
+height = 0.5
+abilities = Array[String](["BLAZE"])
+hidden_abilities = Array[String](["THICKFAT"])
+catch_rate = 45.0
+specie_category = "Fire Pig"
+pokedex_description = "It blows fire through its nose. When it catches a cold, the fire becomes pitch-black smoke instead."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 62.0
+hatch_steps = 5120
+health_points = 65
+attack = 63
+defense = 45
+special_attack = 45
+special_defense = 45
+speed = 45

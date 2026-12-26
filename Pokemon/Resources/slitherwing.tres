@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://ds486mtl45yq6"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_wldtc"]
+
+[resource]
+script = ExtResource("1_wldtc")
+types = Array[int]([11, 6])
+id = 988
+name = "Slither Wing"
+weight = 92.0
+height = 3.2
+abilities = Array[String](["PROTOSYNTHESIS"])
+catch_rate = 30.0
+specie_category = "Paradox"
+pokedex_description = "This Pokémon somewhat resembles an ancient form of Volcarona that was introduced in a dubious magazine."
+egg_groups = Array[String](["Undiscovered"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 285.0
+hatch_steps = 12800
+health_points = 85
+attack = 135
+defense = 79
+special_attack = 85
+special_defense = 105
+speed = 81

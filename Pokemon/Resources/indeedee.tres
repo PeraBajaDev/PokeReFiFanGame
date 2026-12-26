@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dkr8kjcn6qwe6"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_0jcgt"]
+
+[resource]
+script = ExtResource("1_0jcgt")
+types = Array[int]([10, 0])
+id = 876
+name = "Indeedee"
+weight = 28.0
+height = 0.9
+abilities = Array[String](["INNERFOCUS", "SYNCHRONIZE"])
+hidden_abilities = Array[String](["PSYCHICSURGE"])
+catch_rate = 30.0
+specie_category = "Emotion"
+pokedex_description = "It uses the horns on its head to sense the emotions of others. Males will act as valets for those they serve, looking after their every need."
+egg_groups = Array[String](["Fairy"])
+generation = 8
+growth_rate = "Fast"
+base_exp = 166.0
+hatch_steps = 10240
+health_points = 60
+attack = 65
+defense = 55
+special_attack = 105
+special_defense = 95
+speed = 95

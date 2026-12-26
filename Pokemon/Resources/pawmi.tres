@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://qj72xlcv6k6a"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ifkxq"]
+
+[resource]
+script = ExtResource("1_ifkxq")
+types = Array[int]([3])
+id = 921
+name = "Pawmi"
+weight = 2.5
+height = 0.3
+abilities = Array[String](["STATIC", "NATURALCURE"])
+hidden_abilities = Array[String](["IRONFIST"])
+catch_rate = 190.0
+specie_category = "Mouse"
+pokedex_description = "It has underdeveloped electric sacs on its cheeks. These sacs can produce electricity only if Pawmi rubs them furiously with the pads on its forepaws."
+egg_groups = Array[String](["Field"])
+generation = 9
+growth_rate = "Medium"
+base_exp = 48.0
+hatch_steps = 3840
+health_points = 45
+attack = 50
+defense = 20
+special_attack = 40
+special_defense = 25
+speed = 60

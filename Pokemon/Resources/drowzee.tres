@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cts704k87obi"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_e7w1n"]
+
+[resource]
+script = ExtResource("1_e7w1n")
+types = Array[int]([10])
+id = 96
+name = "Drowzee"
+weight = 32.4
+height = 1.0
+abilities = Array[String](["INSOMNIA", "FOREWARN"])
+hidden_abilities = Array[String](["INNERFOCUS"])
+catch_rate = 190.0
+specie_category = "Hypnosis"
+pokedex_description = "If your nose becomes itchy while you are sleeping, it's a sure sign that a Drowzee is standing above your pillow and trying to eat your dream through your nostrils."
+egg_groups = Array[String](["Humanlike"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 66.0
+hatch_steps = 5120
+health_points = 60
+attack = 48
+defense = 45
+special_attack = 43
+special_defense = 90
+speed = 42

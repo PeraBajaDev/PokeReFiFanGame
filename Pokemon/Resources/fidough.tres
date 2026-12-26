@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c57n3341v04a4"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ocy77"]
+
+[resource]
+script = ExtResource("1_ocy77")
+types = Array[int]([17])
+id = 926
+name = "Fidough"
+weight = 10.9
+height = 0.3
+abilities = Array[String](["OWNTEMPO"])
+hidden_abilities = Array[String](["KLUTZ"])
+catch_rate = 190.0
+specie_category = "Puppy"
+pokedex_description = "This Pokémon is smooth and moist to the touch. Yeast in Fidough's breath induces fermentation in the Pokémon's vicinity."
+egg_groups = Array[String](["Field", "Mineral"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 62.0
+hatch_steps = 5120
+health_points = 37
+attack = 55
+defense = 70
+special_attack = 30
+special_defense = 55
+speed = 65

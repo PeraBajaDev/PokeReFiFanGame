@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cvobd8siskwg7"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_5s0tc"]
+
+[resource]
+script = ExtResource("1_5s0tc")
+types = Array[int]([4, 16])
+id = 598
+name = "Ferrothorn"
+weight = 110.0
+height = 1.0
+abilities = Array[String](["IRONBARBS"])
+hidden_abilities = Array[String](["ANTICIPATION"])
+catch_rate = 90.0
+specie_category = "Thorn Pod"
+pokedex_description = "They attach themselves to cave ceilings, firing steel spikes at targets passing beneath them."
+egg_groups = Array[String](["Grass", "Mineral"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 171.0
+hatch_steps = 5120
+health_points = 74
+attack = 94
+defense = 131
+special_attack = 54
+special_defense = 116
+speed = 20

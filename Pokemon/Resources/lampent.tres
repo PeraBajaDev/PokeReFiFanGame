@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://crh7fy2osmwxd"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_0nmsc"]
+
+[resource]
+script = ExtResource("1_0nmsc")
+types = Array[int]([13, 1])
+id = 608
+name = "Lampent"
+weight = 13.0
+height = 0.6
+abilities = Array[String](["FLASHFIRE", "FLAMEBODY"])
+hidden_abilities = Array[String](["INFILTRATOR"])
+catch_rate = 90.0
+specie_category = "Lamp"
+pokedex_description = "It arrives near the moment of death and steals spirit from the body."
+egg_groups = Array[String](["Amorphous"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 130.0
+hatch_steps = 5120
+health_points = 60
+attack = 40
+defense = 60
+special_attack = 95
+special_defense = 60
+speed = 55

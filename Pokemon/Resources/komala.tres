@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://sdyf7lm724up"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_reh5p"]
+
+[resource]
+script = ExtResource("1_reh5p")
+types = Array[int]([0])
+id = 775
+name = "Komala"
+weight = 19.9
+height = 0.4
+abilities = Array[String](["COMATOSE"])
+catch_rate = 45.0
+specie_category = "Drowsing"
+pokedex_description = "It remains asleep from birth to death as a result of the sedative properties of the leaves that form its diet."
+egg_groups = Array[String](["Field"])
+generation = 7
+growth_rate = "Slow"
+base_exp = 168.0
+hatch_steps = 5120
+health_points = 65
+attack = 115
+defense = 65
+special_attack = 75
+special_defense = 95
+speed = 65

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bkcupx7srj2hw"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_qryb4"]
+
+[resource]
+script = ExtResource("1_qryb4")
+types = Array[int]([11, 9])
+id = 165
+name = "Ledyba"
+weight = 10.8
+height = 1.0
+abilities = Array[String](["SWARM", "EARLYBIRD"])
+hidden_abilities = Array[String](["RATTLED"])
+catch_rate = 255.0
+specie_category = "Five Star"
+pokedex_description = "Ledyba communicate using a fluid that they secrete from where the legs join the body. They are said to convey feelings to others by altering the fluid's scent."
+egg_groups = Array[String](["Bug"])
+generation = 2
+growth_rate = "Fast"
+base_exp = 53.0
+hatch_steps = 3840
+health_points = 40
+attack = 20
+defense = 30
+special_attack = 40
+special_defense = 80
+speed = 55

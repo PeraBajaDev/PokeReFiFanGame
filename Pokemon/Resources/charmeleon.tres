@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://d4lkh16pia31r"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_mgc8k"]
+
+[resource]
+script = ExtResource("1_mgc8k")
+types = Array[int]([1])
+id = 5
+name = "Charmeleon"
+weight = 19.0
+height = 1.1
+abilities = Array[String](["BLAZE"])
+hidden_abilities = Array[String](["SOLARPOWER"])
+catch_rate = 45.0
+specie_category = "Flame"
+pokedex_description = "Without pity, its sharp claws destroy foes. If it encounters a strong enemy, it becomes agitated, and the flame on its tail flares with a bluish white color."
+egg_groups = Array[String](["Monster", "Dragon"])
+generation = 1
+growth_rate = "Parabolic"
+base_exp = 142.0
+hatch_steps = 5120
+health_points = 58
+attack = 64
+defense = 58
+special_attack = 80
+special_defense = 65
+speed = 80

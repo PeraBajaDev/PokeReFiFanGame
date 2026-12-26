@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cwtpbje3mxv3m"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_j1wai"]
+
+[resource]
+script = ExtResource("1_j1wai")
+types = Array[int]([4])
+id = 465
+name = "Tangrowth"
+weight = 128.6
+height = 2.0
+abilities = Array[String](["CHLOROPHYLL", "LEAFGUARD"])
+hidden_abilities = Array[String](["REGENERATOR"])
+catch_rate = 30.0
+specie_category = "Vine"
+pokedex_description = "It ensnares prey by extending arms made of vines. Losing arms to predators does not trouble it."
+egg_groups = Array[String](["Grass"])
+generation = 4
+growth_rate = "Medium"
+base_exp = 187.0
+hatch_steps = 5120
+health_points = 100
+attack = 100
+defense = 125
+special_attack = 110
+special_defense = 50
+speed = 50

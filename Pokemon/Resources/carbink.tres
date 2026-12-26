@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://m1brj78n7xy6"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_2simu"]
+
+[resource]
+script = ExtResource("1_2simu")
+types = Array[int]([12, 17])
+id = 703
+name = "Carbink"
+weight = 5.7
+height = 0.3
+abilities = Array[String](["CLEARBODY"])
+hidden_abilities = Array[String](["STURDY"])
+catch_rate = 60.0
+specie_category = "Jewel"
+pokedex_description = "Born from the high temperatures and pressures deep underground, it defends itself by firing beams from the jewel part of its body."
+egg_groups = Array[String](["Fairy", "Mineral"])
+generation = 6
+growth_rate = "Slow"
+base_exp = 100.0
+hatch_steps = 6400
+health_points = 50
+attack = 50
+defense = 150
+special_attack = 50
+special_defense = 150
+speed = 50

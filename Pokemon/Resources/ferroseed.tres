@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://da7ktifm8m2o7"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_3w7pa"]
+
+[resource]
+script = ExtResource("1_3w7pa")
+types = Array[int]([4, 16])
+id = 597
+name = "Ferroseed"
+weight = 18.8
+height = 0.6
+abilities = Array[String](["IRONBARBS"])
+catch_rate = 255.0
+specie_category = "Thorn Seed"
+pokedex_description = "They stick their spikes into cave walls and absorb the minerals they find in the rock."
+egg_groups = Array[String](["Grass", "Mineral"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 61.0
+hatch_steps = 5120
+health_points = 44
+attack = 50
+defense = 91
+special_attack = 24
+special_defense = 86
+speed = 10

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dg7h5u5efdfab"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ewtrl"]
+
+[resource]
+script = ExtResource("1_ewtrl")
+types = Array[int]([14, 6])
+id = 783
+name = "Hakamo-o"
+weight = 47.0
+height = 1.2
+abilities = Array[String](["BULLETPROOF", "SOUNDPROOF"])
+hidden_abilities = Array[String](["OVERCOAT"])
+catch_rate = 45.0
+specie_category = "Scaly"
+pokedex_description = "It sheds and regrows its scales on a continuous basis. The scales become harder and sharper each time they're regrown."
+egg_groups = Array[String](["Dragon"])
+generation = 7
+growth_rate = "Slow"
+base_exp = 147.0
+hatch_steps = 10240
+health_points = 55
+attack = 75
+defense = 90
+special_attack = 65
+special_defense = 70
+speed = 65

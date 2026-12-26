@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bltxvqd3eb4p6"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_rou4i"]
+
+[resource]
+script = ExtResource("1_rou4i")
+types = Array[int]([2, 7])
+id = 73
+name = "Tentacruel"
+weight = 55.0
+height = 1.6
+abilities = Array[String](["CLEARBODY", "LIQUIDOOZE"])
+hidden_abilities = Array[String](["RAINDISH"])
+catch_rate = 60.0
+specie_category = "Jellyfish"
+pokedex_description = "It lives in complex rock formations on the ocean floor and traps prey using its 80 tentacles. Its red orbs glow when it grows excited or agitated."
+egg_groups = Array[String](["Water3"])
+generation = 1
+growth_rate = "Slow"
+base_exp = 180.0
+hatch_steps = 5120
+health_points = 80
+attack = 70
+defense = 65
+special_attack = 80
+special_defense = 120
+speed = 100

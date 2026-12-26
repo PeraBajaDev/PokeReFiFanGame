@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c3f6f20ux5qcl"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ny0hv"]
+
+[resource]
+script = ExtResource("1_ny0hv")
+types = Array[int]([0])
+id = 241
+name = "Miltank"
+weight = 75.5
+height = 1.2
+abilities = Array[String](["THICKFAT", "SCRAPPY"])
+hidden_abilities = Array[String](["SAPSIPPER"])
+catch_rate = 45.0
+specie_category = "Milk Cow"
+pokedex_description = "It gives over five gallons of milk daily. Its sweet milk is enjoyed by children and adults alike. People who can't drink milk turn it into yogurt and eat it instead."
+egg_groups = Array[String](["Field"])
+generation = 2
+growth_rate = "Slow"
+base_exp = 172.0
+hatch_steps = 5120
+health_points = 95
+attack = 80
+defense = 105
+special_attack = 40
+special_defense = 70
+speed = 100

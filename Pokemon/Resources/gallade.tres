@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dkxqvdo8lfuss"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_fqu2c"]
+
+[resource]
+script = ExtResource("1_fqu2c")
+types = Array[int]([10, 6])
+id = 475
+name = "Gallade"
+weight = 52.0
+height = 1.6
+abilities = Array[String](["STEADFAST", "SHARPNESS"])
+hidden_abilities = Array[String](["JUSTIFIED"])
+catch_rate = 45.0
+specie_category = "Blade"
+pokedex_description = "A master of courtesy and swordsmanship, it fights using extending swords on its elbows."
+egg_groups = Array[String](["Humanlike", "Amorphous"])
+generation = 4
+growth_rate = "Slow"
+base_exp = 259.0
+hatch_steps = 5120
+health_points = 68
+attack = 125
+defense = 65
+special_attack = 65
+special_defense = 115
+speed = 80

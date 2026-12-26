@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cdt7brd8pur7q"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_m8uur"]
+
+[resource]
+script = ExtResource("1_m8uur")
+types = Array[int]([8, 15])
+id = 552
+name = "Krokorok"
+weight = 33.4
+height = 1.0
+abilities = Array[String](["INTIMIDATE", "MOXIE"])
+hidden_abilities = Array[String](["ANGERPOINT"])
+catch_rate = 90.0
+specie_category = "Desert Croc"
+pokedex_description = "The special membrane covering its eyes can sense the heat of objects, so it can see its surroundings, even in darkness."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 123.0
+hatch_steps = 5120
+health_points = 60
+attack = 82
+defense = 45
+special_attack = 45
+special_defense = 45
+speed = 74

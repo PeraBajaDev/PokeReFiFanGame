@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cfgwr6fuom7sq"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_cbf44"]
+
+[resource]
+script = ExtResource("1_cbf44")
+types = Array[int]([2, 13])
+id = 902
+name = "Basculegion"
+weight = 110.0
+height = 3.0
+abilities = Array[String](["SWIFTSWIM", "ADAPTABILITY"])
+hidden_abilities = Array[String](["MOLDBREAKER"])
+catch_rate = 45.0
+specie_category = "Big Fish"
+pokedex_description = "This Pokémon is cloaked in the souls of its comrades who perished during a punishing journey to the river of their birth."
+egg_groups = Array[String](["Water2"])
+generation = 8
+growth_rate = "Medium"
+base_exp = 265.0
+hatch_steps = 10240
+health_points = 120
+attack = 112
+defense = 65
+special_attack = 80
+special_defense = 75
+speed = 78

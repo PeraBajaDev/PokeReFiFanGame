@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cgb2wd0q3ef2j"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_clvjt"]
+
+[resource]
+script = ExtResource("1_clvjt")
+types = Array[int]([5])
+id = 583
+name = "Vanillish"
+weight = 41.0
+height = 1.1
+abilities = Array[String](["ICEBODY", "SNOWCLOAK"])
+hidden_abilities = Array[String](["WEAKARMOR"])
+catch_rate = 120.0
+specie_category = "Icy Snow"
+pokedex_description = "It conceals itself from enemy eyes by creating many small ice particles and hiding among them."
+egg_groups = Array[String](["Mineral"])
+generation = 5
+growth_rate = "Slow"
+base_exp = 138.0
+hatch_steps = 5120
+health_points = 51
+attack = 65
+defense = 65
+special_attack = 80
+special_defense = 75
+speed = 59

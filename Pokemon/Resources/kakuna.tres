@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bp3e6051egv1p"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_mkrsy"]
+
+[resource]
+script = ExtResource("1_mkrsy")
+types = Array[int]([11, 7])
+id = 14
+name = "Kakuna"
+weight = 10.0
+height = 0.6
+abilities = Array[String](["SHEDSKIN"])
+catch_rate = 120.0
+specie_category = "Cocoon"
+pokedex_description = "It remains virtually immobile while it clings to a tree. However, on the inside, it busily prepares for evolution. This is evident from how hot its shell becomes."
+egg_groups = Array[String](["Bug"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 72.0
+hatch_steps = 3840
+health_points = 45
+attack = 25
+defense = 50
+special_attack = 25
+special_defense = 25
+speed = 35

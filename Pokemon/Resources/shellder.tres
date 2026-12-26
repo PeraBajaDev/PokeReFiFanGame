@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://ccsq6bo1bfptk"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_xg6ob"]
+
+[resource]
+script = ExtResource("1_xg6ob")
+types = Array[int]([2])
+id = 90
+name = "Shellder"
+weight = 4.0
+height = 0.3
+abilities = Array[String](["SHELLARMOR", "SKILLLINK"])
+hidden_abilities = Array[String](["OVERCOAT"])
+catch_rate = 190.0
+specie_category = "Bivalve"
+pokedex_description = "At night, it burrows a hole in the seafloor with its broad tongue to make a place to sleep. While asleep, it closes its shell, but leaves its tongue hanging out."
+egg_groups = Array[String](["Water3"])
+generation = 1
+growth_rate = "Slow"
+base_exp = 61.0
+hatch_steps = 5120
+health_points = 30
+attack = 65
+defense = 100
+special_attack = 45
+special_defense = 25
+speed = 40

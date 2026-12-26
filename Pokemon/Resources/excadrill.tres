@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c8mmmo6dnijl"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_y8e52"]
+
+[resource]
+script = ExtResource("1_y8e52")
+types = Array[int]([8, 16])
+id = 530
+name = "Excadrill"
+weight = 40.4
+height = 0.7
+abilities = Array[String](["SANDRUSH", "SANDFORCE"])
+hidden_abilities = Array[String](["MOLDBREAKER"])
+catch_rate = 60.0
+specie_category = "Subterrene"
+pokedex_description = "More than 300 feet below the surface, they build mazelike nests. Their activity can be destructive to subway tunnels."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 178.0
+hatch_steps = 5120
+health_points = 110
+attack = 135
+defense = 60
+special_attack = 50
+special_defense = 65
+speed = 88

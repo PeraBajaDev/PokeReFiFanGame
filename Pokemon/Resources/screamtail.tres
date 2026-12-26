@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://8v660bjayiat"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ux7s5"]
+
+[resource]
+script = ExtResource("1_ux7s5")
+types = Array[int]([17, 10])
+id = 985
+name = "Scream Tail"
+weight = 8.0
+height = 1.2
+abilities = Array[String](["PROTOSYNTHESIS"])
+catch_rate = 50.0
+specie_category = "Paradox"
+pokedex_description = "There has been only one reported sighting of this Pokémon. It resembles a mysterious creature depicted in an old expedition journal."
+egg_groups = Array[String](["Undiscovered"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 285.0
+hatch_steps = 12800
+health_points = 115
+attack = 65
+defense = 99
+special_attack = 65
+special_defense = 115
+speed = 111

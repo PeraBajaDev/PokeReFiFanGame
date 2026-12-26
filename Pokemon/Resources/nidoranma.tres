@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://5m487ubbko0v"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_4twq7"]
+
+[resource]
+script = ExtResource("1_4twq7")
+types = Array[int]([7])
+id = 32
+name = "Nidoran♂"
+weight = 9.0
+height = 0.5
+abilities = Array[String](["POISONPOINT", "RIVALRY"])
+hidden_abilities = Array[String](["HUSTLE"])
+catch_rate = 235.0
+specie_category = "Poison Pin"
+pokedex_description = "The male Nidoran has developed muscles that freely move its ears in any direction. Even the slightest sound does not escape this Pokémon's notice."
+egg_groups = Array[String](["Monster", "Field"])
+generation = 1
+growth_rate = "Parabolic"
+base_exp = 55.0
+hatch_steps = 5120
+health_points = 46
+attack = 57
+defense = 40
+special_attack = 40
+special_defense = 40
+speed = 50

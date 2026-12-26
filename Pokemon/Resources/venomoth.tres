@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cd8jx7j67lgka"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_514js"]
+
+[resource]
+script = ExtResource("1_514js")
+types = Array[int]([11, 7])
+id = 49
+name = "Venomoth"
+weight = 12.5
+height = 1.5
+abilities = Array[String](["SHIELDDUST", "TINTEDLENS"])
+hidden_abilities = Array[String](["WONDERSKIN"])
+catch_rate = 75.0
+specie_category = "Poison Moth"
+pokedex_description = "Venomoth are nocturnal--they only are active at night. Their favorite prey are insects that gather around streetlights, attracted by the light in the darkness."
+egg_groups = Array[String](["Bug"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 158.0
+hatch_steps = 5120
+health_points = 70
+attack = 65
+defense = 60
+special_attack = 90
+special_defense = 75
+speed = 90

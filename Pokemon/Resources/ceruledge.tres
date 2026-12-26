@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://b2a4h4qixwsl0"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ju7hu"]
+
+[resource]
+script = ExtResource("1_ju7hu")
+types = Array[int]([1, 13])
+id = 937
+name = "Ceruledge"
+weight = 62.0
+height = 1.6
+abilities = Array[String](["FLASHFIRE"])
+hidden_abilities = Array[String](["WEAKARMOR"])
+catch_rate = 25.0
+specie_category = "Fire Blades"
+pokedex_description = "An old set of armor steeped in grudges caused this Pokémon's evolution. Ceruledge cuts its enemies to pieces without mercy."
+egg_groups = Array[String](["Humanlike"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 263.0
+hatch_steps = 8960
+health_points = 75
+attack = 125
+defense = 80
+special_attack = 60
+special_defense = 100
+speed = 85

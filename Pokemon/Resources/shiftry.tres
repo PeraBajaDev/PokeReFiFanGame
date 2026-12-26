@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cupisjd0yy621"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_6jy85"]
+
+[resource]
+script = ExtResource("1_6jy85")
+types = Array[int]([4, 15])
+id = 275
+name = "Shiftry"
+weight = 59.6
+height = 1.3
+abilities = Array[String](["CHLOROPHYLL", "WINDRIDER"])
+hidden_abilities = Array[String](["PICKPOCKET"])
+catch_rate = 45.0
+specie_category = "Wicked"
+pokedex_description = "It is said to arrive on chilly, wintry winds. Feared from long ago as the guardian of forests, this Pokémon lives in a deep forest where people do not venture."
+egg_groups = Array[String](["Field", "Grass"])
+generation = 3
+growth_rate = "Parabolic"
+base_exp = 240.0
+hatch_steps = 3840
+health_points = 90
+attack = 100
+defense = 60
+special_attack = 90
+special_defense = 60
+speed = 80

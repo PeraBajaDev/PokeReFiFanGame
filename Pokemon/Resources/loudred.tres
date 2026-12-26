@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://brscnjdcw2pq5"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_72qqn"]
+
+[resource]
+script = ExtResource("1_72qqn")
+types = Array[int]([0])
+id = 294
+name = "Loudred"
+weight = 40.5
+height = 1.0
+abilities = Array[String](["SOUNDPROOF"])
+hidden_abilities = Array[String](["SCRAPPY"])
+catch_rate = 120.0
+specie_category = "Big Voice"
+pokedex_description = "It positions the round speakers on its head to assail foes with ultrasonic waves at massive volume. It builds power by stomping the ground."
+egg_groups = Array[String](["Monster", "Field"])
+generation = 3
+growth_rate = "Parabolic"
+base_exp = 126.0
+hatch_steps = 5120
+health_points = 84
+attack = 71
+defense = 43
+special_attack = 71
+special_defense = 43
+speed = 48

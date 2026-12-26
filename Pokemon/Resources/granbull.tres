@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://coeqglj05k1h4"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ybs3p"]
+
+[resource]
+script = ExtResource("1_ybs3p")
+types = Array[int]([17])
+id = 210
+name = "Granbull"
+weight = 48.7
+height = 1.4
+abilities = Array[String](["INTIMIDATE", "QUICKFEET"])
+hidden_abilities = Array[String](["RATTLED"])
+catch_rate = 75.0
+specie_category = "Fairy"
+pokedex_description = "It has a particularly well-developed lower jaw. The huge fangs are heavy, causing it to tilt its head. Unless it is startled, it will not try to bite."
+egg_groups = Array[String](["Field", "Fairy"])
+generation = 2
+growth_rate = "Fast"
+base_exp = 158.0
+hatch_steps = 5120
+health_points = 90
+attack = 120
+defense = 75
+special_attack = 60
+special_defense = 60
+speed = 45

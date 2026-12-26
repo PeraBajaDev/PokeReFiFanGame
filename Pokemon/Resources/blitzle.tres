@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bqgbcpvbn1ta1"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_pi84i"]
+
+[resource]
+script = ExtResource("1_pi84i")
+types = Array[int]([3])
+id = 522
+name = "Blitzle"
+weight = 29.8
+height = 0.8
+abilities = Array[String](["LIGHTNINGROD", "MOTORDRIVE"])
+hidden_abilities = Array[String](["SAPSIPPER"])
+catch_rate = 190.0
+specie_category = "Electrified"
+pokedex_description = "When thunderclouds cover the sky, it will appear. It can catch lightning with its mane and store the electricity."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 59.0
+hatch_steps = 5120
+health_points = 45
+attack = 60
+defense = 32
+special_attack = 50
+special_defense = 32
+speed = 76

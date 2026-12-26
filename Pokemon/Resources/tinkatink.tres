@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://ygs582nhyc6f"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_v77te"]
+
+[resource]
+script = ExtResource("1_v77te")
+types = Array[int]([17, 16])
+id = 957
+name = "Tinkatink"
+weight = 8.9
+height = 0.4
+abilities = Array[String](["MOLDBREAKER", "OWNTEMPO"])
+hidden_abilities = Array[String](["PICKPOCKET"])
+catch_rate = 190.0
+specie_category = "Metalsmith"
+pokedex_description = "This Pokémon pounds iron scraps together to make a hammer. It will remake the hammer again and again until it's satisfied with the result."
+egg_groups = Array[String](["Fairy"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 59.0
+hatch_steps = 5120
+health_points = 50
+attack = 45
+defense = 45
+special_attack = 35
+special_defense = 64
+speed = 58

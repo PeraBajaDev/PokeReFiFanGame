@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bqtsgh12pacyg"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_fgr5b"]
+
+[resource]
+script = ExtResource("1_fgr5b")
+types = Array[int]([6])
+id = 66
+name = "Machop"
+weight = 19.5
+height = 0.8
+abilities = Array[String](["GUTS", "NOGUARD"])
+hidden_abilities = Array[String](["STEADFAST"])
+catch_rate = 180.0
+specie_category = "Superpower"
+pokedex_description = "It continually undertakes strenuous training to master all forms of martial arts. Its strength lets it easily hoist a sumo wrestler onto its shoulders."
+egg_groups = Array[String](["Humanlike"])
+generation = 1
+growth_rate = "Parabolic"
+base_exp = 61.0
+hatch_steps = 5120
+health_points = 70
+attack = 80
+defense = 50
+special_attack = 35
+special_defense = 35
+speed = 35

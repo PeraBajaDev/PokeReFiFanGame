@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://lrnkt2baihgy"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_knio8"]
+
+[resource]
+script = ExtResource("1_knio8")
+types = Array[int]([0, 9])
+id = 84
+name = "Doduo"
+weight = 39.2
+height = 1.4
+abilities = Array[String](["RUNAWAY", "EARLYBIRD"])
+hidden_abilities = Array[String](["TANGLEDFEET"])
+catch_rate = 190.0
+specie_category = "Twin Bird"
+pokedex_description = "Even while eating or sleeping, one of the heads remains always vigilant for any sign of danger. When threatened, it flees at over 60 miles per hour."
+egg_groups = Array[String](["Flying"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 62.0
+hatch_steps = 5120
+health_points = 35
+attack = 85
+defense = 45
+special_attack = 35
+special_defense = 35
+speed = 75

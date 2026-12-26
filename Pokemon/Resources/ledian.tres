@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c5ne8ppbpgma2"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_h0t4n"]
+
+[resource]
+script = ExtResource("1_h0t4n")
+types = Array[int]([11, 9])
+id = 166
+name = "Ledian"
+weight = 35.6
+height = 1.4
+abilities = Array[String](["SWARM", "EARLYBIRD"])
+hidden_abilities = Array[String](["IRONFIST"])
+catch_rate = 90.0
+specie_category = "Five Star"
+pokedex_description = "It is said that in lands with clean air, where the stars fill the sky, there live many Ledian. For good reason, they use the light of the stars as energy."
+egg_groups = Array[String](["Bug"])
+generation = 2
+growth_rate = "Fast"
+base_exp = 137.0
+hatch_steps = 3840
+health_points = 55
+attack = 35
+defense = 50
+special_attack = 55
+special_defense = 110
+speed = 85

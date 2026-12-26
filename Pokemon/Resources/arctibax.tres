@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://71vb5i53qwgx"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_k47yw"]
+
+[resource]
+script = ExtResource("1_k47yw")
+types = Array[int]([14, 5])
+id = 997
+name = "Arctibax"
+weight = 30.0
+height = 0.8
+abilities = Array[String](["THERMALEXCHANGE"])
+hidden_abilities = Array[String](["ICEBODY"])
+catch_rate = 25.0
+specie_category = "Ice Fin"
+pokedex_description = "Arctibax freezes the air around it, protecting its face with an ice mask and turning its dorsal fin into a blade of ice."
+egg_groups = Array[String](["Dragon", "Mineral"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 148.0
+hatch_steps = 10240
+health_points = 90
+attack = 95
+defense = 66
+special_attack = 45
+special_defense = 65
+speed = 62

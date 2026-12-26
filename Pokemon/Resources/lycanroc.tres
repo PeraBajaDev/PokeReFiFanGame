@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cf0rmjp1s8etj"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_3njvr"]
+
+[resource]
+script = ExtResource("1_3njvr")
+types = Array[int]([12])
+id = 745
+name = "Lycanroc"
+weight = 25.0
+height = 0.8
+abilities = Array[String](["KEENEYE", "SANDRUSH"])
+hidden_abilities = Array[String](["STEADFAST"])
+catch_rate = 90.0
+specie_category = "Wolf"
+pokedex_description = "Its quick movements confuse its enemies. Well equipped with claws and fangs, it also uses the sharp rocks in its mane as weapons."
+egg_groups = Array[String](["Field"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 170.0
+hatch_steps = 3840
+health_points = 75
+attack = 115
+defense = 65
+special_attack = 55
+special_defense = 65
+speed = 112

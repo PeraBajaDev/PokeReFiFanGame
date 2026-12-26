@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dt73g4xgxicxw"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_06doe"]
+
+[resource]
+script = ExtResource("1_06doe")
+types = Array[int]([15, 9])
+id = 630
+name = "Mandibuzz"
+weight = 39.5
+height = 1.2
+abilities = Array[String](["BIGPECKS", "OVERCOAT"])
+hidden_abilities = Array[String](["WEAKARMOR"])
+catch_rate = 60.0
+specie_category = "Bone Vulture"
+pokedex_description = "Watching from the sky, they swoop to strike weakened Pokémon on the ground. They decorate themselves with bones."
+egg_groups = Array[String](["Flying"])
+generation = 5
+growth_rate = "Slow"
+base_exp = 179.0
+hatch_steps = 5120
+health_points = 110
+attack = 65
+defense = 105
+special_attack = 55
+special_defense = 95
+speed = 80

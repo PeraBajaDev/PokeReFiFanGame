@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c3rb15iaa3hxq"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_0h8jc"]
+
+[resource]
+script = ExtResource("1_0h8jc")
+types = Array[int]([4, 9])
+id = 187
+name = "Hoppip"
+weight = 0.5
+height = 0.4
+abilities = Array[String](["CHLOROPHYLL", "LEAFGUARD"])
+hidden_abilities = Array[String](["INFILTRATOR"])
+catch_rate = 255.0
+specie_category = "Cottonweed"
+pokedex_description = "This Pokémon drifts and floats with the wind. If it senses the approach of strong winds, a Hoppip links leaves with others to prepare against being blown away."
+egg_groups = Array[String](["Fairy", "Grass"])
+generation = 2
+growth_rate = "Parabolic"
+base_exp = 50.0
+hatch_steps = 5120
+health_points = 35
+attack = 35
+defense = 40
+special_attack = 35
+special_defense = 55
+speed = 50

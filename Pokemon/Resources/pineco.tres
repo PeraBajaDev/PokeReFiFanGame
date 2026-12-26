@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cdhgt1bl111q8"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_2nsno"]
+
+[resource]
+script = ExtResource("1_2nsno")
+types = Array[int]([11])
+id = 204
+name = "Pineco"
+weight = 7.2
+height = 0.6
+abilities = Array[String](["STURDY"])
+hidden_abilities = Array[String](["OVERCOAT"])
+catch_rate = 190.0
+specie_category = "Bagworm"
+pokedex_description = "A Pineco hangs from a tree branch and waits for prey. While eating, if it is disturbed by someone shaking its tree, it falls on the ground and explodes."
+egg_groups = Array[String](["Bug"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 58.0
+hatch_steps = 5120
+health_points = 50
+attack = 65
+defense = 90
+special_attack = 35
+special_defense = 35
+speed = 15

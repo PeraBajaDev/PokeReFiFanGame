@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bqi27nirehpy6"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_s05gq"]
+
+[resource]
+script = ExtResource("1_s05gq")
+types = Array[int]([8])
+id = 844
+name = "Sandaconda"
+weight = 65.5
+height = 3.8
+abilities = Array[String](["SANDSPIT", "SHEDSKIN"])
+hidden_abilities = Array[String](["SANDVEIL"])
+catch_rate = 120.0
+specie_category = "Sand Snake"
+pokedex_description = "Its unique style of coiling allows it to blast sand out of its sand sac more efficiently."
+egg_groups = Array[String](["Field", "Dragon"])
+generation = 8
+growth_rate = "Medium"
+base_exp = 179.0
+hatch_steps = 5120
+health_points = 72
+attack = 107
+defense = 125
+special_attack = 65
+special_defense = 70
+speed = 71

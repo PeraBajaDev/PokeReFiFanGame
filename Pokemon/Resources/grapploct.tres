@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dkbhmctfgivb3"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_jgstn"]
+
+[resource]
+script = ExtResource("1_jgstn")
+types = Array[int]([6])
+id = 853
+name = "Grapploct"
+weight = 39.0
+height = 1.6
+abilities = Array[String](["LIMBER"])
+hidden_abilities = Array[String](["TECHNICIAN"])
+catch_rate = 45.0
+specie_category = "Jujitsu"
+pokedex_description = "A body made up of nothing but muscle makes the grappling moves this Pokémon performs with its tentacles tremendously powerful."
+egg_groups = Array[String](["Water1", "Humanlike"])
+generation = 8
+growth_rate = "Parabolic"
+base_exp = 168.0
+hatch_steps = 6400
+health_points = 80
+attack = 118
+defense = 90
+special_attack = 70
+special_defense = 80
+speed = 42

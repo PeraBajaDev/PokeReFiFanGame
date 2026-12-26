@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dq7cxuyqab2o7"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_630oh"]
+
+[resource]
+script = ExtResource("1_630oh")
+types = Array[int]([11])
+id = 824
+name = "Blipbug"
+weight = 8.0
+height = 0.4
+abilities = Array[String](["SWARM", "COMPOUNDEYES"])
+hidden_abilities = Array[String](["TELEPATHY"])
+catch_rate = 255.0
+specie_category = "Larva"
+pokedex_description = "Often found in gardens, this Pokémon has hairs on its body that it uses to assess its surroundings."
+egg_groups = Array[String](["Bug"])
+generation = 8
+growth_rate = "Medium"
+base_exp = 36.0
+hatch_steps = 3840
+health_points = 25
+attack = 20
+defense = 20
+special_attack = 25
+special_defense = 45
+speed = 45

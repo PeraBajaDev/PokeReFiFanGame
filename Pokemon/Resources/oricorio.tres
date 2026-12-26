@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cqdup4k247a0x"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_mi45n"]
+
+[resource]
+script = ExtResource("1_mi45n")
+types = Array[int]([1, 9])
+id = 741
+name = "Oricorio"
+weight = 3.4
+height = 0.6
+abilities = Array[String](["DANCER"])
+catch_rate = 45.0
+specie_category = "Dancing"
+pokedex_description = "It beats its wings together to create fire. As it moves in the steps of its beautiful dance, it bathes opponents in intense flames."
+egg_groups = Array[String](["Flying"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 167.0
+hatch_steps = 5120
+health_points = 75
+attack = 70
+defense = 70
+special_attack = 98
+special_defense = 70
+speed = 93

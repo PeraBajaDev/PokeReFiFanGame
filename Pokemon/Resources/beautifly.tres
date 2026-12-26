@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://b8k7xtgqsu5le"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_vuji2"]
+
+[resource]
+script = ExtResource("1_vuji2")
+types = Array[int]([11, 9])
+id = 267
+name = "Beautifly"
+weight = 28.4
+height = 1.0
+abilities = Array[String](["SWARM"])
+hidden_abilities = Array[String](["RIVALRY"])
+catch_rate = 45.0
+specie_category = "Butterfly"
+pokedex_description = "Its colorfully patterned wings are its most prominent feature. It flies through flower-covered fields collecting pollen. It attacks ferociously when angered."
+egg_groups = Array[String](["Bug"])
+generation = 3
+growth_rate = "Medium"
+base_exp = 198.0
+hatch_steps = 3840
+health_points = 60
+attack = 70
+defense = 50
+special_attack = 100
+special_defense = 50
+speed = 65

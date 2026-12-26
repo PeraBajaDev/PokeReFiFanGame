@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bdhjmgx4aoldk"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_nkxop"]
+
+[resource]
+script = ExtResource("1_nkxop")
+types = Array[int]([3, 0])
+id = 694
+name = "Helioptile"
+weight = 6.0
+height = 0.5
+abilities = Array[String](["DRYSKIN", "SANDVEIL"])
+hidden_abilities = Array[String](["SOLARPOWER"])
+catch_rate = 190.0
+specie_category = "Generator"
+pokedex_description = "They make their home in deserts. They can generate their energy from basking in the sun, so eating food is not a requirement."
+egg_groups = Array[String](["Monster", "Dragon"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 58.0
+hatch_steps = 5120
+health_points = 44
+attack = 38
+defense = 33
+special_attack = 61
+special_defense = 43
+speed = 70

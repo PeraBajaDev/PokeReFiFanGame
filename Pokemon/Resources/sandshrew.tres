@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bpcuvtsy36lw6"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_npusc"]
+
+[resource]
+script = ExtResource("1_npusc")
+types = Array[int]([8])
+id = 27
+name = "Sandshrew"
+weight = 12.0
+height = 0.6
+abilities = Array[String](["SANDVEIL"])
+hidden_abilities = Array[String](["SANDRUSH"])
+catch_rate = 255.0
+specie_category = "Mouse"
+pokedex_description = "When it curls up in a ball, it can make any attack bounce off harmlessly. Its hide has turned tough and solid as a result of living in the desert."
+egg_groups = Array[String](["Field"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 60.0
+hatch_steps = 5120
+health_points = 50
+attack = 75
+defense = 85
+special_attack = 20
+special_defense = 30
+speed = 40

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c67opdmxfvk0p"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_5wg32"]
+
+[resource]
+script = ExtResource("1_5wg32")
+types = Array[int]([10])
+id = 678
+name = "Meowstic"
+weight = 8.5
+height = 0.6
+abilities = Array[String](["KEENEYE", "INFILTRATOR"])
+hidden_abilities = Array[String](["PRANKSTER"])
+catch_rate = 75.0
+specie_category = "Constraint"
+pokedex_description = "Revealing the eyelike patterns on the insides of its ears will unleash its psychic powers. It normally keeps the patterns hidden, however."
+egg_groups = Array[String](["Field"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 163.0
+hatch_steps = 5120
+health_points = 74
+attack = 48
+defense = 76
+special_attack = 83
+special_defense = 81
+speed = 104

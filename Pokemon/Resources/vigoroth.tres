@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bj471xp8ws2tv"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_piw8a"]
+
+[resource]
+script = ExtResource("1_piw8a")
+types = Array[int]([0])
+id = 288
+name = "Vigoroth"
+weight = 46.5
+height = 1.4
+abilities = Array[String](["VITALSPIRIT"])
+catch_rate = 120.0
+specie_category = "Wild Monkey"
+pokedex_description = "It can't keep still because its blood boils with energy. It runs through the fields and mountains all day to calm itself. If it doesn't, it can't sleep at night."
+egg_groups = Array[String](["Field"])
+generation = 3
+growth_rate = "Slow"
+base_exp = 154.0
+hatch_steps = 3840
+health_points = 80
+attack = 80
+defense = 80
+special_attack = 55
+special_defense = 55
+speed = 90

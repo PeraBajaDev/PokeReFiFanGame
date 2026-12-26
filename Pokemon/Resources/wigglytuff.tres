@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bc38qpwrq7mdj"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_jfnf0"]
+
+[resource]
+script = ExtResource("1_jfnf0")
+types = Array[int]([0, 17])
+id = 40
+name = "Wigglytuff"
+weight = 12.0
+height = 1.0
+abilities = Array[String](["CUTECHARM", "COMPETITIVE"])
+hidden_abilities = Array[String](["FRISK"])
+catch_rate = 50.0
+specie_category = "Balloon"
+pokedex_description = "Its fur is the ultimate in luxuriousness. Sleeping alongside a Wigglytuff is simply divine. Its body expands seemingly without end when it inhales."
+egg_groups = Array[String](["Fairy"])
+generation = 1
+growth_rate = "Fast"
+base_exp = 218.0
+hatch_steps = 2560
+health_points = 140
+attack = 70
+defense = 45
+special_attack = 85
+special_defense = 50
+speed = 45

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c3gejb27dsad"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_wvv2s"]
+
+[resource]
+script = ExtResource("1_wvv2s")
+types = Array[int]([15, 9])
+id = 717
+name = "Yveltal"
+weight = 203.0
+height = 5.8
+abilities = Array[String](["DARKAURA"])
+catch_rate = 45.0
+specie_category = "Destruction"
+pokedex_description = "When its life comes to an end, it absorbs the life energy of every living thing and turns into a cocoon once more."
+egg_groups = Array[String](["Undiscovered"])
+generation = 6
+growth_rate = "Slow"
+base_exp = 340.0
+hatch_steps = 30720
+health_points = 126
+attack = 131
+defense = 95
+special_attack = 131
+special_defense = 98
+speed = 99

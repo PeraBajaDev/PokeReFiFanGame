@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c25v7fr4r4aqq"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_4pr3g"]
+
+[resource]
+script = ExtResource("1_4pr3g")
+types = Array[int]([1])
+id = 58
+name = "Growlithe"
+weight = 19.0
+height = 0.7
+abilities = Array[String](["INTIMIDATE", "FLASHFIRE"])
+hidden_abilities = Array[String](["JUSTIFIED"])
+catch_rate = 190.0
+specie_category = "Puppy"
+pokedex_description = "Its superb sense of smell ensures that this Pokémon won't forget any scent, no matter what. It uses its sense of smell to detect the emotions of others."
+egg_groups = Array[String](["Field"])
+generation = 1
+growth_rate = "Slow"
+base_exp = 70.0
+hatch_steps = 5120
+health_points = 55
+attack = 70
+defense = 45
+special_attack = 70
+special_defense = 50
+speed = 60

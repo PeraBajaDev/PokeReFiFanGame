@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://ofva35umie3p"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_kgbnb"]
+
+[resource]
+script = ExtResource("1_kgbnb")
+types = Array[int]([4])
+id = 387
+name = "Turtwig"
+weight = 10.2
+height = 0.4
+abilities = Array[String](["OVERGROW"])
+hidden_abilities = Array[String](["SHELLARMOR"])
+catch_rate = 45.0
+specie_category = "Tiny Leaf"
+pokedex_description = "Made from soil, the shell on its back hardens when it drinks water. It lives along lakes."
+egg_groups = Array[String](["Monster", "Grass"])
+generation = 4
+growth_rate = "Parabolic"
+base_exp = 64.0
+hatch_steps = 5120
+health_points = 55
+attack = 68
+defense = 64
+special_attack = 45
+special_defense = 55
+speed = 31

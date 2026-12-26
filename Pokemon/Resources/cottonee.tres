@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bw0ycsjk1xewr"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_hl46p"]
+
+[resource]
+script = ExtResource("1_hl46p")
+types = Array[int]([4, 17])
+id = 546
+name = "Cottonee"
+weight = 0.6
+height = 0.3
+abilities = Array[String](["PRANKSTER", "INFILTRATOR"])
+hidden_abilities = Array[String](["CHLOROPHYLL"])
+catch_rate = 190.0
+specie_category = "Cotton Puff"
+pokedex_description = "They go wherever the wind takes them. On rainy days, their bodies are heavier, so they take shelter beneath big trees."
+egg_groups = Array[String](["Grass", "Fairy"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 56.0
+hatch_steps = 5120
+health_points = 40
+attack = 27
+defense = 60
+special_attack = 37
+special_defense = 50
+speed = 66

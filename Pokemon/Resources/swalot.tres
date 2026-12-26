@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bqql5m0uqa4ny"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_mau3t"]
+
+[resource]
+script = ExtResource("1_mau3t")
+types = Array[int]([7])
+id = 317
+name = "Swalot"
+weight = 80.0
+height = 1.7
+abilities = Array[String](["LIQUIDOOZE", "STICKYHOLD"])
+hidden_abilities = Array[String](["GLUTTONY"])
+catch_rate = 75.0
+specie_category = "Poison Bag"
+pokedex_description = "Its powerful stomach acid is capable of digesting almost anything. The one thing in the whole world a Swalot can't digest is its own stomach."
+egg_groups = Array[String](["Amorphous"])
+generation = 3
+growth_rate = "Fluctuating"
+base_exp = 163.0
+hatch_steps = 5120
+health_points = 100
+attack = 73
+defense = 83
+special_attack = 73
+special_defense = 83
+speed = 55

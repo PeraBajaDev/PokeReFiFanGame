@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dmsy8ntbchm21"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_m0rfj"]
+
+[resource]
+script = ExtResource("1_m0rfj")
+types = Array[int]([2, 9])
+id = 226
+name = "Mantine"
+weight = 220.0
+height = 2.1
+abilities = Array[String](["SWIFTSWIM", "WATERABSORB"])
+hidden_abilities = Array[String](["WATERVEIL"])
+catch_rate = 25.0
+specie_category = "Kite"
+pokedex_description = "On sunny days, schools of Mantine can be seen elegantly leaping over the waves. It is not bothered by the Remoraid that hitches rides."
+egg_groups = Array[String](["Water1"])
+generation = 2
+growth_rate = "Slow"
+base_exp = 170.0
+hatch_steps = 6400
+health_points = 85
+attack = 40
+defense = 70
+special_attack = 80
+special_defense = 140
+speed = 70

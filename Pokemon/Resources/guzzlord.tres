@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://ds22l8636n2k3"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_y8hav"]
+
+[resource]
+script = ExtResource("1_y8hav")
+types = Array[int]([15, 14])
+id = 799
+name = "Guzzlord"
+weight = 888.0
+height = 5.5
+abilities = Array[String](["BEASTBOOST"])
+catch_rate = 45.0
+specie_category = "Junkivore"
+pokedex_description = "A dangerous Ultra Beast, it appears to be eating constantly, but for some reason its droppings have never been found."
+egg_groups = Array[String](["Undiscovered"])
+generation = 7
+growth_rate = "Slow"
+base_exp = 285.0
+hatch_steps = 30720
+health_points = 223
+attack = 101
+defense = 53
+special_attack = 97
+special_defense = 53
+speed = 43

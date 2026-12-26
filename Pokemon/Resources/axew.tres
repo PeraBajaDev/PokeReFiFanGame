@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://b84hsrm43b8va"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_60qvi"]
+
+[resource]
+script = ExtResource("1_60qvi")
+types = Array[int]([14])
+id = 610
+name = "Axew"
+weight = 18.0
+height = 0.6
+abilities = Array[String](["RIVALRY", "MOLDBREAKER"])
+hidden_abilities = Array[String](["UNNERVE"])
+catch_rate = 75.0
+specie_category = "Tusk"
+pokedex_description = "They mark their territory by leaving gashes in trees with their tusks. If a tusk breaks, a new one grows in quickly."
+egg_groups = Array[String](["Monster", "Dragon"])
+generation = 5
+growth_rate = "Slow"
+base_exp = 64.0
+hatch_steps = 10240
+health_points = 46
+attack = 87
+defense = 60
+special_attack = 30
+special_defense = 40
+speed = 57

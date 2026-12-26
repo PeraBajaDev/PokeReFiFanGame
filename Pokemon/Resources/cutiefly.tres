@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://rfublbws04n0"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_mnk12"]
+
+[resource]
+script = ExtResource("1_mnk12")
+types = Array[int]([11, 17])
+id = 742
+name = "Cutiefly"
+weight = 0.2
+height = 0.1
+abilities = Array[String](["HONEYGATHER", "SHIELDDUST"])
+hidden_abilities = Array[String](["SWEETVEIL"])
+catch_rate = 190.0
+specie_category = "Bee Fly"
+pokedex_description = "It feeds on the nectar and pollen of flowers. Because it's able to sense auras, it can identify which flowers are about to bloom."
+egg_groups = Array[String](["Bug", "Fairy"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 61.0
+hatch_steps = 5120
+health_points = 40
+attack = 45
+defense = 40
+special_attack = 55
+special_defense = 40
+speed = 84

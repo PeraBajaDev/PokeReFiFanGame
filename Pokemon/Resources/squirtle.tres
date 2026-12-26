@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bndcg45hrl6cu"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_up5cm"]
+
+[resource]
+script = ExtResource("1_up5cm")
+types = Array[int]([2])
+id = 7
+name = "Squirtle"
+weight = 9.0
+height = 0.5
+abilities = Array[String](["TORRENT"])
+hidden_abilities = Array[String](["RAINDISH"])
+catch_rate = 45.0
+specie_category = "Tiny Turtle"
+pokedex_description = "Its shell is not just for protection. Its rounded shape and the grooves on its surface minimize resistance in water, enabling Squirtle to swim at high speeds."
+egg_groups = Array[String](["Monster", "Water1"])
+generation = 1
+growth_rate = "Parabolic"
+base_exp = 63.0
+hatch_steps = 5120
+health_points = 44
+attack = 48
+defense = 65
+special_attack = 50
+special_defense = 64
+speed = 43

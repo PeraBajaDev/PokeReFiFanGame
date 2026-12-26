@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dgllbmsi0il7l"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_w755o"]
+
+[resource]
+script = ExtResource("1_w755o")
+types = Array[int]([10, 17])
+id = 858
+name = "Hatterene"
+weight = 5.1
+height = 2.1
+abilities = Array[String](["HEALER", "ANTICIPATION"])
+hidden_abilities = Array[String](["MAGICBOUNCE"])
+catch_rate = 45.0
+specie_category = "Silent"
+pokedex_description = "It emits psychic power strong enough to cause headaches as a deterrent to the approach of others."
+egg_groups = Array[String](["Fairy"])
+generation = 8
+growth_rate = "Slow"
+base_exp = 255.0
+hatch_steps = 5120
+health_points = 57
+attack = 90
+defense = 95
+special_attack = 136
+special_defense = 103
+speed = 29

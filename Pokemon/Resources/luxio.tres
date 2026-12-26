@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://coj3ftsyn6fx1"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_tlgdb"]
+
+[resource]
+script = ExtResource("1_tlgdb")
+types = Array[int]([3])
+id = 404
+name = "Luxio"
+weight = 30.5
+height = 0.9
+abilities = Array[String](["RIVALRY", "INTIMIDATE"])
+hidden_abilities = Array[String](["GUTS"])
+catch_rate = 120.0
+specie_category = "Spark"
+pokedex_description = "Its claws loose electricity with enough amperage to cause fainting. They live in small groups."
+egg_groups = Array[String](["Field"])
+generation = 4
+growth_rate = "Parabolic"
+base_exp = 127.0
+hatch_steps = 5120
+health_points = 60
+attack = 85
+defense = 49
+special_attack = 60
+special_defense = 49
+speed = 60

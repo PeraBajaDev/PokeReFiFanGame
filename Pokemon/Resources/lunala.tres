@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cg5rgomjq0u32"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_15ajc"]
+
+[resource]
+script = ExtResource("1_15ajc")
+types = Array[int]([10, 13])
+id = 792
+name = "Lunala"
+weight = 120.0
+height = 4.0
+abilities = Array[String](["SHADOWSHIELD"])
+catch_rate = 45.0
+specie_category = "Moone"
+pokedex_description = "Said to live in another world, this Pokémon devours light, drawing the moonless dark veil of night over the brightness of day."
+egg_groups = Array[String](["Undiscovered"])
+generation = 7
+growth_rate = "Slow"
+base_exp = 340.0
+hatch_steps = 30720
+health_points = 137
+attack = 113
+defense = 89
+special_attack = 137
+special_defense = 107
+speed = 97

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://da860dvyapcal"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_t1nwu"]
+
+[resource]
+script = ExtResource("1_t1nwu")
+types = Array[int]([11, 1])
+id = 636
+name = "Larvesta"
+weight = 28.8
+height = 1.1
+abilities = Array[String](["FLAMEBODY"])
+hidden_abilities = Array[String](["SWARM"])
+catch_rate = 45.0
+specie_category = "Torch"
+pokedex_description = "The base of volcanoes is where they make their homes. They shoot fire from their five horns to repel attacking enemies."
+egg_groups = Array[String](["Bug"])
+generation = 5
+growth_rate = "Slow"
+base_exp = 72.0
+hatch_steps = 10240
+health_points = 55
+attack = 85
+defense = 55
+special_attack = 50
+special_defense = 55
+speed = 60

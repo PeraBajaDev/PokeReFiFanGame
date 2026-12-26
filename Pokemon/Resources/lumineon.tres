@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bfscbfgykmrdj"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_i16uf"]
+
+[resource]
+script = ExtResource("1_i16uf")
+types = Array[int]([2])
+id = 457
+name = "Lumineon"
+weight = 24.0
+height = 1.2
+abilities = Array[String](["SWIFTSWIM", "STORMDRAIN"])
+hidden_abilities = Array[String](["WATERVEIL"])
+catch_rate = 75.0
+specie_category = "Neon"
+pokedex_description = "It lives on the deep-sea floor. It attracts prey by flashing the patterns on its four tail fins."
+egg_groups = Array[String](["Water2"])
+generation = 4
+growth_rate = "Erratic"
+base_exp = 161.0
+hatch_steps = 5120
+health_points = 69
+attack = 69
+defense = 76
+special_attack = 69
+special_defense = 86
+speed = 91

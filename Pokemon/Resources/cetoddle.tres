@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dyuvatymqnx7g"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_662u0"]
+
+[resource]
+script = ExtResource("1_662u0")
+types = Array[int]([5])
+id = 974
+name = "Cetoddle"
+weight = 45.0
+height = 1.2
+abilities = Array[String](["THICKFAT", "SNOWCLOAK"])
+hidden_abilities = Array[String](["SHEERFORCE"])
+catch_rate = 150.0
+specie_category = "Terra Whale"
+pokedex_description = "It lives in frigid regions in pods of five or so individuals. It loves the minerals found in snow and ice."
+egg_groups = Array[String](["Field"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 67.0
+hatch_steps = 6400
+health_points = 108
+attack = 68
+defense = 45
+special_attack = 30
+special_defense = 40
+speed = 43

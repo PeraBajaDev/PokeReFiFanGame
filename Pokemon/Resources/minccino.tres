@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dx8as5v73ern3"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_481ns"]
+
+[resource]
+script = ExtResource("1_481ns")
+types = Array[int]([0])
+id = 572
+name = "Minccino"
+weight = 5.8
+height = 0.4
+abilities = Array[String](["CUTECHARM", "TECHNICIAN"])
+hidden_abilities = Array[String](["SKILLLINK"])
+catch_rate = 255.0
+specie_category = "Chinchilla"
+pokedex_description = "These Pokémon prefer a tidy habitat. They are always sweeping and dusting, using their tails as brooms."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Fast"
+base_exp = 60.0
+hatch_steps = 3840
+health_points = 55
+attack = 50
+defense = 40
+special_attack = 40
+special_defense = 40
+speed = 75

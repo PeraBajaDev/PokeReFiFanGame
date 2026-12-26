@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://b1jy0shor6sk6"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_agx3g"]
+
+[resource]
+script = ExtResource("1_agx3g")
+types = Array[int]([4])
+id = 153
+name = "Bayleef"
+weight = 15.8
+height = 1.2
+abilities = Array[String](["OVERGROW"])
+hidden_abilities = Array[String](["LEAFGUARD"])
+catch_rate = 45.0
+specie_category = "Leaf"
+pokedex_description = "A Bayleef's neck is ringed by curled-up leaves. Inside each leaf is a small tree shoot. The fragrance of this shoot makes people peppy."
+egg_groups = Array[String](["Monster", "Grass"])
+generation = 2
+growth_rate = "Parabolic"
+base_exp = 142.0
+hatch_steps = 5120
+health_points = 60
+attack = 62
+defense = 80
+special_attack = 63
+special_defense = 80
+speed = 60

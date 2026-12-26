@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://b1xl1j2w8halh"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_hibau"]
+
+[resource]
+script = ExtResource("1_hibau")
+types = Array[int]([0])
+id = 626
+name = "Bouffalant"
+weight = 94.5
+height = 1.6
+abilities = Array[String](["RECKLESS", "SAPSIPPER"])
+hidden_abilities = Array[String](["SOUNDPROOF"])
+catch_rate = 45.0
+specie_category = "Bash Buffalo"
+pokedex_description = "They charge wildly and headbutt everything. They headbutts have enough destructive force to derail a train."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 172.0
+hatch_steps = 5120
+health_points = 95
+attack = 110
+defense = 95
+special_attack = 40
+special_defense = 95
+speed = 55

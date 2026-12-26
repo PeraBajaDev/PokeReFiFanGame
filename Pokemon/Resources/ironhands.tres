@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://b0mb1rhwnr0ap"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_id7hi"]
+
+[resource]
+script = ExtResource("1_id7hi")
+types = Array[int]([6, 3])
+id = 992
+name = "Iron Hands"
+weight = 380.7
+height = 1.8
+abilities = Array[String](["QUARKDRIVE"])
+catch_rate = 50.0
+specie_category = "Paradox"
+pokedex_description = "It is very similar to a cyborg covered exclusively by a paranormal magazine. The cyborg was said to be the modified form of a certain athlete."
+egg_groups = Array[String](["Undiscovered"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 285.0
+hatch_steps = 12800
+health_points = 154
+attack = 140
+defense = 108
+special_attack = 50
+special_defense = 68
+speed = 50

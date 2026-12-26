@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://gxi62jtr0eqw"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_p070k"]
+
+[resource]
+script = ExtResource("1_p070k")
+types = Array[int]([11, 3])
+id = 737
+name = "Charjabug"
+weight = 10.5
+height = 0.5
+abilities = Array[String](["BATTERY"])
+catch_rate = 120.0
+specie_category = "Battery"
+pokedex_description = "It buries itself in fallen leaves and barely moves, munching away on humus. If you accidentally step on one, you'll get a shock!"
+egg_groups = Array[String](["Bug"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 140.0
+hatch_steps = 3840
+health_points = 57
+attack = 82
+defense = 95
+special_attack = 55
+special_defense = 75
+speed = 36

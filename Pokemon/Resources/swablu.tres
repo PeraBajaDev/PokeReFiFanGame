@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://b4870wqu8hua5"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_7etoq"]
+
+[resource]
+script = ExtResource("1_7etoq")
+types = Array[int]([0, 9])
+id = 333
+name = "Swablu"
+weight = 1.2
+height = 0.4
+abilities = Array[String](["NATURALCURE"])
+hidden_abilities = Array[String](["CLOUDNINE"])
+catch_rate = 255.0
+specie_category = "Cotton Bird"
+pokedex_description = "A Pokémon that has wings like cottony clouds. After enduring winter, in which little food is available, Swablu flocks move closer to towns in the spring."
+egg_groups = Array[String](["Flying", "Dragon"])
+generation = 3
+growth_rate = "Erratic"
+base_exp = 62.0
+hatch_steps = 5120
+health_points = 45
+attack = 40
+defense = 60
+special_attack = 40
+special_defense = 75
+speed = 50

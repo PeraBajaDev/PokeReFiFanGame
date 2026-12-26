@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dd8kd602th4ko"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_lwaok"]
+
+[resource]
+script = ExtResource("1_lwaok")
+types = Array[int]([13, 4])
+id = 710
+name = "Pumpkaboo"
+weight = 3.5
+height = 0.3
+abilities = Array[String](["PICKUP", "FRISK"])
+catch_rate = 120.0
+specie_category = "Pumpkin"
+pokedex_description = "When taking spirits to the afterlife, small Pumpkaboo prefer the spirits of children to those of adults."
+egg_groups = Array[String](["Amorphous"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 67.0
+hatch_steps = 5120
+health_points = 44
+attack = 66
+defense = 70
+special_attack = 44
+special_defense = 55
+speed = 56

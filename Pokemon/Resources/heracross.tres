@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bgoh4lrnap440"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_66i8m"]
+
+[resource]
+script = ExtResource("1_66i8m")
+types = Array[int]([11, 6])
+id = 214
+name = "Heracross"
+weight = 54.0
+height = 1.5
+abilities = Array[String](["SWARM", "GUTS"])
+hidden_abilities = Array[String](["MOXIE"])
+catch_rate = 45.0
+specie_category = "Single Horn"
+pokedex_description = "They gather in forests seeking the sweet sap of trees. It is completely clad in a steel-hard shell. It is proud of its horn, which it uses to fling foes."
+egg_groups = Array[String](["Bug"])
+generation = 2
+growth_rate = "Slow"
+base_exp = 175.0
+hatch_steps = 6400
+health_points = 80
+attack = 125
+defense = 75
+special_attack = 40
+special_defense = 95
+speed = 85

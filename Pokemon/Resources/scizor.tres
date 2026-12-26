@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://5dywbavjwyp0"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_slq2x"]
+
+[resource]
+script = ExtResource("1_slq2x")
+types = Array[int]([11, 16])
+id = 212
+name = "Scizor"
+weight = 118.0
+height = 1.8
+abilities = Array[String](["SWARM", "TECHNICIAN"])
+hidden_abilities = Array[String](["LIGHTMETAL"])
+catch_rate = 25.0
+specie_category = "Pincer"
+pokedex_description = "A Scizor has a body with the hardness of steel. It is not easily fazed by ordinary sorts of attacks. It flaps its wings to regulate its body temperature."
+egg_groups = Array[String](["Bug"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 175.0
+hatch_steps = 6400
+health_points = 70
+attack = 130
+defense = 100
+special_attack = 55
+special_defense = 80
+speed = 65

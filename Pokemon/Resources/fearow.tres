@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cu0crk5aw43yp"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_wma07"]
+
+[resource]
+script = ExtResource("1_wma07")
+types = Array[int]([0, 9])
+id = 22
+name = "Fearow"
+weight = 38.0
+height = 1.2
+abilities = Array[String](["KEENEYE"])
+hidden_abilities = Array[String](["SNIPER"])
+catch_rate = 90.0
+specie_category = "Beak"
+pokedex_description = "Its long neck and elongated beak are ideal for catching prey in soil or water. It deftly moves this extended and skinny beak to pluck prey."
+egg_groups = Array[String](["Flying"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 155.0
+hatch_steps = 3840
+health_points = 65
+attack = 90
+defense = 65
+special_attack = 61
+special_defense = 61
+speed = 100

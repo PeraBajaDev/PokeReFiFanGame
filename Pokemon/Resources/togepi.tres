@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bb8ch3ldioy5r"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_f3274"]
+
+[resource]
+script = ExtResource("1_f3274")
+types = Array[int]([17])
+id = 175
+name = "Togepi"
+weight = 1.5
+height = 0.3
+abilities = Array[String](["HUSTLE", "SERENEGRACE"])
+hidden_abilities = Array[String](["SUPERLUCK"])
+catch_rate = 190.0
+specie_category = "Spike Ball"
+pokedex_description = "As its energy, it uses the feelings of compassion and pleasure exuded by people and Pokémon. It stores up happy feelings in its shell, then shares them out."
+egg_groups = Array[String](["Undiscovered"])
+generation = 2
+growth_rate = "Fast"
+base_exp = 49.0
+hatch_steps = 2560
+health_points = 35
+attack = 20
+defense = 65
+special_attack = 40
+special_defense = 65
+speed = 20

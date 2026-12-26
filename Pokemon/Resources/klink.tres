@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c0r8egd5qhasc"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_dlers"]
+
+[resource]
+script = ExtResource("1_dlers")
+types = Array[int]([16])
+id = 599
+name = "Klink"
+weight = 21.0
+height = 0.3
+abilities = Array[String](["PLUS", "MINUS"])
+hidden_abilities = Array[String](["CLEARBODY"])
+catch_rate = 130.0
+specie_category = "Gear"
+pokedex_description = "Interlocking two bodies and spinning around generates the energy they need to live."
+egg_groups = Array[String](["Mineral"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 60.0
+hatch_steps = 5120
+health_points = 40
+attack = 55
+defense = 70
+special_attack = 45
+special_defense = 60
+speed = 30

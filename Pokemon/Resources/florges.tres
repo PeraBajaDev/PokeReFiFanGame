@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cabskpyqrlw54"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_vx3pc"]
+
+[resource]
+script = ExtResource("1_vx3pc")
+types = Array[int]([17])
+id = 671
+name = "Florges"
+weight = 10.0
+height = 1.1
+abilities = Array[String](["FLOWERVEIL"])
+hidden_abilities = Array[String](["SYMBIOSIS"])
+catch_rate = 45.0
+specie_category = "Garden"
+pokedex_description = "It claims exquisite flower gardens as its territory, and it obtains power from basking in the energy emitted by flowering plants."
+egg_groups = Array[String](["Fairy"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 276.0
+hatch_steps = 5120
+health_points = 78
+attack = 65
+defense = 68
+special_attack = 112
+special_defense = 154
+speed = 75

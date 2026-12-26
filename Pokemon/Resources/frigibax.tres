@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://drku5xqfpjvga"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_6y4f0"]
+
+[resource]
+script = ExtResource("1_6y4f0")
+types = Array[int]([14, 5])
+id = 996
+name = "Frigibax"
+weight = 17.0
+height = 0.5
+abilities = Array[String](["THERMALEXCHANGE"])
+hidden_abilities = Array[String](["ICEBODY"])
+catch_rate = 45.0
+specie_category = "Ice Fin"
+pokedex_description = "This Pokémon lives in forests and craggy areas. Using the power of its dorsal fin, it cools the inside of its nest like a refrigerator."
+egg_groups = Array[String](["Dragon", "Mineral"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 64.0
+hatch_steps = 10240
+health_points = 65
+attack = 75
+defense = 45
+special_attack = 35
+special_defense = 45
+speed = 55

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bxx2sxcewm0sy"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ma4f7"]
+
+[resource]
+script = ExtResource("1_ma4f7")
+types = Array[int]([4])
+id = 152
+name = "Chikorita"
+weight = 6.4
+height = 0.9
+abilities = Array[String](["OVERGROW"])
+hidden_abilities = Array[String](["LEAFGUARD"])
+catch_rate = 45.0
+specie_category = "Leaf"
+pokedex_description = "It waves its leaf around to keep foes at bay. However, a sweet fragrance also wafts from the leaf, creating a friendly atmosphere that becalms the battlers."
+egg_groups = Array[String](["Monster", "Grass"])
+generation = 2
+growth_rate = "Parabolic"
+base_exp = 64.0
+hatch_steps = 5120
+health_points = 45
+attack = 49
+defense = 65
+special_attack = 49
+special_defense = 65
+speed = 45

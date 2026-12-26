@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://d3p5l1h8tdx4s"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_x1mh0"]
+
+[resource]
+script = ExtResource("1_x1mh0")
+types = Array[int]([12, 10])
+id = 1022
+name = "Iron Boulder"
+weight = 162.5
+height = 1.5
+abilities = Array[String](["QUARKDRIVE"])
+catch_rate = 10.0
+specie_category = "Paradox"
+pokedex_description = "It resembles a Pokémon described in a dubious magazine as a Terrakion that had been modified by an evil organization."
+egg_groups = Array[String](["Undiscovered"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 295.0
+hatch_steps = 12800
+health_points = 90
+attack = 120
+defense = 80
+special_attack = 68
+special_defense = 108
+speed = 124

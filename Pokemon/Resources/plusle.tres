@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://b4n0wlnh2pll3"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ncdvf"]
+
+[resource]
+script = ExtResource("1_ncdvf")
+types = Array[int]([3])
+id = 311
+name = "Plusle"
+weight = 4.2
+height = 0.4
+abilities = Array[String](["PLUS"])
+hidden_abilities = Array[String](["LIGHTNINGROD"])
+catch_rate = 200.0
+specie_category = "Cheering"
+pokedex_description = "It has the trait of cheering on its fellow Pokémon. By shorting out the electricity it releases from its paws, it creates pom-poms for cheering."
+egg_groups = Array[String](["Fairy"])
+generation = 3
+growth_rate = "Medium"
+base_exp = 142.0
+hatch_steps = 5120
+health_points = 60
+attack = 50
+defense = 40
+special_attack = 85
+special_defense = 75
+speed = 95

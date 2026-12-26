@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bynl0yxuxo8qr"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_wlwsw"]
+
+[resource]
+script = ExtResource("1_wlwsw")
+types = Array[int]([11, 9])
+id = 291
+name = "Ninjask"
+weight = 12.0
+height = 0.8
+abilities = Array[String](["SPEEDBOOST"])
+hidden_abilities = Array[String](["INFILTRATOR"])
+catch_rate = 120.0
+specie_category = "Ninja"
+pokedex_description = "Because it darts about vigorously at high speed, it is very difficult to see. Hearing its distinctive cries for too long induces a headache."
+egg_groups = Array[String](["Bug"])
+generation = 3
+growth_rate = "Erratic"
+base_exp = 160.0
+hatch_steps = 3840
+health_points = 61
+attack = 90
+defense = 45
+special_attack = 50
+special_defense = 50
+speed = 160

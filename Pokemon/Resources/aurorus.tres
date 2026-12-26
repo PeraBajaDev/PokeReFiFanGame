@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://d0g3njtnpw6st"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_xbvca"]
+
+[resource]
+script = ExtResource("1_xbvca")
+types = Array[int]([12, 5])
+id = 699
+name = "Aurorus"
+weight = 225.0
+height = 2.7
+abilities = Array[String](["REFRIGERATE"])
+hidden_abilities = Array[String](["SNOWWARNING"])
+catch_rate = 45.0
+specie_category = "Tundra"
+pokedex_description = "Using its diamond-shaped crystals, it can instantly create a wall of ice to block an opponent's attack."
+egg_groups = Array[String](["Monster"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 104.0
+hatch_steps = 7680
+health_points = 123
+attack = 77
+defense = 72
+special_attack = 99
+special_defense = 92
+speed = 58

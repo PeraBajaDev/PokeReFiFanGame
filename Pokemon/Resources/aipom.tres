@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://16k2uxmakfha"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_6b2jj"]
+
+[resource]
+script = ExtResource("1_6b2jj")
+types = Array[int]([0])
+id = 190
+name = "Aipom"
+weight = 11.5
+height = 0.8
+abilities = Array[String](["RUNAWAY", "PICKUP"])
+hidden_abilities = Array[String](["SKILLLINK"])
+catch_rate = 45.0
+specie_category = "Long Tail"
+pokedex_description = "Its tail ends with a dexterous, handlike appendage. However, because it uses the tail so much, Aipom's real hands have become rather clumsy."
+egg_groups = Array[String](["Field"])
+generation = 2
+growth_rate = "Fast"
+base_exp = 72.0
+hatch_steps = 5120
+health_points = 55
+attack = 70
+defense = 55
+special_attack = 40
+special_defense = 55
+speed = 85

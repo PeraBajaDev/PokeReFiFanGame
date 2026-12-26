@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://chait8vs6c5qv"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_n1h5g"]
+
+[resource]
+script = ExtResource("1_n1h5g")
+types = Array[int]([11, 7])
+id = 168
+name = "Ariados"
+weight = 33.5
+height = 1.1
+abilities = Array[String](["SWARM", "INSOMNIA"])
+hidden_abilities = Array[String](["SNIPER"])
+catch_rate = 90.0
+specie_category = "Long Leg"
+pokedex_description = "Its feet are tipped with tiny hooked claws that enable it to scuttle on ceilings and vertical walls. It constricts its foe with thin and strong silk webbing."
+egg_groups = Array[String](["Bug"])
+generation = 2
+growth_rate = "Fast"
+base_exp = 140.0
+hatch_steps = 3840
+health_points = 70
+attack = 90
+defense = 70
+special_attack = 60
+special_defense = 70
+speed = 40

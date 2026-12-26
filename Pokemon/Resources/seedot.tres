@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://46rnasq6op70"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_koo1l"]
+
+[resource]
+script = ExtResource("1_koo1l")
+types = Array[int]([4])
+id = 273
+name = "Seedot"
+weight = 4.0
+height = 0.5
+abilities = Array[String](["CHLOROPHYLL", "EARLYBIRD"])
+hidden_abilities = Array[String](["PICKPOCKET"])
+catch_rate = 255.0
+specie_category = "Acorn"
+pokedex_description = "It hangs off branches and absorbs nutrients. When it finishes eating, its body becomes so heavy that it drops to the ground with a thump."
+egg_groups = Array[String](["Field", "Grass"])
+generation = 3
+growth_rate = "Parabolic"
+base_exp = 44.0
+hatch_steps = 3840
+health_points = 40
+attack = 40
+defense = 50
+special_attack = 30
+special_defense = 30
+speed = 30

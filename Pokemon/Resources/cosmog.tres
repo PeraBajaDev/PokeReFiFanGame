@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dxd5yn5n5m6ke"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_cp6y0"]
+
+[resource]
+script = ExtResource("1_cp6y0")
+types = Array[int]([10])
+id = 789
+name = "Cosmog"
+weight = 0.1
+height = 0.2
+abilities = Array[String](["UNAWARE"])
+catch_rate = 45.0
+specie_category = "Nebula"
+pokedex_description = "Whether or not it's a Pokémon from this world is a mystery. When it's in a jam, it warps away to a safe place to hide."
+egg_groups = Array[String](["Undiscovered"])
+generation = 7
+growth_rate = "Slow"
+base_exp = 40.0
+hatch_steps = 30720
+health_points = 43
+attack = 29
+defense = 31
+special_attack = 29
+special_defense = 31
+speed = 37

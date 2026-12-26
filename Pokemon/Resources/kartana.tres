@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://7j7xqc3pt2oo"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_fud2o"]
+
+[resource]
+script = ExtResource("1_fud2o")
+types = Array[int]([4, 16])
+id = 798
+name = "Kartana"
+weight = 0.1
+height = 0.3
+abilities = Array[String](["BEASTBOOST"])
+catch_rate = 45.0
+specie_category = "Drawn Sword"
+pokedex_description = "One of the Ultra Beast life-forms, it was observed cutting down a gigantic steel tower with one stroke of its blade."
+egg_groups = Array[String](["Undiscovered"])
+generation = 7
+growth_rate = "Slow"
+base_exp = 285.0
+hatch_steps = 30720
+health_points = 59
+attack = 181
+defense = 131
+special_attack = 59
+special_defense = 31
+speed = 109

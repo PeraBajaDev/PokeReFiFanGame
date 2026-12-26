@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dwjpb3xxy11i0"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_l0fcu"]
+
+[resource]
+script = ExtResource("1_l0fcu")
+types = Array[int]([6])
+id = 739
+name = "Crabrawler"
+weight = 7.0
+height = 0.6
+abilities = Array[String](["HYPERCUTTER", "IRONFIST"])
+hidden_abilities = Array[String](["ANGERPOINT"])
+catch_rate = 225.0
+specie_category = "Boxing"
+pokedex_description = "It punches so much, its pincers often come off from overuse, but they grow back quickly. What little meat they contain is rich and delicious."
+egg_groups = Array[String](["Water3"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 68.0
+hatch_steps = 5120
+health_points = 47
+attack = 82
+defense = 57
+special_attack = 42
+special_defense = 47
+speed = 63

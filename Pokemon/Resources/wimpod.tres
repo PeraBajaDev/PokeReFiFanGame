@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dovgxtgwfuq5r"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_72kl8"]
+
+[resource]
+script = ExtResource("1_72kl8")
+types = Array[int]([11, 2])
+id = 767
+name = "Wimpod"
+weight = 12.0
+height = 0.5
+abilities = Array[String](["WIMPOUT"])
+catch_rate = 90.0
+specie_category = "Turn Tail"
+pokedex_description = "This Pokémon is a coward. As it desperately dashes off, the flailing of its many legs leaves a sparkling clean path in its wake."
+egg_groups = Array[String](["Bug", "Water3"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 46.0
+hatch_steps = 5120
+health_points = 25
+attack = 35
+defense = 40
+special_attack = 20
+special_defense = 30
+speed = 80

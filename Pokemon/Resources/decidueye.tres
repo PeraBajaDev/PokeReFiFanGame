@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bcfstgqj2k1lc"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_lx0og"]
+
+[resource]
+script = ExtResource("1_lx0og")
+types = Array[int]([4, 13])
+id = 724
+name = "Decidueye"
+weight = 36.6
+height = 1.6
+abilities = Array[String](["OVERGROW"])
+hidden_abilities = Array[String](["LONGREACH"])
+catch_rate = 45.0
+specie_category = "Arrow Quill"
+pokedex_description = "It fires arrow quills from its wings with such precision, they can pierce a pebble at distances over a hundred yards."
+egg_groups = Array[String](["Flying"])
+generation = 7
+growth_rate = "Parabolic"
+base_exp = 265.0
+hatch_steps = 3840
+health_points = 78
+attack = 107
+defense = 75
+special_attack = 100
+special_defense = 100
+speed = 70

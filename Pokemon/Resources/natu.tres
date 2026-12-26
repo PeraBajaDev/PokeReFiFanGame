@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dsdgrdeeo047u"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_5ixpo"]
+
+[resource]
+script = ExtResource("1_5ixpo")
+types = Array[int]([10, 9])
+id = 177
+name = "Natu"
+weight = 2.0
+height = 0.2
+abilities = Array[String](["SYNCHRONIZE", "EARLYBIRD"])
+hidden_abilities = Array[String](["MAGICBOUNCE"])
+catch_rate = 190.0
+specie_category = "Tiny Bird"
+pokedex_description = "It runs up short trees that grow on the savanna to peck at new shoots. A Natu's eyes look as if they are always observing something."
+egg_groups = Array[String](["Flying"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 64.0
+hatch_steps = 5120
+health_points = 40
+attack = 50
+defense = 45
+special_attack = 70
+special_defense = 45
+speed = 70

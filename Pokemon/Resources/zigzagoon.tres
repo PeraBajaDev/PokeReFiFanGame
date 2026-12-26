@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dqsh2d5rodpkm"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_lw0cr"]
+
+[resource]
+script = ExtResource("1_lw0cr")
+types = Array[int]([0])
+id = 263
+name = "Zigzagoon"
+weight = 17.5
+height = 0.4
+abilities = Array[String](["PICKUP", "GLUTTONY"])
+hidden_abilities = Array[String](["QUICKFEET"])
+catch_rate = 255.0
+specie_category = "Tiny Raccoon"
+pokedex_description = "Rubbing its nose against the ground, it always wanders about back and forth in search of something. It is distinguished by the zigzag footprints it leaves."
+egg_groups = Array[String](["Field"])
+generation = 3
+growth_rate = "Medium"
+base_exp = 56.0
+hatch_steps = 3840
+health_points = 38
+attack = 30
+defense = 41
+special_attack = 30
+special_defense = 41
+speed = 60

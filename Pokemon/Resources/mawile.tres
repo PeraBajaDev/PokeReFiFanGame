@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bjsrq82jvxb8h"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_dg4ig"]
+
+[resource]
+script = ExtResource("1_dg4ig")
+types = Array[int]([16, 17])
+id = 303
+name = "Mawile"
+weight = 11.5
+height = 0.6
+abilities = Array[String](["HYPERCUTTER", "INTIMIDATE"])
+hidden_abilities = Array[String](["SHEERFORCE"])
+catch_rate = 45.0
+specie_category = "Deceiver"
+pokedex_description = "Its giant jaws are actually steel horns that transformed. It fools foes into complacency with its adorable gestures, then chomps them with its huge jaws."
+egg_groups = Array[String](["Field", "Fairy"])
+generation = 3
+growth_rate = "Fast"
+base_exp = 133.0
+hatch_steps = 5120
+health_points = 50
+attack = 85
+defense = 85
+special_attack = 55
+special_defense = 55
+speed = 50

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://be2fdsc4juo0a"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_k0o0l"]
+
+[resource]
+script = ExtResource("1_k0o0l")
+types = Array[int]([0])
+id = 143
+name = "Snorlax"
+weight = 460.0
+height = 2.1
+abilities = Array[String](["IMMUNITY", "THICKFAT"])
+hidden_abilities = Array[String](["GLUTTONY"])
+catch_rate = 25.0
+specie_category = "Sleeping"
+pokedex_description = "Snorlax's typical day consists of nothing more than eating and sleeping. It is such a docile Pokémon that there are children who use its big belly as a place to play."
+egg_groups = Array[String](["Monster"])
+generation = 1
+growth_rate = "Slow"
+base_exp = 189.0
+hatch_steps = 10240
+health_points = 160
+attack = 110
+defense = 65
+special_attack = 65
+special_defense = 110
+speed = 30

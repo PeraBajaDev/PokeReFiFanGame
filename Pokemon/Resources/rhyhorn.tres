@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://fhm5ce6c32lw"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_iunid"]
+
+[resource]
+script = ExtResource("1_iunid")
+types = Array[int]([8, 12])
+id = 111
+name = "Rhyhorn"
+weight = 115.0
+height = 1.0
+abilities = Array[String](["LIGHTNINGROD", "ROCKHEAD"])
+hidden_abilities = Array[String](["RECKLESS"])
+catch_rate = 120.0
+specie_category = "Spikes"
+pokedex_description = "Once it starts running, it doesn't stop. Its tiny brain makes it so stupid that it can't remember why it started running in the first place."
+egg_groups = Array[String](["Monster", "Field"])
+generation = 1
+growth_rate = "Slow"
+base_exp = 69.0
+hatch_steps = 5120
+health_points = 80
+attack = 85
+defense = 95
+special_attack = 30
+special_defense = 30
+speed = 25

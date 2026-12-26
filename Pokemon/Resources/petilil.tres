@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://b3yi8ixh4olk3"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_0b5j2"]
+
+[resource]
+script = ExtResource("1_0b5j2")
+types = Array[int]([4])
+id = 548
+name = "Petilil"
+weight = 6.6
+height = 0.5
+abilities = Array[String](["CHLOROPHYLL", "OWNTEMPO"])
+hidden_abilities = Array[String](["LEAFGUARD"])
+catch_rate = 190.0
+specie_category = "Bulb"
+pokedex_description = "Since they prefer moist, nutrient-rich soil, the areas where Petilil live are known to be good for growing plants."
+egg_groups = Array[String](["Grass"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 56.0
+hatch_steps = 5120
+health_points = 45
+attack = 35
+defense = 50
+special_attack = 70
+special_defense = 50
+speed = 30

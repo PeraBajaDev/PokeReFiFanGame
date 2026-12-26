@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c3c5qka6grpjq"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_pl28g"]
+
+[resource]
+script = ExtResource("1_pl28g")
+types = Array[int]([8])
+id = 328
+name = "Trapinch"
+weight = 15.0
+height = 0.7
+abilities = Array[String](["HYPERCUTTER", "ARENATRAP"])
+hidden_abilities = Array[String](["SHEERFORCE"])
+catch_rate = 255.0
+specie_category = "Ant Pit"
+pokedex_description = "Its big jaws crunch through boulders. Because its head is so big, it has a hard time getting back upright if it tips over onto its back."
+egg_groups = Array[String](["Bug", "Dragon"])
+generation = 3
+growth_rate = "Parabolic"
+base_exp = 58.0
+hatch_steps = 5120
+health_points = 45
+attack = 100
+defense = 45
+special_attack = 45
+special_defense = 45
+speed = 10

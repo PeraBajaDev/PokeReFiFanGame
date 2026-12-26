@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cy4ejamtrdfto"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ysjpp"]
+
+[resource]
+script = ExtResource("1_ysjpp")
+types = Array[int]([0])
+id = 351
+name = "Castform"
+weight = 0.8
+height = 0.3
+abilities = Array[String](["FORECAST"])
+catch_rate = 45.0
+specie_category = "Weather"
+pokedex_description = "It alters its form depending on the weather. Changes in the climate such as the temperature and humidity appear to affect its cellular structure."
+egg_groups = Array[String](["Fairy", "Amorphous"])
+generation = 3
+growth_rate = "Medium"
+base_exp = 147.0
+hatch_steps = 6400
+health_points = 70
+attack = 70
+defense = 70
+special_attack = 70
+special_defense = 70
+speed = 70

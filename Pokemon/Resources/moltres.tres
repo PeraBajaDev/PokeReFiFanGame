@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://i5x3d0cvnsit"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_308hd"]
+
+[resource]
+script = ExtResource("1_308hd")
+types = Array[int]([1, 9])
+id = 146
+name = "Moltres"
+weight = 60.0
+height = 2.0
+abilities = Array[String](["PRESSURE"])
+hidden_abilities = Array[String](["FLAMEBODY"])
+catch_rate = 3.0
+specie_category = "Flame"
+pokedex_description = "Moltres is a legendary bird Pokémon that can control fire. If injured, it is said to dip its body in the molten magma of a volcano to burn and heal itself."
+egg_groups = Array[String](["Undiscovered"])
+generation = 1
+growth_rate = "Slow"
+base_exp = 290.0
+hatch_steps = 20480
+health_points = 90
+attack = 100
+defense = 90
+special_attack = 125
+special_defense = 85
+speed = 90

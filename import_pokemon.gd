@@ -4,7 +4,7 @@ extends EditorScript
 # Script para importar datos de pokemon.txt a Resource (.tres)
 # Asegúrate de ajustar las rutas según tu proyecto.
 const INPUT_FILE = "res://pokemon.txt"
-const OUTPUT_DIR = "res://Pokemon/Data/"
+const OUTPUT_DIR = "res://Pokemon/Resources/"
 
 
 func _run() -> void:
@@ -39,11 +39,24 @@ func _run() -> void:
 
 
 func _save_pokemon(id: String, data: Dictionary, number_id: int) -> void:
-	var res: PokemonInfoResource = PokemonInfoResource.new()
+	var res: PokemonResource = PokemonResource.new()
+
+	var data_base_stats: PackedStringArray = data.get("basestats", []).split(",")
+	# Establecer los valores de base_stats
+	res.health_points = int(data_base_stats[0])
+	res.attack = int(data_base_stats[1])
+	res.defense = int(data_base_stats[2])
+	res.speed = int(data_base_stats[3])
+	res.special_attack = int(data_base_stats[4])
+	res.special_defense = int(data_base_stats[5])
+
 	# Mapeo de campos del txt al Resource
 	res.id = number_id
 	res.name = data.get("name", id) as String
 	assert(res.name != "", "El campo 'name' no puede estar vacío.")
+	res.types = []
+	for type_name: String in data.get("types").split(","):
+		res.types.append(TypeManager.Types[type_name])
 
 	res.pokedex_description = data.get("pokedex", "") as String
 	res.base_exp = float(data.get("baseexp", 0))

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://d1aaneg5g41oo"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_enaht"]
+
+[resource]
+script = ExtResource("1_enaht")
+types = Array[int]([13])
+id = 999
+name = "Gimmighoul"
+weight = 5.0
+height = 0.3
+abilities = Array[String](["RATTLED"])
+catch_rate = 45.0
+specie_category = "Coin Chest"
+pokedex_description = "This Pokémon was born inside a treasure chest about 1,500 years ago. It sucks the life-force out of scoundrels who try to steal the treasure."
+egg_groups = Array[String](["Undiscovered"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 60.0
+hatch_steps = 12800
+health_points = 45
+attack = 30
+defense = 70
+special_attack = 75
+special_defense = 70
+speed = 10

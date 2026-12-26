@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dqdyxrlbcqpf2"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_wpboc"]
+
+[resource]
+script = ExtResource("1_wpboc")
+types = Array[int]([3, 7])
+id = 848
+name = "Toxel"
+weight = 11.0
+height = 0.4
+abilities = Array[String](["RATTLED", "STATIC"])
+hidden_abilities = Array[String](["KLUTZ"])
+catch_rate = 75.0
+specie_category = "Baby"
+pokedex_description = "It manipulates the chemical makeup of its poison to produce electricity. The voltage is weak, but it can cause a tingling paralysis."
+egg_groups = Array[String](["Undiscovered"])
+generation = 8
+growth_rate = "Parabolic"
+base_exp = 48.0
+hatch_steps = 6400
+health_points = 40
+attack = 38
+defense = 35
+special_attack = 54
+special_defense = 35
+speed = 40

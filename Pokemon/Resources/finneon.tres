@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cote52hy5s8ke"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_oy5n3"]
+
+[resource]
+script = ExtResource("1_oy5n3")
+types = Array[int]([2])
+id = 456
+name = "Finneon"
+weight = 7.0
+height = 0.4
+abilities = Array[String](["SWIFTSWIM", "STORMDRAIN"])
+hidden_abilities = Array[String](["WATERVEIL"])
+catch_rate = 190.0
+specie_category = "Wing Fish"
+pokedex_description = "After long exposure to sunlight, the patterns on its tail fins shine vividly when darkness arrives."
+egg_groups = Array[String](["Water2"])
+generation = 4
+growth_rate = "Erratic"
+base_exp = 66.0
+hatch_steps = 5120
+health_points = 49
+attack = 49
+defense = 56
+special_attack = 49
+special_defense = 61
+speed = 66

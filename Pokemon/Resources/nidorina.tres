@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cwj7f8ngskjuf"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_1fnjk"]
+
+[resource]
+script = ExtResource("1_1fnjk")
+types = Array[int]([7])
+id = 30
+name = "Nidorina"
+weight = 20.0
+height = 0.8
+abilities = Array[String](["POISONPOINT", "RIVALRY"])
+hidden_abilities = Array[String](["HUSTLE"])
+catch_rate = 120.0
+specie_category = "Poison Pin"
+pokedex_description = "When it is with its friends or family, its barbs are tucked away to prevent injury. It appears to become nervous if separated from the others."
+egg_groups = Array[String](["Monster", "Field"])
+generation = 1
+growth_rate = "Parabolic"
+base_exp = 128.0
+hatch_steps = 5120
+health_points = 70
+attack = 62
+defense = 67
+special_attack = 55
+special_defense = 55
+speed = 56

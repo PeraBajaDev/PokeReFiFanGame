@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://g7paqw3nyqdl"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_pkl4n"]
+
+[resource]
+script = ExtResource("1_pkl4n")
+types = Array[int]([4])
+id = 388
+name = "Grotle"
+weight = 97.0
+height = 1.1
+abilities = Array[String](["OVERGROW"])
+hidden_abilities = Array[String](["SHELLARMOR"])
+catch_rate = 45.0
+specie_category = "Grove"
+pokedex_description = "It lives along water in forests. In the daytime, it leaves the forest to sunbathe its treed shell."
+egg_groups = Array[String](["Monster", "Grass"])
+generation = 4
+growth_rate = "Parabolic"
+base_exp = 142.0
+hatch_steps = 5120
+health_points = 75
+attack = 89
+defense = 85
+special_attack = 55
+special_defense = 65
+speed = 36

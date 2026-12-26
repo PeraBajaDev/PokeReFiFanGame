@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cwr2wlo0hyers"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_7pjub"]
+
+[resource]
+script = ExtResource("1_7pjub")
+types = Array[int]([4])
+id = 511
+name = "Pansage"
+weight = 10.5
+height = 0.6
+abilities = Array[String](["GLUTTONY"])
+hidden_abilities = Array[String](["OVERGROW"])
+catch_rate = 190.0
+specie_category = "Grass Monkey"
+pokedex_description = "It shares the leaf on its head with weary-looking Pokémon. These leaves are known to relieve stress."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 63.0
+hatch_steps = 5120
+health_points = 50
+attack = 53
+defense = 48
+special_attack = 53
+special_defense = 48
+speed = 64

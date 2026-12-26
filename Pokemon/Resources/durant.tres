@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dvrpiyme0iu3p"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_iuvtm"]
+
+[resource]
+script = ExtResource("1_iuvtm")
+types = Array[int]([11, 16])
+id = 632
+name = "Durant"
+weight = 33.0
+height = 0.3
+abilities = Array[String](["SWARM", "HUSTLE"])
+hidden_abilities = Array[String](["TRUANT"])
+catch_rate = 90.0
+specie_category = "Iron Ant"
+pokedex_description = "Durant dig nests in mountains. They build their complicated, interconnected tunnels in mazes."
+egg_groups = Array[String](["Bug"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 169.0
+hatch_steps = 5120
+health_points = 58
+attack = 109
+defense = 112
+special_attack = 48
+special_defense = 48
+speed = 109

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dg0ir2llkifea"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_uyngt"]
+
+[resource]
+script = ExtResource("1_uyngt")
+types = Array[int]([3])
+id = 312
+name = "Minun"
+weight = 4.2
+height = 0.4
+abilities = Array[String](["MINUS"])
+hidden_abilities = Array[String](["VOLTABSORB"])
+catch_rate = 200.0
+specie_category = "Cheering"
+pokedex_description = "At a meeting of Pokémon academics, it was announced that simultaneous exposure to electricity from a Plusle and Minun will promote circulation and boost vitality."
+egg_groups = Array[String](["Fairy"])
+generation = 3
+growth_rate = "Medium"
+base_exp = 142.0
+hatch_steps = 5120
+health_points = 60
+attack = 40
+defense = 50
+special_attack = 75
+special_defense = 85
+speed = 95

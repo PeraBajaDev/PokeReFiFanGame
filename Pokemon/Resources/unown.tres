@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dtn4nwo6iocu8"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_1rpdo"]
+
+[resource]
+script = ExtResource("1_1rpdo")
+types = Array[int]([10])
+id = 201
+name = "Unown"
+weight = 5.0
+height = 0.5
+abilities = Array[String](["LEVITATE"])
+catch_rate = 225.0
+specie_category = "Symbol"
+pokedex_description = "This Pokémon is shaped like ancient text characters. Although research is ongoing, it is a mystery as to which came first, the ancient writings or the various Unown."
+egg_groups = Array[String](["Undiscovered"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 118.0
+hatch_steps = 10240
+health_points = 48
+attack = 72
+defense = 48
+special_attack = 72
+special_defense = 48
+speed = 48

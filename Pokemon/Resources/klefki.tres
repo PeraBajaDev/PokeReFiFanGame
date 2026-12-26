@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cyr5n4o8m2wje"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_rlres"]
+
+[resource]
+script = ExtResource("1_rlres")
+types = Array[int]([16, 17])
+id = 707
+name = "Klefki"
+weight = 3.0
+height = 0.2
+abilities = Array[String](["PRANKSTER"])
+hidden_abilities = Array[String](["MAGICIAN"])
+catch_rate = 75.0
+specie_category = "Key Ring"
+pokedex_description = "It never lets go of a key that it likes, so people give it the keys to vaults and safes as a way to prevent crime."
+egg_groups = Array[String](["Mineral"])
+generation = 6
+growth_rate = "Fast"
+base_exp = 165.0
+hatch_steps = 5120
+health_points = 57
+attack = 80
+defense = 91
+special_attack = 80
+special_defense = 87
+speed = 75

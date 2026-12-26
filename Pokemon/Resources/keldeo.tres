@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bqp5hl2lxldqa"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_6qqvj"]
+
+[resource]
+script = ExtResource("1_6qqvj")
+types = Array[int]([2, 6])
+id = 647
+name = "Keldeo"
+weight = 48.5
+height = 1.4
+abilities = Array[String](["JUSTIFIED"])
+catch_rate = 3.0
+specie_category = "Colt"
+pokedex_description = "It crosses the world, running over the surfaces of oceans and rivers. It appears at scenic waterfronts."
+egg_groups = Array[String](["Undiscovered"])
+generation = 5
+growth_rate = "Slow"
+base_exp = 290.0
+hatch_steps = 20480
+health_points = 91
+attack = 72
+defense = 90
+special_attack = 129
+special_defense = 90
+speed = 108

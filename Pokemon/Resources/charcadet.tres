@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://rfuvki5y4hcc"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_vdhgr"]
+
+[resource]
+script = ExtResource("1_vdhgr")
+types = Array[int]([1])
+id = 935
+name = "Charcadet"
+weight = 10.5
+height = 0.6
+abilities = Array[String](["FLASHFIRE"])
+hidden_abilities = Array[String](["FLAMEBODY"])
+catch_rate = 90.0
+specie_category = "Fire Child"
+pokedex_description = "Burnt charcoal came to life and became a Pokémon. Possessing a fiery fighting spirit, Charcadet will battle even tough opponents."
+egg_groups = Array[String](["Humanlike"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 51.0
+hatch_steps = 8960
+health_points = 40
+attack = 50
+defense = 40
+special_attack = 50
+special_defense = 40
+speed = 35

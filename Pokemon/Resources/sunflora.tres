@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://rfm7rotpk5im"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_2hfov"]
+
+[resource]
+script = ExtResource("1_2hfov")
+types = Array[int]([4])
+id = 192
+name = "Sunflora"
+weight = 8.5
+height = 0.8
+abilities = Array[String](["CHLOROPHYLL", "SOLARPOWER"])
+hidden_abilities = Array[String](["EARLYBIRD"])
+catch_rate = 120.0
+specie_category = "Sun"
+pokedex_description = "Sunflora convert solar energy into nutrition. They are highly active in the warm daytime but suddenly stop moving as soon as the sun sets."
+egg_groups = Array[String](["Grass"])
+generation = 2
+growth_rate = "Parabolic"
+base_exp = 149.0
+hatch_steps = 5120
+health_points = 75
+attack = 75
+defense = 55
+special_attack = 105
+special_defense = 85
+speed = 30

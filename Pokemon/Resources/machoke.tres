@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://2saju38me3ny"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_gpy86"]
+
+[resource]
+script = ExtResource("1_gpy86")
+types = Array[int]([6])
+id = 67
+name = "Machoke"
+weight = 70.5
+height = 1.5
+abilities = Array[String](["GUTS", "NOGUARD"])
+hidden_abilities = Array[String](["STEADFAST"])
+catch_rate = 90.0
+specie_category = "Superpower"
+pokedex_description = "A belt is worn by a Machoke to keep its overwhelming power under control. Because it is so dangerous, no one has ever removed the belt."
+egg_groups = Array[String](["Humanlike"])
+generation = 1
+growth_rate = "Parabolic"
+base_exp = 142.0
+hatch_steps = 5120
+health_points = 80
+attack = 100
+defense = 70
+special_attack = 50
+special_defense = 60
+speed = 45

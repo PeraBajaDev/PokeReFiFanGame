@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://b26xoq76xr0si"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_4u4yc"]
+
+[resource]
+script = ExtResource("1_4u4yc")
+types = Array[int]([17, 16])
+id = 958
+name = "Tinkatuff"
+weight = 59.1
+height = 0.7
+abilities = Array[String](["MOLDBREAKER", "OWNTEMPO"])
+hidden_abilities = Array[String](["PICKPOCKET"])
+catch_rate = 90.0
+specie_category = "Hammer"
+pokedex_description = "These Pokémon make their homes in piles of scrap metal. They test the strength of each other's hammers by smashing them together."
+egg_groups = Array[String](["Fairy"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 133.0
+hatch_steps = 5120
+health_points = 65
+attack = 55
+defense = 55
+special_attack = 45
+special_defense = 82
+speed = 78

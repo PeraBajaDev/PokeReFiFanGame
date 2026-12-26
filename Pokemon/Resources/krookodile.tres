@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://b4tn1bcq0hf3k"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_xdsrq"]
+
+[resource]
+script = ExtResource("1_xdsrq")
+types = Array[int]([8, 15])
+id = 553
+name = "Krookodile"
+weight = 96.3
+height = 1.5
+abilities = Array[String](["INTIMIDATE", "MOXIE"])
+hidden_abilities = Array[String](["ANGERPOINT"])
+catch_rate = 45.0
+specie_category = "Intimidation"
+pokedex_description = "It can expand the focus of its eyes, enabling it to see objects in the far distance as if it were using binoculars."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 260.0
+hatch_steps = 5120
+health_points = 95
+attack = 117
+defense = 80
+special_attack = 65
+special_defense = 70
+speed = 92

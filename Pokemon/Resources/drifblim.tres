@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dsdl500mv6prx"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_bken5"]
+
+[resource]
+script = ExtResource("1_bken5")
+types = Array[int]([13, 9])
+id = 426
+name = "Drifblim"
+weight = 15.0
+height = 1.2
+abilities = Array[String](["AFTERMATH", "UNBURDEN"])
+hidden_abilities = Array[String](["FLAREBOOST"])
+catch_rate = 60.0
+specie_category = "Blimp"
+pokedex_description = "It's drowzy in daytime, but flies off in the evening in big groups. No one knows where they go."
+egg_groups = Array[String](["Amorphous"])
+generation = 4
+growth_rate = "Fluctuating"
+base_exp = 174.0
+hatch_steps = 7680
+health_points = 150
+attack = 80
+defense = 44
+special_attack = 90
+special_defense = 54
+speed = 80

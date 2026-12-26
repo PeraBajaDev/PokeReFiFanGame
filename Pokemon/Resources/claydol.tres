@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://chdys306ynq7r"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_cww83"]
+
+[resource]
+script = ExtResource("1_cww83")
+types = Array[int]([8, 10])
+id = 344
+name = "Claydol"
+weight = 108.0
+height = 1.5
+abilities = Array[String](["LEVITATE"])
+catch_rate = 90.0
+specie_category = "Clay Doll"
+pokedex_description = "A Claydol sleeps while hovering in midair. Its arms are separate from its body. They are kept floating by the Pokémon's manipulation of psychic power."
+egg_groups = Array[String](["Mineral"])
+generation = 3
+growth_rate = "Medium"
+base_exp = 175.0
+hatch_steps = 5120
+health_points = 60
+attack = 70
+defense = 105
+special_attack = 70
+special_defense = 120
+speed = 75

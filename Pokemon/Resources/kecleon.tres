@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cyhf43lids1s2"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_vvwxx"]
+
+[resource]
+script = ExtResource("1_vvwxx")
+types = Array[int]([0])
+id = 352
+name = "Kecleon"
+weight = 22.0
+height = 1.0
+abilities = Array[String](["COLORCHANGE"])
+hidden_abilities = Array[String](["PROTEAN"])
+catch_rate = 200.0
+specie_category = "Color Swap"
+pokedex_description = "A Pokémon that has the ability to alter its body colors to match its surroundings. A Kecleon reverts to its original colors if it is startled."
+egg_groups = Array[String](["Field"])
+generation = 3
+growth_rate = "Parabolic"
+base_exp = 154.0
+hatch_steps = 5120
+health_points = 60
+attack = 90
+defense = 70
+special_attack = 60
+special_defense = 120
+speed = 40

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://g0ldh4csap1s"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_y1y3t"]
+
+[resource]
+script = ExtResource("1_y1y3t")
+types = Array[int]([6])
+id = 106
+name = "Hitmonlee"
+weight = 49.8
+height = 1.5
+abilities = Array[String](["LIMBER", "RECKLESS"])
+hidden_abilities = Array[String](["UNBURDEN"])
+catch_rate = 45.0
+specie_category = "Kicking"
+pokedex_description = "Its legs freely stretch and contract. Using these springlike limbs, it bowls over foes with devastating kicks. After battle, it rubs down its tired legs."
+egg_groups = Array[String](["Humanlike"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 159.0
+hatch_steps = 6400
+health_points = 50
+attack = 120
+defense = 53
+special_attack = 35
+special_defense = 110
+speed = 87

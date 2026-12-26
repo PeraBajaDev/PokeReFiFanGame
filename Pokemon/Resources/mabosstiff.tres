@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bdte8rxs6i7na"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_krss1"]
+
+[resource]
+script = ExtResource("1_krss1")
+types = Array[int]([15])
+id = 943
+name = "Mabosstiff"
+weight = 61.0
+height = 1.1
+abilities = Array[String](["INTIMIDATE", "GUARDDOG"])
+hidden_abilities = Array[String](["STAKEOUT"])
+catch_rate = 75.0
+specie_category = "Boss"
+pokedex_description = "Mabosstiff loves playing with children. Though usually gentle, it takes on an intimidating look when protecting its family."
+egg_groups = Array[String](["Field"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 177.0
+hatch_steps = 5120
+health_points = 80
+attack = 120
+defense = 90
+special_attack = 60
+special_defense = 70
+speed = 85

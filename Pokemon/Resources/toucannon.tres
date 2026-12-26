@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://co4i7vwfntja2"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_gg8wo"]
+
+[resource]
+script = ExtResource("1_gg8wo")
+types = Array[int]([0, 9])
+id = 733
+name = "Toucannon"
+weight = 26.0
+height = 1.1
+abilities = Array[String](["KEENEYE", "SKILLLINK"])
+hidden_abilities = Array[String](["SHEERFORCE"])
+catch_rate = 45.0
+specie_category = "Cannon"
+pokedex_description = "They smack beaks with others of their kind to communicate. The strength and number of hits tell each other how they feel."
+egg_groups = Array[String](["Flying"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 243.0
+hatch_steps = 3840
+health_points = 80
+attack = 120
+defense = 75
+special_attack = 75
+special_defense = 75
+speed = 60

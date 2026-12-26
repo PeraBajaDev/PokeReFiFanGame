@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dbh8cf47sscnx"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_c0xfj"]
+
+[resource]
+script = ExtResource("1_c0xfj")
+types = Array[int]([11, 10])
+id = 954
+name = "Rabsca"
+weight = 3.5
+height = 0.3
+abilities = Array[String](["SYNCHRONIZE"])
+hidden_abilities = Array[String](["TELEPATHY"])
+catch_rate = 45.0
+specie_category = "Rolling"
+pokedex_description = "The body that supports the ball barely moves. Therefore, it is thought that the true body of this Pokémon is actually inside the ball."
+egg_groups = Array[String](["Bug"])
+generation = 9
+growth_rate = "Fast"
+base_exp = 165.0
+hatch_steps = 5120
+health_points = 75
+attack = 50
+defense = 85
+special_attack = 115
+special_defense = 100
+speed = 45

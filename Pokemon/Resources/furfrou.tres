@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://2wy1aaaooa7b"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_st8jm"]
+
+[resource]
+script = ExtResource("1_st8jm")
+types = Array[int]([0])
+id = 676
+name = "Furfrou"
+weight = 28.0
+height = 1.2
+abilities = Array[String](["FURCOAT"])
+catch_rate = 160.0
+specie_category = "Poodle"
+pokedex_description = "Trimming its fluffy fur not only makes it more elegant but also increases the swiftness of its movements."
+egg_groups = Array[String](["Field"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 165.0
+hatch_steps = 5120
+health_points = 75
+attack = 80
+defense = 60
+special_attack = 65
+special_defense = 90
+speed = 102

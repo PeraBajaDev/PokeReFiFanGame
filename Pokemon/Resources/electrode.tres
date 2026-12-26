@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bt1clbpy74kll"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_4uh1n"]
+
+[resource]
+script = ExtResource("1_4uh1n")
+types = Array[int]([3])
+id = 101
+name = "Electrode"
+weight = 66.6
+height = 1.2
+abilities = Array[String](["SOUNDPROOF", "STATIC"])
+hidden_abilities = Array[String](["AFTERMATH"])
+catch_rate = 60.0
+specie_category = "Ball"
+pokedex_description = "They appear in great numbers at electric power plants. Because they feed on electricity, they cause massive and chaotic blackouts in nearby cities."
+egg_groups = Array[String](["Mineral"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 172.0
+hatch_steps = 5120
+health_points = 60
+attack = 50
+defense = 70
+special_attack = 80
+special_defense = 80
+speed = 150

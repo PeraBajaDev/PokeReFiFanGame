@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dfyw3kqt668cs"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_uuph5"]
+
+[resource]
+script = ExtResource("1_uuph5")
+types = Array[int]([2])
+id = 368
+name = "Gorebyss"
+weight = 22.6
+height = 1.8
+abilities = Array[String](["SWIFTSWIM"])
+hidden_abilities = Array[String](["HYDRATION"])
+catch_rate = 60.0
+specie_category = "South Sea"
+pokedex_description = "A Gorebyss siphons the body fluids of prey through its thin, tubular mouth. Its light pink body color turns vivid when it finishes feeding."
+egg_groups = Array[String](["Water1"])
+generation = 3
+growth_rate = "Erratic"
+base_exp = 170.0
+hatch_steps = 5120
+health_points = 55
+attack = 84
+defense = 105
+special_attack = 114
+special_defense = 75
+speed = 52

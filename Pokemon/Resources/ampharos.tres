@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://pwreb63aumn0"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_eo50e"]
+
+[resource]
+script = ExtResource("1_eo50e")
+types = Array[int]([3])
+id = 181
+name = "Ampharos"
+weight = 61.5
+height = 1.4
+abilities = Array[String](["STATIC"])
+hidden_abilities = Array[String](["PLUS"])
+catch_rate = 45.0
+specie_category = "Light"
+pokedex_description = "It gives off so much light that it can be seen even from space. People in the old days used its light to send signals back and forth with others far away."
+egg_groups = Array[String](["Monster", "Field"])
+generation = 2
+growth_rate = "Parabolic"
+base_exp = 255.0
+hatch_steps = 5120
+health_points = 90
+attack = 75
+defense = 85
+special_attack = 115
+special_defense = 90
+speed = 55

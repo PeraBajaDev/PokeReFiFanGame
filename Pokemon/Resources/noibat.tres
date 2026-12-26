@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dmonwhu6ndlhs"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_3eyr2"]
+
+[resource]
+script = ExtResource("1_3eyr2")
+types = Array[int]([9, 14])
+id = 714
+name = "Noibat"
+weight = 8.0
+height = 0.5
+abilities = Array[String](["FRISK", "INFILTRATOR"])
+hidden_abilities = Array[String](["TELEPATHY"])
+catch_rate = 190.0
+specie_category = "Sound Wave"
+pokedex_description = "Even a robust wrestler will become dizzy and unable to stand when exposed to its 200,000-hertz ultrasonic waves."
+egg_groups = Array[String](["Flying", "Dragon"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 49.0
+hatch_steps = 5120
+health_points = 40
+attack = 30
+defense = 35
+special_attack = 45
+special_defense = 40
+speed = 55

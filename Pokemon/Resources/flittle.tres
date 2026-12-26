@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://powpmjc3h1mu"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_p27sb"]
+
+[resource]
+script = ExtResource("1_p27sb")
+types = Array[int]([10])
+id = 955
+name = "Flittle"
+weight = 1.5
+height = 0.2
+abilities = Array[String](["ANTICIPATION", "FRISK"])
+hidden_abilities = Array[String](["SPEEDBOOST"])
+catch_rate = 120.0
+specie_category = "Frill"
+pokedex_description = "Flittle's toes levitate about half an inch above the ground because of the psychic power emitted from the frills on the Pokémon's belly."
+egg_groups = Array[String](["Flying"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 51.0
+hatch_steps = 5120
+health_points = 30
+attack = 35
+defense = 30
+special_attack = 55
+special_defense = 30
+speed = 75

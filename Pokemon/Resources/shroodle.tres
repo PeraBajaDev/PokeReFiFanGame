@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c80mpyyu2vg6s"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_pb3tg"]
+
+[resource]
+script = ExtResource("1_pb3tg")
+types = Array[int]([7, 0])
+id = 944
+name = "Shroodle"
+weight = 0.7
+height = 0.2
+abilities = Array[String](["UNBURDEN", "PICKPOCKET"])
+hidden_abilities = Array[String](["PRANKSTER"])
+catch_rate = 190.0
+specie_category = "Toxic Mouse"
+pokedex_description = "Though usually a mellow Pokémon, it will sink its sharp, poison-soaked front teeth into any that anger it, causing paralysis in the object of its ire."
+egg_groups = Array[String](["Field"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 58.0
+hatch_steps = 5120
+health_points = 40
+attack = 65
+defense = 35
+special_attack = 40
+special_defense = 35
+speed = 75

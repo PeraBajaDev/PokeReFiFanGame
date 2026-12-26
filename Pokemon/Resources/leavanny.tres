@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c83jkmjrq0fxy"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_sfulw"]
+
+[resource]
+script = ExtResource("1_sfulw")
+types = Array[int]([11, 4])
+id = 542
+name = "Leavanny"
+weight = 20.5
+height = 1.2
+abilities = Array[String](["SWARM", "CHLOROPHYLL"])
+hidden_abilities = Array[String](["OVERCOAT"])
+catch_rate = 45.0
+specie_category = "Nurturing"
+pokedex_description = "It keeps its eggs warm with heat from fermenting leaves. It also uses leaves to make warm wrappings for Sewaddle."
+egg_groups = Array[String](["Bug"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 250.0
+hatch_steps = 3840
+health_points = 75
+attack = 103
+defense = 80
+special_attack = 70
+special_defense = 80
+speed = 92

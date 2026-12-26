@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c4bdvp76w5yap"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_j1ofh"]
+
+[resource]
+script = ExtResource("1_j1ofh")
+types = Array[int]([14, 15])
+id = 1005
+name = "Roaring Moon"
+weight = 380.0
+height = 2.0
+abilities = Array[String](["PROTOSYNTHESIS"])
+catch_rate = 10.0
+specie_category = "Paradox"
+pokedex_description = "It is possible that this is the creature listed as Roaring Moon in an expedition journal that still holds many mysteries."
+egg_groups = Array[String](["Undiscovered"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 295.0
+hatch_steps = 12800
+health_points = 105
+attack = 139
+defense = 71
+special_attack = 55
+special_defense = 101
+speed = 119

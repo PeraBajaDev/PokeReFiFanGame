@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://32gucycr8ggv"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_mkxvk"]
+
+[resource]
+script = ExtResource("1_mkxvk")
+types = Array[int]([8, 4])
+id = 948
+name = "Toedscool"
+weight = 33.0
+height = 0.9
+abilities = Array[String](["MYCELIUMMIGHT"])
+catch_rate = 190.0
+specie_category = "Woodear"
+pokedex_description = "Toedscool lives in muggy forests. The flaps that fall from its body are chewy and very delicious."
+egg_groups = Array[String](["Grass"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 67.0
+hatch_steps = 5120
+health_points = 40
+attack = 40
+defense = 35
+special_attack = 50
+special_defense = 100
+speed = 70

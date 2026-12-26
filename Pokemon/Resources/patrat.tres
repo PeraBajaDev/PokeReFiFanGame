@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bv5q7l41nk2tw"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ff3yu"]
+
+[resource]
+script = ExtResource("1_ff3yu")
+types = Array[int]([0])
+id = 504
+name = "Patrat"
+weight = 11.6
+height = 0.5
+abilities = Array[String](["RUNAWAY", "KEENEYE"])
+hidden_abilities = Array[String](["ANALYTIC"])
+catch_rate = 255.0
+specie_category = "Scout"
+pokedex_description = "Extremely cautious, they take shifts to maintain a constant watch of their nest. They feel insecure without a lookout."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 51.0
+hatch_steps = 3840
+health_points = 45
+attack = 55
+defense = 39
+special_attack = 35
+special_defense = 39
+speed = 42

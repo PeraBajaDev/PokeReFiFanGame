@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c1fbkk8d4gtfo"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_y6tiy"]
+
+[resource]
+script = ExtResource("1_y6tiy")
+types = Array[int]([16, 17])
+id = 801
+name = "Magearna"
+weight = 80.5
+height = 1.0
+abilities = Array[String](["SOULHEART"])
+catch_rate = 3.0
+specie_category = "Artificial"
+pokedex_description = "This artificial Pokémon, constructed more than 500 years ago, can understand human speech but cannot itself speak."
+egg_groups = Array[String](["Undiscovered"])
+generation = 7
+growth_rate = "Slow"
+base_exp = 300.0
+hatch_steps = 30720
+health_points = 80
+attack = 95
+defense = 115
+special_attack = 130
+special_defense = 115
+speed = 65

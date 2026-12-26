@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c0w2f81mb8aqj"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_haiuq"]
+
+[resource]
+script = ExtResource("1_haiuq")
+types = Array[int]([7, 2])
+id = 748
+name = "Toxapex"
+weight = 14.5
+height = 0.7
+abilities = Array[String](["MERCILESS", "LIMBER"])
+hidden_abilities = Array[String](["REGENERATOR"])
+catch_rate = 75.0
+specie_category = "Brutal Star"
+pokedex_description = "Those attacked by Toxapex's poison will suffer intense pain for three days and three nights. Post-recovery, there will be some aftereffects."
+egg_groups = Array[String](["Water1"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 173.0
+hatch_steps = 5120
+health_points = 50
+attack = 63
+defense = 152
+special_attack = 53
+special_defense = 142
+speed = 35

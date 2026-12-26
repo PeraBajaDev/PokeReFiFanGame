@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://drhoqv5nka528"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_j541p"]
+
+[resource]
+script = ExtResource("1_j541p")
+types = Array[int]([12, 7])
+id = 969
+name = "Glimmet"
+weight = 8.0
+height = 0.7
+abilities = Array[String](["TOXICDEBRIS"])
+hidden_abilities = Array[String](["CORROSION"])
+catch_rate = 70.0
+specie_category = "Ore"
+pokedex_description = "It absorbs nutrients from cave walls. The petals it wears are made of crystallized poison."
+egg_groups = Array[String](["Mineral"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 70.0
+hatch_steps = 7680
+health_points = 48
+attack = 35
+defense = 42
+special_attack = 105
+special_defense = 60
+speed = 60

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dh0notl6k11g3"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_gsmu7"]
+
+[resource]
+script = ExtResource("1_gsmu7")
+types = Array[int]([0])
+id = 659
+name = "Bunnelby"
+weight = 5.0
+height = 0.4
+abilities = Array[String](["PICKUP", "CHEEKPOUCH"])
+hidden_abilities = Array[String](["HUGEPOWER"])
+catch_rate = 255.0
+specie_category = "Digging"
+pokedex_description = "It has ears like shovels. Digging holes strengthens its ears so much that they can sever thick roots effortlessly."
+egg_groups = Array[String](["Field"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 47.0
+hatch_steps = 3840
+health_points = 38
+attack = 36
+defense = 38
+special_attack = 32
+special_defense = 36
+speed = 57

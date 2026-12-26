@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cdur1dr2s32l2"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_h1swc"]
+
+[resource]
+script = ExtResource("1_h1swc")
+types = Array[int]([7, 14])
+id = 691
+name = "Dragalge"
+weight = 81.5
+height = 1.8
+abilities = Array[String](["POISONPOINT", "POISONTOUCH"])
+hidden_abilities = Array[String](["ADAPTABILITY"])
+catch_rate = 55.0
+specie_category = "Mock Kelp"
+pokedex_description = "Their poison is strong enough to eat through the hull of a tanker, and they spit it indiscriminately at anything that enters their territory."
+egg_groups = Array[String](["Water1", "Dragon"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 173.0
+hatch_steps = 5120
+health_points = 65
+attack = 75
+defense = 90
+special_attack = 97
+special_defense = 123
+speed = 44

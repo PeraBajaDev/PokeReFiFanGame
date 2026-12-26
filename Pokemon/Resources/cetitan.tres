@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bubnmvbwxc7x6"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_rvi1o"]
+
+[resource]
+script = ExtResource("1_rvi1o")
+types = Array[int]([5])
+id = 975
+name = "Cetitan"
+weight = 700.0
+height = 4.5
+abilities = Array[String](["THICKFAT", "SLUSHRUSH"])
+hidden_abilities = Array[String](["SHEERFORCE"])
+catch_rate = 50.0
+specie_category = "Terra Whale"
+pokedex_description = "This Pokémon wanders around snowy, icy areas. It protects its body with powerful muscles and a thick layer of fat under its skin."
+egg_groups = Array[String](["Field"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 182.0
+hatch_steps = 6400
+health_points = 170
+attack = 113
+defense = 65
+special_attack = 45
+special_defense = 55
+speed = 73

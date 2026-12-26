@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dkvc7yg12aa30"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_v2yfl"]
+
+[resource]
+script = ExtResource("1_v2yfl")
+types = Array[int]([2, 17])
+id = 183
+name = "Marill"
+weight = 8.5
+height = 0.4
+abilities = Array[String](["THICKFAT", "HUGEPOWER"])
+hidden_abilities = Array[String](["SAPSIPPER"])
+catch_rate = 190.0
+specie_category = "Aqua Mouse"
+pokedex_description = "Its body is covered with water-repellent fur. Because of the fur, it can swim through water at high speed without being slowed by the water's resistance."
+egg_groups = Array[String](["Water1", "Fairy"])
+generation = 2
+growth_rate = "Fast"
+base_exp = 88.0
+hatch_steps = 2560
+health_points = 70
+attack = 20
+defense = 50
+special_attack = 20
+special_defense = 50
+speed = 40

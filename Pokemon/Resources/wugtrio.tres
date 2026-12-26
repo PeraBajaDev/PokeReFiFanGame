@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://f63v8nukwio3"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_iv7i8"]
+
+[resource]
+script = ExtResource("1_iv7i8")
+types = Array[int]([2])
+id = 961
+name = "Wugtrio"
+weight = 5.4
+height = 1.2
+abilities = Array[String](["GOOEY", "RATTLED"])
+hidden_abilities = Array[String](["SANDVEIL"])
+catch_rate = 50.0
+specie_category = "Garden Eel"
+pokedex_description = "It has a vicious temperament, contrary to what its appearance may suggest. It wraps its long bodies around prey, then drags the prey into its den."
+egg_groups = Array[String](["Water3"])
+generation = 9
+growth_rate = "Medium"
+base_exp = 149.0
+hatch_steps = 5120
+health_points = 35
+attack = 100
+defense = 50
+special_attack = 50
+special_defense = 70
+speed = 120

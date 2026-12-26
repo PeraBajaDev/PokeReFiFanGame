@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://rkdyk42jcuv1"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_y757p"]
+
+[resource]
+script = ExtResource("1_y757p")
+types = Array[int]([2])
+id = 418
+name = "Buizel"
+weight = 29.5
+height = 0.7
+abilities = Array[String](["SWIFTSWIM"])
+hidden_abilities = Array[String](["WATERVEIL"])
+catch_rate = 190.0
+specie_category = "Sea Weasel"
+pokedex_description = "It has a flotation sac that is like an inflatable collar. It floats on water with its head out."
+egg_groups = Array[String](["Water1", "Field"])
+generation = 4
+growth_rate = "Medium"
+base_exp = 66.0
+hatch_steps = 5120
+health_points = 55
+attack = 65
+defense = 35
+special_attack = 60
+special_defense = 30
+speed = 85

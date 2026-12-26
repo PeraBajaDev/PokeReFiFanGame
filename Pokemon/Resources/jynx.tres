@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c782hcdrao61r"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_g1e10"]
+
+[resource]
+script = ExtResource("1_g1e10")
+types = Array[int]([5, 10])
+id = 124
+name = "Jynx"
+weight = 40.6
+height = 1.4
+abilities = Array[String](["OBLIVIOUS", "FOREWARN"])
+hidden_abilities = Array[String](["DRYSKIN"])
+catch_rate = 45.0
+specie_category = "Human Shape"
+pokedex_description = "A Jynx sashays rhythmically as if it were dancing. Its motions are so bouncingly alluring, people seeing it are compelled to shake their hips without noticing."
+egg_groups = Array[String](["Humanlike"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 159.0
+hatch_steps = 6400
+health_points = 65
+attack = 50
+defense = 35
+special_attack = 115
+special_defense = 95
+speed = 95

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cyrmrbd75qfvf"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_mu553"]
+
+[resource]
+script = ExtResource("1_mu553")
+types = Array[int]([2])
+id = 818
+name = "Inteleon"
+weight = 45.2
+height = 1.9
+abilities = Array[String](["TORRENT"])
+hidden_abilities = Array[String](["SNIPER"])
+catch_rate = 45.0
+specie_category = "Secret Agent"
+pokedex_description = "It has many hidden capabilities, such as fingertips that can shoot water and a membrane on its back that it can use to glide through the air."
+egg_groups = Array[String](["Water1", "Field"])
+generation = 8
+growth_rate = "Parabolic"
+base_exp = 265.0
+hatch_steps = 5120
+health_points = 70
+attack = 85
+defense = 65
+special_attack = 125
+special_defense = 65
+speed = 120

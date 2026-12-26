@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cbfw5wetix4th"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_q6xkq"]
+
+[resource]
+script = ExtResource("1_q6xkq")
+types = Array[int]([12])
+id = 524
+name = "Roggenrola"
+weight = 18.0
+height = 0.4
+abilities = Array[String](["STURDY", "WEAKARMOR"])
+hidden_abilities = Array[String](["SANDFORCE"])
+catch_rate = 255.0
+specie_category = "Mantle"
+pokedex_description = "They were discovered a hundred years ago in an earthquake fissure. Inside each one is an energy core."
+egg_groups = Array[String](["Mineral"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 56.0
+hatch_steps = 3840
+health_points = 55
+attack = 75
+defense = 85
+special_attack = 25
+special_defense = 25
+speed = 15

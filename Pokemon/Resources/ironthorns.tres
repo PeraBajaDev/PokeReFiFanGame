@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://saih8ootubl4"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_2p1g3"]
+
+[resource]
+script = ExtResource("1_2p1g3")
+types = Array[int]([12, 3])
+id = 995
+name = "Iron Thorns"
+weight = 303.0
+height = 1.6
+abilities = Array[String](["QUARKDRIVE"])
+catch_rate = 30.0
+specie_category = "Paradox"
+pokedex_description = "It has some similarities to a Pokémon introduced in a dubious magazine as a Tyranitar from one billion years into the future."
+egg_groups = Array[String](["Undiscovered"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 285.0
+hatch_steps = 12800
+health_points = 100
+attack = 134
+defense = 110
+special_attack = 70
+special_defense = 84
+speed = 72

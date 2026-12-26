@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bjsypfohe82ij"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_j5fdh"]
+
+[resource]
+script = ExtResource("1_j5fdh")
+types = Array[int]([5])
+id = 361
+name = "Snorunt"
+weight = 16.8
+height = 0.7
+abilities = Array[String](["INNERFOCUS", "ICEBODY"])
+hidden_abilities = Array[String](["MOODY"])
+catch_rate = 190.0
+specie_category = "Snow Hat"
+pokedex_description = "They tend to move about in groups of around five Snorunt. In snowy regions, it is said that when they are seen late at night, snowfall will arrive by morning."
+egg_groups = Array[String](["Fairy", "Mineral"])
+generation = 3
+growth_rate = "Medium"
+base_exp = 60.0
+hatch_steps = 5120
+health_points = 50
+attack = 50
+defense = 50
+special_attack = 50
+special_defense = 50
+speed = 50

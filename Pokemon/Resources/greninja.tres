@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://m5y8rhagc1lf"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ddsv1"]
+
+[resource]
+script = ExtResource("1_ddsv1")
+types = Array[int]([2, 15])
+id = 658
+name = "Greninja"
+weight = 40.0
+height = 1.5
+abilities = Array[String](["TORRENT"])
+hidden_abilities = Array[String](["PROTEAN"])
+catch_rate = 45.0
+specie_category = "Ninja"
+pokedex_description = "It appears and vanishes with a ninja's grace. It toys with its enemies using swift movements, while slicing them with throwing stars of sharpest water."
+egg_groups = Array[String](["Water1"])
+generation = 6
+growth_rate = "Parabolic"
+base_exp = 265.0
+hatch_steps = 5120
+health_points = 72
+attack = 95
+defense = 67
+special_attack = 103
+special_defense = 71
+speed = 122

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://yu7rxhih8bk3"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_wn75a"]
+
+[resource]
+script = ExtResource("1_wn75a")
+types = Array[int]([0, 4])
+id = 586
+name = "Sawsbuck"
+weight = 92.5
+height = 1.9
+abilities = Array[String](["CHLOROPHYLL", "SAPSIPPER"])
+hidden_abilities = Array[String](["SERENEGRACE"])
+catch_rate = 75.0
+specie_category = "Season"
+pokedex_description = "The plants growing on its horns change according to the season. The leaders of the herd possess magnificent horns."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 166.0
+hatch_steps = 5120
+health_points = 80
+attack = 100
+defense = 70
+special_attack = 60
+special_defense = 70
+speed = 95

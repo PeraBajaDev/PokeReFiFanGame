@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bach5egv5dl2v"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_chx8l"]
+
+[resource]
+script = ExtResource("1_chx8l")
+types = Array[int]([0])
+id = 233
+name = "Porygon2"
+weight = 32.5
+height = 0.6
+abilities = Array[String](["TRACE", "DOWNLOAD"])
+hidden_abilities = Array[String](["ANALYTIC"])
+catch_rate = 45.0
+specie_category = "Virtual"
+pokedex_description = "It was created by humans using the power of science. It has been given artificial intelligence that enables it to learn new gestures and emotions on its own."
+egg_groups = Array[String](["Mineral"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 180.0
+hatch_steps = 5120
+health_points = 85
+attack = 80
+defense = 90
+special_attack = 105
+special_defense = 95
+speed = 60

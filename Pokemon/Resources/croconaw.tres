@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cbr6eofhw581v"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ed1es"]
+
+[resource]
+script = ExtResource("1_ed1es")
+types = Array[int]([2])
+id = 159
+name = "Croconaw"
+weight = 25.0
+height = 1.1
+abilities = Array[String](["TORRENT"])
+hidden_abilities = Array[String](["SHEERFORCE"])
+catch_rate = 45.0
+specie_category = "Big Jaw"
+pokedex_description = "Once its jaws clamp down on its foe, it will absolutely not let go. Because the tips of its fangs are forked back like fishhooks, they become irremovably embedded."
+egg_groups = Array[String](["Monster", "Water1"])
+generation = 2
+growth_rate = "Parabolic"
+base_exp = 142.0
+hatch_steps = 5120
+health_points = 65
+attack = 80
+defense = 80
+special_attack = 59
+special_defense = 63
+speed = 58

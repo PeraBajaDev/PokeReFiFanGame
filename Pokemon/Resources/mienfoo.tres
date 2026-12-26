@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://de7cmpkb4vx56"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_noc6n"]
+
+[resource]
+script = ExtResource("1_noc6n")
+types = Array[int]([6])
+id = 619
+name = "Mienfoo"
+weight = 20.0
+height = 0.9
+abilities = Array[String](["INNERFOCUS", "REGENERATOR"])
+hidden_abilities = Array[String](["RECKLESS"])
+catch_rate = 180.0
+specie_category = "Martial Arts"
+pokedex_description = "They have mastered elegant combos. As they concentrate, their battle moves become swifter and more precise."
+egg_groups = Array[String](["Field", "Humanlike"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 70.0
+hatch_steps = 6400
+health_points = 45
+attack = 85
+defense = 50
+special_attack = 55
+special_defense = 50
+speed = 65

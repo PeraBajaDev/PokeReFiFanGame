@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://b0jc8ua4qdasl"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_2r486"]
+
+[resource]
+script = ExtResource("1_2r486")
+types = Array[int]([3, 14])
+id = 1021
+name = "Raging Bolt"
+weight = 480.0
+height = 5.2
+abilities = Array[String](["PROTOSYNTHESIS"])
+catch_rate = 10.0
+specie_category = "Paradox"
+pokedex_description = "It's said to incinerate everything around it with lightning launched from its fur. Very little is known about this creature."
+egg_groups = Array[String](["Undiscovered"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 295.0
+hatch_steps = 12800
+health_points = 125
+attack = 73
+defense = 91
+special_attack = 137
+special_defense = 89
+speed = 75

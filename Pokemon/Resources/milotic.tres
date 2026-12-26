@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cqmijam2qohx1"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_glrsl"]
+
+[resource]
+script = ExtResource("1_glrsl")
+types = Array[int]([2])
+id = 350
+name = "Milotic"
+weight = 162.0
+height = 6.2
+abilities = Array[String](["MARVELSCALE", "COMPETITIVE"])
+hidden_abilities = Array[String](["CUTECHARM"])
+catch_rate = 60.0
+specie_category = "Tender"
+pokedex_description = "It is said to live at the bottom of large lakes. Considered to be the most beautiful of all Pokémon, it has been depicted in paintings and statues."
+egg_groups = Array[String](["Water1", "Dragon"])
+generation = 3
+growth_rate = "Erratic"
+base_exp = 189.0
+hatch_steps = 5120
+health_points = 95
+attack = 60
+defense = 79
+special_attack = 100
+special_defense = 125
+speed = 81

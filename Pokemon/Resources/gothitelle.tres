@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bv0uae5qcwlxd"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_nf21s"]
+
+[resource]
+script = ExtResource("1_nf21s")
+types = Array[int]([10])
+id = 576
+name = "Gothitelle"
+weight = 44.0
+height = 1.5
+abilities = Array[String](["FRISK", "COMPETITIVE"])
+hidden_abilities = Array[String](["SHADOWTAG"])
+catch_rate = 50.0
+specie_category = "Astral Body"
+pokedex_description = "They can predict the future from the placement and movement of the stars. They can see Trainers' life spans."
+egg_groups = Array[String](["Humanlike"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 245.0
+hatch_steps = 5120
+health_points = 70
+attack = 55
+defense = 95
+special_attack = 95
+special_defense = 110
+speed = 65

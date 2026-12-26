@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://wmcc0xbdm15g"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_xqwae"]
+
+[resource]
+script = ExtResource("1_xqwae")
+types = Array[int]([4, 17])
+id = 547
+name = "Whimsicott"
+weight = 6.6
+height = 0.7
+abilities = Array[String](["PRANKSTER", "INFILTRATOR"])
+hidden_abilities = Array[String](["CHLOROPHYLL"])
+catch_rate = 75.0
+specie_category = "Windveiled"
+pokedex_description = "Riding whirlwinds, they appear. These Pokémon sneak through gaps into houses and cause all sorts of mischief."
+egg_groups = Array[String](["Grass", "Fairy"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 168.0
+hatch_steps = 5120
+health_points = 60
+attack = 67
+defense = 85
+special_attack = 77
+special_defense = 75
+speed = 116

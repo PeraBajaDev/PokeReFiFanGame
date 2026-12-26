@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://d0qareep8du6b"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_73t7k"]
+
+[resource]
+script = ExtResource("1_73t7k")
+types = Array[int]([4, 10])
+id = 1010
+name = "Iron Leaves"
+weight = 125.0
+height = 1.5
+abilities = Array[String](["QUARKDRIVE"])
+catch_rate = 5.0
+specie_category = "Paradox"
+pokedex_description = "According to the few eyewitness accounts that exist, it used its shining blades to julienne large trees and boulders."
+egg_groups = Array[String](["Undiscovered"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 295.0
+hatch_steps = 12800
+health_points = 90
+attack = 130
+defense = 88
+special_attack = 70
+special_defense = 108
+speed = 104

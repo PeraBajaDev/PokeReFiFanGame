@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cndvq7y71s2pr"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_11no4"]
+
+[resource]
+script = ExtResource("1_11no4")
+types = Array[int]([12])
+id = 299
+name = "Nosepass"
+weight = 97.0
+height = 1.0
+abilities = Array[String](["STURDY", "MAGNETPULL"])
+hidden_abilities = Array[String](["SANDFORCE"])
+catch_rate = 255.0
+specie_category = "Compass"
+pokedex_description = "Its body emits a powerful magnetism. It feeds on prey that is pulled in by the force. Its magnetism is stronger in cold seasons."
+egg_groups = Array[String](["Mineral"])
+generation = 3
+growth_rate = "Medium"
+base_exp = 75.0
+hatch_steps = 5120
+health_points = 30
+attack = 45
+defense = 135
+special_attack = 45
+special_defense = 90
+speed = 30

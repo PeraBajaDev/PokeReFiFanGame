@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://oaif8yxbkc75"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_a6ntr"]
+
+[resource]
+script = ExtResource("1_a6ntr")
+types = Array[int]([4, 10])
+id = 103
+name = "Exeggutor"
+weight = 120.0
+height = 2.0
+abilities = Array[String](["CHLOROPHYLL"])
+hidden_abilities = Array[String](["HARVEST"])
+catch_rate = 45.0
+specie_category = "Coconut"
+pokedex_description = "Originally from the tropics, Exeggutor's heads grow larger with exposure to bright sunlight. It is said that when the heads fall, they group to form an Exeggcute."
+egg_groups = Array[String](["Grass"])
+generation = 1
+growth_rate = "Slow"
+base_exp = 186.0
+hatch_steps = 5120
+health_points = 95
+attack = 95
+defense = 85
+special_attack = 125
+special_defense = 75
+speed = 55

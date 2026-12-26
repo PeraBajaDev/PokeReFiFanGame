@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dyc2cobqdk8hm"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_xkyxr"]
+
+[resource]
+script = ExtResource("1_xkyxr")
+types = Array[int]([11])
+id = 266
+name = "Silcoon"
+weight = 10.0
+height = 0.6
+abilities = Array[String](["SHEDSKIN"])
+catch_rate = 120.0
+specie_category = "Cocoon"
+pokedex_description = "It prepares for evolution using the energy it stored while it was a Wurmple. It keeps watch over the surroundings with its two eyes."
+egg_groups = Array[String](["Bug"])
+generation = 3
+growth_rate = "Medium"
+base_exp = 72.0
+hatch_steps = 3840
+health_points = 50
+attack = 35
+defense = 55
+special_attack = 25
+special_defense = 25
+speed = 15

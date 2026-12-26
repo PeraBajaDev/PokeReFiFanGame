@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bvx52d8x267ld"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_snoxk"]
+
+[resource]
+script = ExtResource("1_snoxk")
+types = Array[int]([15])
+id = 359
+name = "Absol"
+weight = 47.0
+height = 1.2
+abilities = Array[String](["PRESSURE", "SUPERLUCK"])
+hidden_abilities = Array[String](["JUSTIFIED"])
+catch_rate = 30.0
+specie_category = "Disaster"
+pokedex_description = "It sharply senses even subtle changes in the sky and the land to predict natural disasters. It is a long-lived Pokémon that has a life-span of 100 years."
+egg_groups = Array[String](["Field"])
+generation = 3
+growth_rate = "Parabolic"
+base_exp = 163.0
+hatch_steps = 6400
+health_points = 65
+attack = 130
+defense = 60
+special_attack = 75
+special_defense = 60
+speed = 75

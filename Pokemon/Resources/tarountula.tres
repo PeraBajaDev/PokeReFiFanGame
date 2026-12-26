@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cssrpn2nuvym8"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_4phxj"]
+
+[resource]
+script = ExtResource("1_4phxj")
+types = Array[int]([11])
+id = 917
+name = "Tarountula"
+weight = 4.0
+height = 0.3
+abilities = Array[String](["INSOMNIA"])
+hidden_abilities = Array[String](["STAKEOUT"])
+catch_rate = 255.0
+specie_category = "String Ball"
+pokedex_description = "The thread it secretes from its rear is as strong as wire. The secret behind the thread's strength is the topic of ongoing research."
+egg_groups = Array[String](["Bug"])
+generation = 9
+growth_rate = "Erratic"
+base_exp = 42.0
+hatch_steps = 3840
+health_points = 35
+attack = 41
+defense = 45
+special_attack = 29
+special_defense = 40
+speed = 20

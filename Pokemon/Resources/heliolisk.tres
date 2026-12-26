@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://hem433nb4ais"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_e2r44"]
+
+[resource]
+script = ExtResource("1_e2r44")
+types = Array[int]([3, 0])
+id = 695
+name = "Heliolisk"
+weight = 21.0
+height = 1.0
+abilities = Array[String](["DRYSKIN", "SANDVEIL"])
+hidden_abilities = Array[String](["SOLARPOWER"])
+catch_rate = 75.0
+specie_category = "Generator"
+pokedex_description = "They flare their frills and generate energy. A single Heliolisk can generate sufficient electricity to power a skyscraper."
+egg_groups = Array[String](["Monster", "Dragon"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 168.0
+hatch_steps = 5120
+health_points = 62
+attack = 55
+defense = 52
+special_attack = 109
+special_defense = 94
+speed = 109

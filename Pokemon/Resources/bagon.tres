@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cdrsx6s45wbid"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_dfdvf"]
+
+[resource]
+script = ExtResource("1_dfdvf")
+types = Array[int]([14])
+id = 371
+name = "Bagon"
+weight = 42.1
+height = 0.6
+abilities = Array[String](["ROCKHEAD"])
+hidden_abilities = Array[String](["SHEERFORCE"])
+catch_rate = 45.0
+specie_category = "Rock Head"
+pokedex_description = "Although it is small, this Pokémon is very powerful because its body is a bundle of muscles. It launches head-butts with its ironlike skull."
+egg_groups = Array[String](["Dragon"])
+generation = 3
+growth_rate = "Slow"
+base_exp = 60.0
+hatch_steps = 10240
+health_points = 45
+attack = 75
+defense = 60
+special_attack = 40
+special_defense = 30
+speed = 50

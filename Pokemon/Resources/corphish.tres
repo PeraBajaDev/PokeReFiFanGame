@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://v3y6pr6cvv6b"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_i8o3q"]
+
+[resource]
+script = ExtResource("1_i8o3q")
+types = Array[int]([2])
+id = 341
+name = "Corphish"
+weight = 11.5
+height = 0.6
+abilities = Array[String](["HYPERCUTTER", "SHELLARMOR"])
+hidden_abilities = Array[String](["ADAPTABILITY"])
+catch_rate = 205.0
+specie_category = "Ruffian"
+pokedex_description = "Once it grips prey with its large pincers, it will never let go, no matter what. It is a hardy Pokémon that can thrive in any environment."
+egg_groups = Array[String](["Water1", "Water3"])
+generation = 3
+growth_rate = "Fluctuating"
+base_exp = 62.0
+hatch_steps = 3840
+health_points = 43
+attack = 80
+defense = 65
+special_attack = 50
+special_defense = 35
+speed = 35

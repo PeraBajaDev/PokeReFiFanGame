@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bytfgjrvyl8c5"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_21wb4"]
+
+[resource]
+script = ExtResource("1_21wb4")
+types = Array[int]([11])
+id = 617
+name = "Accelgor"
+weight = 25.3
+height = 0.8
+abilities = Array[String](["HYDRATION", "STICKYHOLD"])
+hidden_abilities = Array[String](["UNBURDEN"])
+catch_rate = 75.0
+specie_category = "Shell Out"
+pokedex_description = "Having removed its heavy shell, it becomes very light and can fight with ninja-like movements."
+egg_groups = Array[String](["Bug"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 173.0
+hatch_steps = 3840
+health_points = 80
+attack = 70
+defense = 40
+special_attack = 100
+special_defense = 60
+speed = 145

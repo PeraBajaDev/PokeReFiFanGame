@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bvcu6wgalro86"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ahb0j"]
+
+[resource]
+script = ExtResource("1_ahb0j")
+types = Array[int]([0, 9])
+id = 398
+name = "Staraptor"
+weight = 24.9
+height = 1.2
+abilities = Array[String](["INTIMIDATE"])
+hidden_abilities = Array[String](["RECKLESS"])
+catch_rate = 45.0
+specie_category = "Predator"
+pokedex_description = "It has a savage nature. It will courageously challenge foes that are much larger."
+egg_groups = Array[String](["Flying"])
+generation = 4
+growth_rate = "Parabolic"
+base_exp = 243.0
+hatch_steps = 3840
+health_points = 85
+attack = 120
+defense = 70
+special_attack = 50
+special_defense = 60
+speed = 100

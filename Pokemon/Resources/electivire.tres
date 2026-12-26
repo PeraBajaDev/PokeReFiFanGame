@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://x46yq2yjadw5"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_podyw"]
+
+[resource]
+script = ExtResource("1_podyw")
+types = Array[int]([3])
+id = 466
+name = "Electivire"
+weight = 138.6
+height = 1.8
+abilities = Array[String](["MOTORDRIVE"])
+hidden_abilities = Array[String](["VITALSPIRIT"])
+catch_rate = 30.0
+specie_category = "Thunderbolt"
+pokedex_description = "It pushes the tips of its two tails against the foe, then lets loose with over 20,000 volts of power."
+egg_groups = Array[String](["Humanlike"])
+generation = 4
+growth_rate = "Medium"
+base_exp = 270.0
+hatch_steps = 6400
+health_points = 75
+attack = 123
+defense = 67
+special_attack = 95
+special_defense = 85
+speed = 95

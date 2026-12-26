@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://ciocuitegm0n7"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_nenc0"]
+
+[resource]
+script = ExtResource("1_nenc0")
+types = Array[int]([11, 3])
+id = 738
+name = "Vikavolt"
+weight = 45.0
+height = 1.5
+abilities = Array[String](["LEVITATE"])
+catch_rate = 45.0
+specie_category = "Stag Beetle"
+pokedex_description = "It zips around, on sharp lookout for an opening. It concentrates electrical energy within its large jaws and uses it to zap its enemies."
+egg_groups = Array[String](["Bug"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 250.0
+hatch_steps = 3840
+health_points = 77
+attack = 70
+defense = 90
+special_attack = 145
+special_defense = 75
+speed = 43

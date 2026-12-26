@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cdbss8ncruqqg"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_qk14n"]
+
+[resource]
+script = ExtResource("1_qk14n")
+types = Array[int]([1])
+id = 554
+name = "Darumaka"
+weight = 37.5
+height = 0.6
+abilities = Array[String](["HUSTLE"])
+hidden_abilities = Array[String](["INNERFOCUS"])
+catch_rate = 120.0
+specie_category = "Zen Charm"
+pokedex_description = "Darumaka's droppings are hot, so people used to put them in their clothes to keep themselves warm."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 63.0
+hatch_steps = 5120
+health_points = 70
+attack = 90
+defense = 45
+special_attack = 15
+special_defense = 45
+speed = 50

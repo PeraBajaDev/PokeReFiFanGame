@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c6tnv53wc2cgi"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_kblxk"]
+
+[resource]
+script = ExtResource("1_kblxk")
+types = Array[int]([15])
+id = 571
+name = "Zoroark"
+weight = 81.1
+height = 1.6
+abilities = Array[String](["ILLUSION"])
+catch_rate = 45.0
+specie_category = "Illusion Fox"
+pokedex_description = "Each has the ability to fool a large group of people simultaneously. They protect their lair with illusory scenery."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 179.0
+hatch_steps = 5120
+health_points = 60
+attack = 105
+defense = 60
+special_attack = 120
+special_defense = 60
+speed = 105

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://tsl43rliwavl"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_oejd3"]
+
+[resource]
+script = ExtResource("1_oejd3")
+types = Array[int]([3])
+id = 243
+name = "Raikou"
+weight = 178.0
+height = 1.9
+abilities = Array[String](["PRESSURE"])
+hidden_abilities = Array[String](["INNERFOCUS"])
+catch_rate = 3.0
+specie_category = "Thunder"
+pokedex_description = "Raikou embodies the speed of lightning. Its roars send shock waves shuddering through the air and ground as if lightning bolts were crashing down."
+egg_groups = Array[String](["Undiscovered"])
+generation = 2
+growth_rate = "Slow"
+base_exp = 290.0
+hatch_steps = 20480
+health_points = 90
+attack = 85
+defense = 75
+special_attack = 115
+special_defense = 100
+speed = 115

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dubklherr8pji"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_yd2it"]
+
+[resource]
+script = ExtResource("1_yd2it")
+types = Array[int]([15, 16])
+id = 983
+name = "Kingambit"
+weight = 120.0
+height = 2.0
+abilities = Array[String](["DEFIANT", "SUPREMEOVERLORD"])
+hidden_abilities = Array[String](["PRESSURE"])
+catch_rate = 25.0
+specie_category = "Big Blade"
+pokedex_description = "Though it commands a massive army in battle, it's not skilled at devising complex strategies. It just uses brute strength to keep pushing."
+egg_groups = Array[String](["Humanlike"])
+generation = 9
+growth_rate = "Medium"
+base_exp = 275.0
+hatch_steps = 5120
+health_points = 100
+attack = 135
+defense = 120
+special_attack = 60
+special_defense = 85
+speed = 50

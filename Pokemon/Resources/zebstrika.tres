@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://ciu0u2goebljv"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_4e3s7"]
+
+[resource]
+script = ExtResource("1_4e3s7")
+types = Array[int]([3])
+id = 523
+name = "Zebstrika"
+weight = 79.5
+height = 1.6
+abilities = Array[String](["LIGHTNINGROD", "MOTORDRIVE"])
+hidden_abilities = Array[String](["SAPSIPPER"])
+catch_rate = 75.0
+specie_category = "Thunderbolt"
+pokedex_description = "This ill-tempered Pokémon is dangerous because when it's angry, it shoots lightning from its mane in all directions."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 174.0
+hatch_steps = 5120
+health_points = 75
+attack = 100
+defense = 63
+special_attack = 80
+special_defense = 63
+speed = 116

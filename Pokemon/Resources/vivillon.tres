@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://blucfakpsbqb4"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_nkjba"]
+
+[resource]
+script = ExtResource("1_nkjba")
+types = Array[int]([11, 9])
+id = 666
+name = "Vivillon"
+weight = 17.0
+height = 1.2
+abilities = Array[String](["SHIELDDUST", "COMPOUNDEYES"])
+hidden_abilities = Array[String](["FRIENDGUARD"])
+catch_rate = 45.0
+specie_category = "Scale"
+pokedex_description = "Vivillon with many different patterns are found all over the world. These patterns are affected by the climate of their habitat."
+egg_groups = Array[String](["Bug"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 206.0
+hatch_steps = 3840
+health_points = 80
+attack = 52
+defense = 50
+special_attack = 90
+special_defense = 50
+speed = 89

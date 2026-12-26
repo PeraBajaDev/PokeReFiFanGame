@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cwfh6q7kgv06i"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ko7kg"]
+
+[resource]
+script = ExtResource("1_ko7kg")
+types = Array[int]([6, 15])
+id = 675
+name = "Pangoro"
+weight = 136.0
+height = 2.1
+abilities = Array[String](["IRONFIST", "MOLDBREAKER"])
+hidden_abilities = Array[String](["SCRAPPY"])
+catch_rate = 65.0
+specie_category = "Daunting"
+pokedex_description = "It charges ahead and bashes its opponents like a berserker, uncaring about any hits it might take. Its arms are mighty enough to snap a telephone pole."
+egg_groups = Array[String](["Field", "Humanlike"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 173.0
+hatch_steps = 6400
+health_points = 95
+attack = 124
+defense = 78
+special_attack = 69
+special_defense = 71
+speed = 58

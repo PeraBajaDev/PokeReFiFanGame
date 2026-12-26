@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dajcuwfi5c3cn"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_bxrru"]
+
+[resource]
+script = ExtResource("1_bxrru")
+types = Array[int]([0])
+id = 915
+name = "Lechonk"
+weight = 10.2
+height = 0.5
+abilities = Array[String](["AROMAVEIL", "GLUTTONY"])
+hidden_abilities = Array[String](["THICKFAT"])
+catch_rate = 255.0
+specie_category = "Hog"
+pokedex_description = "It searches for food all day. It possesses a keen sense of smell but doesn't use it for anything other than foraging."
+egg_groups = Array[String](["Field"])
+generation = 9
+growth_rate = "Medium"
+base_exp = 51.0
+hatch_steps = 3840
+health_points = 54
+attack = 45
+defense = 40
+special_attack = 35
+special_defense = 45
+speed = 35

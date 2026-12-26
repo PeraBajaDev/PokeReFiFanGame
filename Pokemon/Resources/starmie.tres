@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dd3iluou4ybuj"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_t6kca"]
+
+[resource]
+script = ExtResource("1_t6kca")
+types = Array[int]([2, 10])
+id = 121
+name = "Starmie"
+weight = 80.0
+height = 1.1
+abilities = Array[String](["ILLUMINATE", "NATURALCURE"])
+hidden_abilities = Array[String](["ANALYTIC"])
+catch_rate = 60.0
+specie_category = "Mysterious"
+pokedex_description = "People in ancient times imagined that Starmie were transformed from the reflections of stars that twinkled on gentle waves at night."
+egg_groups = Array[String](["Water3"])
+generation = 1
+growth_rate = "Slow"
+base_exp = 182.0
+hatch_steps = 5120
+health_points = 60
+attack = 75
+defense = 85
+special_attack = 100
+special_defense = 85
+speed = 115

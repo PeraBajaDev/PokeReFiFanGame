@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://3i238021mtse"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_f24wj"]
+
+[resource]
+script = ExtResource("1_f24wj")
+types = Array[int]([1])
+id = 513
+name = "Pansear"
+weight = 11.0
+height = 0.6
+abilities = Array[String](["GLUTTONY"])
+hidden_abilities = Array[String](["BLAZE"])
+catch_rate = 190.0
+specie_category = "High Temp"
+pokedex_description = "This Pokémon lives in caves in volcanoes. The fire within the tuft on its head can reach 600º F."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 63.0
+hatch_steps = 5120
+health_points = 50
+attack = 53
+defense = 48
+special_attack = 53
+special_defense = 48
+speed = 64

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://15gql7qpd6mq"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_lt075"]
+
+[resource]
+script = ExtResource("1_lt075")
+types = Array[int]([11, 12])
+id = 557
+name = "Dwebble"
+weight = 14.5
+height = 0.3
+abilities = Array[String](["STURDY", "SHELLARMOR"])
+hidden_abilities = Array[String](["WEAKARMOR"])
+catch_rate = 190.0
+specie_category = "Rock Inn"
+pokedex_description = "It makes a hole in a suitable rock. If that rock breaks, the Pokémon remains agitated until it locates a replacement."
+egg_groups = Array[String](["Bug", "Mineral"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 65.0
+hatch_steps = 5120
+health_points = 50
+attack = 65
+defense = 85
+special_attack = 35
+special_defense = 35
+speed = 55

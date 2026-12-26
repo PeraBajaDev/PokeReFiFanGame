@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bfqvdnbjd7pc2"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_cepw5"]
+
+[resource]
+script = ExtResource("1_cepw5")
+types = Array[int]([1, 8])
+id = 323
+name = "Camerupt"
+weight = 220.0
+height = 1.9
+abilities = Array[String](["MAGMAARMOR", "SOLIDROCK"])
+hidden_abilities = Array[String](["ANGERPOINT"])
+catch_rate = 150.0
+specie_category = "Eruption"
+pokedex_description = "A Pokémon that lives in the crater of a volcano. Every 10 years, the volcanoes on its back erupt violently. Research is under way on the cause of eruption."
+egg_groups = Array[String](["Field"])
+generation = 3
+growth_rate = "Medium"
+base_exp = 161.0
+hatch_steps = 5120
+health_points = 70
+attack = 100
+defense = 70
+special_attack = 105
+special_defense = 75
+speed = 40

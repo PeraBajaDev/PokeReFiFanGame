@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://fwxylnud6m4t"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_82tav"]
+
+[resource]
+script = ExtResource("1_82tav")
+types = Array[int]([11])
+id = 953
+name = "Rellor"
+weight = 1.0
+height = 0.2
+abilities = Array[String](["COMPOUNDEYES"])
+hidden_abilities = Array[String](["SHEDSKIN"])
+catch_rate = 190.0
+specie_category = "Rolling"
+pokedex_description = "This Pokémon creates a mud ball by mixing sand and dirt with psychic energy. It treasures its mud ball more than its own life."
+egg_groups = Array[String](["Bug"])
+generation = 9
+growth_rate = "Fast"
+base_exp = 54.0
+hatch_steps = 5120
+health_points = 41
+attack = 50
+defense = 60
+special_attack = 31
+special_defense = 58
+speed = 30

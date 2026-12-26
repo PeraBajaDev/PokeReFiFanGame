@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://6dhqyrl7ot6a"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_uck6x"]
+
+[resource]
+script = ExtResource("1_uck6x")
+types = Array[int]([0])
+id = 531
+name = "Audino"
+weight = 31.0
+height = 1.1
+abilities = Array[String](["HEALER", "REGENERATOR"])
+hidden_abilities = Array[String](["KLUTZ"])
+catch_rate = 255.0
+specie_category = "Hearing"
+pokedex_description = "Its auditory sense is astounding. It has a radar-like ability to understand its surrounding through slight sounds."
+egg_groups = Array[String](["Fairy"])
+generation = 5
+growth_rate = "Fast"
+base_exp = 390.0
+hatch_steps = 5120
+health_points = 103
+attack = 60
+defense = 86
+special_attack = 60
+special_defense = 86
+speed = 50

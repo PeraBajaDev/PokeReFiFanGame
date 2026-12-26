@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cxj47suidakok"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_u25ji"]
+
+[resource]
+script = ExtResource("1_u25ji")
+types = Array[int]([13, 4])
+id = 708
+name = "Phantump"
+weight = 7.0
+height = 0.4
+abilities = Array[String](["NATURALCURE", "FRISK"])
+hidden_abilities = Array[String](["HARVEST"])
+catch_rate = 120.0
+specie_category = "Stump"
+pokedex_description = "These Pokémon are stumps possessed by the spirits of children who died in the forest. Their cries sound like eerie screams."
+egg_groups = Array[String](["Grass", "Amorphous"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 62.0
+hatch_steps = 5120
+health_points = 43
+attack = 70
+defense = 48
+special_attack = 50
+special_defense = 60
+speed = 38

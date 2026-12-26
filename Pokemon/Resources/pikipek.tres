@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://lj4na31abs6b"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_dfmoa"]
+
+[resource]
+script = ExtResource("1_dfmoa")
+types = Array[int]([0, 9])
+id = 731
+name = "Pikipek"
+weight = 1.2
+height = 0.3
+abilities = Array[String](["KEENEYE", "SKILLLINK"])
+hidden_abilities = Array[String](["PICKUP"])
+catch_rate = 255.0
+specie_category = "Woodpecker"
+pokedex_description = "It pecks at trees with its hard beak. You can get some idea of its mood or condition from the rhythm of its pecking."
+egg_groups = Array[String](["Flying"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 53.0
+hatch_steps = 3840
+health_points = 35
+attack = 75
+defense = 30
+special_attack = 30
+special_defense = 30
+speed = 65

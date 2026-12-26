@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://boy2rh0x8g15k"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_qsnow"]
+
+[resource]
+script = ExtResource("1_qsnow")
+types = Array[int]([0, 9])
+id = 277
+name = "Swellow"
+weight = 19.8
+height = 0.7
+abilities = Array[String](["GUTS"])
+hidden_abilities = Array[String](["SCRAPPY"])
+catch_rate = 45.0
+specie_category = "Swallow"
+pokedex_description = "A Swellow dives upon prey from far above. It never misses its targets. It takes to the skies in search of lands with a warm climate."
+egg_groups = Array[String](["Flying"])
+generation = 3
+growth_rate = "Parabolic"
+base_exp = 159.0
+hatch_steps = 3840
+health_points = 60
+attack = 85
+defense = 60
+special_attack = 75
+special_defense = 50
+speed = 125

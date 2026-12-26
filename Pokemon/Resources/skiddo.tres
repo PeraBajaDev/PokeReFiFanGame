@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://d4a887fgsmn6"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_5auqh"]
+
+[resource]
+script = ExtResource("1_5auqh")
+types = Array[int]([4])
+id = 672
+name = "Skiddo"
+weight = 31.0
+height = 0.9
+abilities = Array[String](["SAPSIPPER"])
+hidden_abilities = Array[String](["GRASSPELT"])
+catch_rate = 200.0
+specie_category = "Mount"
+pokedex_description = "If it has sunshine and water, it doesn't need to eat, because it can generate energy from the leaves on its back."
+egg_groups = Array[String](["Field"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 70.0
+hatch_steps = 5120
+health_points = 66
+attack = 65
+defense = 48
+special_attack = 62
+special_defense = 57
+speed = 52

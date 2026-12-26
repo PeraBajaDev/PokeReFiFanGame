@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://shfdsc5ksb5c"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_u6btv"]
+
+[resource]
+script = ExtResource("1_u6btv")
+types = Array[int]([7, 0])
+id = 945
+name = "Grafaiai"
+weight = 27.2
+height = 0.7
+abilities = Array[String](["UNBURDEN", "POISONTOUCH"])
+hidden_abilities = Array[String](["PRANKSTER"])
+catch_rate = 90.0
+specie_category = "Toxic Monkey"
+pokedex_description = "The color of the poisonous saliva depends on what the Pokémon eats. Grafaiai covers its fingers in its saliva and draws patterns on trees in forests."
+egg_groups = Array[String](["Field"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 170.0
+hatch_steps = 5120
+health_points = 63
+attack = 95
+defense = 65
+special_attack = 80
+special_defense = 72
+speed = 110

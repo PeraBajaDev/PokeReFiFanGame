@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cp8ii30c1ii18"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_7sxnt"]
+
+[resource]
+script = ExtResource("1_7sxnt")
+types = Array[int]([0])
+id = 924
+name = "Tandemaus"
+weight = 1.8
+height = 0.3
+abilities = Array[String](["RUNAWAY", "PICKUP"])
+hidden_abilities = Array[String](["OWNTEMPO"])
+catch_rate = 150.0
+specie_category = "Couple"
+pokedex_description = "Exhibiting great teamwork, they use their incisors to cut pieces out of any material that might be useful for a nest, then make off with them."
+egg_groups = Array[String](["Field", "Fairy"])
+generation = 9
+growth_rate = "Fast"
+base_exp = 61.0
+hatch_steps = 2560
+health_points = 50
+attack = 50
+defense = 45
+special_attack = 40
+special_defense = 45
+speed = 75

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bdbuf118ny7xh"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ud65i"]
+
+[resource]
+script = ExtResource("1_ud65i")
+types = Array[int]([2, 9])
+id = 581
+name = "Swanna"
+weight = 24.2
+height = 1.3
+abilities = Array[String](["KEENEYE", "BIGPECKS"])
+hidden_abilities = Array[String](["HYDRATION"])
+catch_rate = 45.0
+specie_category = "White Bird"
+pokedex_description = "It administers sharp, powerful pecks with its bill. It whips its long neck to deliver forceful repeated strikes."
+egg_groups = Array[String](["Water1", "Flying"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 166.0
+hatch_steps = 5120
+health_points = 75
+attack = 87
+defense = 63
+special_attack = 87
+special_defense = 63
+speed = 98

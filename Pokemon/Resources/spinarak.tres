@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://q8kq6e4ekb6s"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_kmeay"]
+
+[resource]
+script = ExtResource("1_kmeay")
+types = Array[int]([11, 7])
+id = 167
+name = "Spinarak"
+weight = 8.5
+height = 0.5
+abilities = Array[String](["SWARM", "INSOMNIA"])
+hidden_abilities = Array[String](["SNIPER"])
+catch_rate = 255.0
+specie_category = "String Spit"
+pokedex_description = "The web it spins can be considered its second nervous system. It is said that a Spinarak determines its prey by the tiny vibrations it feels through the web."
+egg_groups = Array[String](["Bug"])
+generation = 2
+growth_rate = "Fast"
+base_exp = 50.0
+hatch_steps = 3840
+health_points = 40
+attack = 60
+defense = 40
+special_attack = 40
+special_defense = 40
+speed = 30

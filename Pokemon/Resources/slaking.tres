@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://o5dacqoeermn"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_662m3"]
+
+[resource]
+script = ExtResource("1_662m3")
+types = Array[int]([0])
+id = 289
+name = "Slaking"
+weight = 130.5
+height = 2.0
+abilities = Array[String](["TRUANT"])
+catch_rate = 45.0
+specie_category = "Lazy"
+pokedex_description = "Hordes of Slaking gather around trees when fruits come into season. They wait around patiently for ripened fruits to fall out of the trees."
+egg_groups = Array[String](["Field"])
+generation = 3
+growth_rate = "Slow"
+base_exp = 285.0
+hatch_steps = 3840
+health_points = 150
+attack = 160
+defense = 100
+special_attack = 95
+special_defense = 65
+speed = 100

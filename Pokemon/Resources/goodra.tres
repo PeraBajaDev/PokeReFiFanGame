@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://co2f62vnhlkij"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_cl7t8"]
+
+[resource]
+script = ExtResource("1_cl7t8")
+types = Array[int]([14])
+id = 706
+name = "Goodra"
+weight = 150.5
+height = 2.0
+abilities = Array[String](["SAPSIPPER", "HYDRATION"])
+hidden_abilities = Array[String](["GOOEY"])
+catch_rate = 45.0
+specie_category = "Dragon"
+pokedex_description = "It gets picked on because it's meek. But then, whoever teased it gets to feel the full force of its horns and a good swatting from its thick tail."
+egg_groups = Array[String](["Dragon"])
+generation = 6
+growth_rate = "Slow"
+base_exp = 300.0
+hatch_steps = 10240
+health_points = 90
+attack = 100
+defense = 70
+special_attack = 110
+special_defense = 150
+speed = 80

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dojposvmpxc6t"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_rehlj"]
+
+[resource]
+script = ExtResource("1_rehlj")
+types = Array[int]([11, 7])
+id = 269
+name = "Dustox"
+weight = 31.6
+height = 1.2
+abilities = Array[String](["SHIELDDUST"])
+hidden_abilities = Array[String](["COMPOUNDEYES"])
+catch_rate = 45.0
+specie_category = "Poison Moth"
+pokedex_description = "It is a nocturnal Pokémon that flies from fields and mountains to the attraction of streetlights at night. It looses highly toxic powder from its wings."
+egg_groups = Array[String](["Bug"])
+generation = 3
+growth_rate = "Medium"
+base_exp = 193.0
+hatch_steps = 3840
+health_points = 60
+attack = 50
+defense = 70
+special_attack = 50
+special_defense = 90
+speed = 65

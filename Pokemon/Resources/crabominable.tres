@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dx2m3yqna724j"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ggnbt"]
+
+[resource]
+script = ExtResource("1_ggnbt")
+types = Array[int]([6, 5])
+id = 740
+name = "Crabominable"
+weight = 180.0
+height = 1.7
+abilities = Array[String](["HYPERCUTTER", "IRONFIST"])
+hidden_abilities = Array[String](["ANGERPOINT"])
+catch_rate = 60.0
+specie_category = "Woolly Crab"
+pokedex_description = "It aimed for the top but got lost and ended up on a snowy mountain. Being forced to endure the cold, this Pokémon evolved and grew fur."
+egg_groups = Array[String](["Water3"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 167.0
+hatch_steps = 5120
+health_points = 97
+attack = 132
+defense = 77
+special_attack = 62
+special_defense = 67
+speed = 43

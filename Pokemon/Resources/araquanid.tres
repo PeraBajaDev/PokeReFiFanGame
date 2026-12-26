@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cuiutwv5ql12p"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_kjnf1"]
+
+[resource]
+script = ExtResource("1_kjnf1")
+types = Array[int]([2, 11])
+id = 752
+name = "Araquanid"
+weight = 82.0
+height = 1.8
+abilities = Array[String](["WATERBUBBLE"])
+hidden_abilities = Array[String](["WATERABSORB"])
+catch_rate = 100.0
+specie_category = "Water Bubble"
+pokedex_description = "It delivers headbutts with the water bubble on its head. Small Pokémon get sucked into the bubble, where they drown."
+egg_groups = Array[String](["Water1", "Bug"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 159.0
+hatch_steps = 3840
+health_points = 68
+attack = 70
+defense = 92
+special_attack = 50
+special_defense = 132
+speed = 42

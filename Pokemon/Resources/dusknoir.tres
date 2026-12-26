@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bvao1dad7npr1"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_spdf4"]
+
+[resource]
+script = ExtResource("1_spdf4")
+types = Array[int]([13])
+id = 477
+name = "Dusknoir"
+weight = 106.6
+height = 2.2
+abilities = Array[String](["PRESSURE"])
+hidden_abilities = Array[String](["FRISK"])
+catch_rate = 45.0
+specie_category = "Gripper"
+pokedex_description = "The antenna on its head captures radio waves from the world of spirits that command it to take people there."
+egg_groups = Array[String](["Amorphous"])
+generation = 4
+growth_rate = "Fast"
+base_exp = 263.0
+hatch_steps = 6400
+health_points = 45
+attack = 100
+defense = 135
+special_attack = 65
+special_defense = 135
+speed = 45

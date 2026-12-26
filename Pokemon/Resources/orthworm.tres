@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://iys8f31guef"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_hkrmi"]
+
+[resource]
+script = ExtResource("1_hkrmi")
+types = Array[int]([16])
+id = 968
+name = "Orthworm"
+weight = 310.0
+height = 2.5
+abilities = Array[String](["EARTHEATER"])
+hidden_abilities = Array[String](["SANDVEIL"])
+catch_rate = 25.0
+specie_category = "Earthworm"
+pokedex_description = "This Pokémon lives in arid deserts. It maintains its metal body by consuming iron from the soil."
+egg_groups = Array[String](["Field"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 240.0
+hatch_steps = 8960
+health_points = 70
+attack = 85
+defense = 145
+special_attack = 60
+special_defense = 55
+speed = 65

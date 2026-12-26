@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cuh11art3c3vw"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_m5o1j"]
+
+[resource]
+script = ExtResource("1_m5o1j")
+types = Array[int]([1, 9])
+id = 662
+name = "Fletchinder"
+weight = 16.0
+height = 0.7
+abilities = Array[String](["FLAMEBODY"])
+hidden_abilities = Array[String](["GALEWINGS"])
+catch_rate = 120.0
+specie_category = "Ember"
+pokedex_description = "From its beak, it expels embers that set the tall grass on fire. Then it pounces on the bewildered prey that pop out of the grass."
+egg_groups = Array[String](["Flying"])
+generation = 6
+growth_rate = "Parabolic"
+base_exp = 134.0
+hatch_steps = 3840
+health_points = 62
+attack = 73
+defense = 55
+special_attack = 56
+special_defense = 52
+speed = 84

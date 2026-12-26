@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://lbdpq3lk7mb4"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_0dnej"]
+
+[resource]
+script = ExtResource("1_0dnej")
+types = Array[int]([12])
+id = 933
+name = "Naclstack"
+weight = 105.0
+height = 0.6
+abilities = Array[String](["PURIFYINGSALT", "STURDY"])
+hidden_abilities = Array[String](["CLEARBODY"])
+catch_rate = 120.0
+specie_category = "Rock Salt"
+pokedex_description = "This Pokémon dry cures its prey by spraying salt over them. The curing process steals away the water in the prey's body."
+egg_groups = Array[String](["Mineral"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 124.0
+hatch_steps = 5120
+health_points = 60
+attack = 60
+defense = 100
+special_attack = 35
+special_defense = 65
+speed = 35

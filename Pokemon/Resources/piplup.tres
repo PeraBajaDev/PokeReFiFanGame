@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://q7ywaa46000q"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_b2wdf"]
+
+[resource]
+script = ExtResource("1_b2wdf")
+types = Array[int]([2])
+id = 393
+name = "Piplup"
+weight = 5.2
+height = 0.4
+abilities = Array[String](["TORRENT"])
+hidden_abilities = Array[String](["COMPETITIVE"])
+catch_rate = 45.0
+specie_category = "Penguin"
+pokedex_description = "Because it is very proud, it hates accepting food from people. Its thick down guards it from cold."
+egg_groups = Array[String](["Water1", "Field"])
+generation = 4
+growth_rate = "Parabolic"
+base_exp = 63.0
+hatch_steps = 5120
+health_points = 53
+attack = 51
+defense = 53
+special_attack = 61
+special_defense = 56
+speed = 40

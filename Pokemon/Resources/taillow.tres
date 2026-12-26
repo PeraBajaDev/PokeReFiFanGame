@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://6qimuolwqy1q"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_xum15"]
+
+[resource]
+script = ExtResource("1_xum15")
+types = Array[int]([0, 9])
+id = 276
+name = "Taillow"
+weight = 2.3
+height = 0.3
+abilities = Array[String](["GUTS"])
+hidden_abilities = Array[String](["SCRAPPY"])
+catch_rate = 200.0
+specie_category = "Tiny Swallow"
+pokedex_description = "Although it is small, it is very courageous. It will take on a larger Skarmory on an equal footing. However, its will weakens if it becomes hungry."
+egg_groups = Array[String](["Flying"])
+generation = 3
+growth_rate = "Parabolic"
+base_exp = 54.0
+hatch_steps = 3840
+health_points = 40
+attack = 55
+defense = 30
+special_attack = 30
+special_defense = 30
+speed = 85

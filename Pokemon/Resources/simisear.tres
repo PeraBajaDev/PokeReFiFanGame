@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dr16l6osgovyx"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_8ugq6"]
+
+[resource]
+script = ExtResource("1_8ugq6")
+types = Array[int]([1])
+id = 514
+name = "Simisear"
+weight = 28.0
+height = 1.0
+abilities = Array[String](["GLUTTONY"])
+hidden_abilities = Array[String](["BLAZE"])
+catch_rate = 75.0
+specie_category = "Ember"
+pokedex_description = "A flame burns inside its body. It scatters embers from its head and tail to sear its opponents."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 174.0
+hatch_steps = 5120
+health_points = 75
+attack = 98
+defense = 63
+special_attack = 98
+special_defense = 63
+speed = 101

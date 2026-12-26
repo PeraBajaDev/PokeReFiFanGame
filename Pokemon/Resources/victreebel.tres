@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bf70d4tg1eje1"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_shfy0"]
+
+[resource]
+script = ExtResource("1_shfy0")
+types = Array[int]([4, 7])
+id = 71
+name = "Victreebel"
+weight = 15.5
+height = 1.7
+abilities = Array[String](["CHLOROPHYLL"])
+hidden_abilities = Array[String](["GLUTTONY"])
+catch_rate = 45.0
+specie_category = "Flycatcher"
+pokedex_description = "The long vine extending from its head is waved about as if it were a living thing to attract prey. When an unsuspecting victim approaches, it is swallowed whole."
+egg_groups = Array[String](["Grass"])
+generation = 1
+growth_rate = "Parabolic"
+base_exp = 245.0
+hatch_steps = 5120
+health_points = 80
+attack = 105
+defense = 65
+special_attack = 100
+special_defense = 70
+speed = 70

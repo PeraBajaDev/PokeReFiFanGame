@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bjkg626byoe0j"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_gngrn"]
+
+[resource]
+script = ExtResource("1_gngrn")
+types = Array[int]([10])
+id = 65
+name = "Alakazam"
+weight = 48.0
+height = 1.5
+abilities = Array[String](["SYNCHRONIZE", "INNERFOCUS"])
+hidden_abilities = Array[String](["MAGICGUARD"])
+catch_rate = 50.0
+specie_category = "Psi"
+pokedex_description = "While it has strong psychic abilities and high intelligence, an Alakazam's muscles are very weak. It uses psychic power to move its body."
+egg_groups = Array[String](["Humanlike"])
+generation = 1
+growth_rate = "Parabolic"
+base_exp = 250.0
+hatch_steps = 5120
+health_points = 55
+attack = 50
+defense = 45
+special_attack = 135
+special_defense = 95
+speed = 120

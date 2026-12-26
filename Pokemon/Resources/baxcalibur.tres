@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bxke6ada65i2w"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_3hq6g"]
+
+[resource]
+script = ExtResource("1_3hq6g")
+types = Array[int]([14, 5])
+id = 998
+name = "Baxcalibur"
+weight = 210.0
+height = 2.1
+abilities = Array[String](["THERMALEXCHANGE"])
+hidden_abilities = Array[String](["ICEBODY"])
+catch_rate = 10.0
+specie_category = "Ice Dragon"
+pokedex_description = "This Pokémon blasts cryogenic air out from its mouth. This air can instantly freeze even liquid-hot lava."
+egg_groups = Array[String](["Dragon", "Mineral"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 300.0
+hatch_steps = 10240
+health_points = 115
+attack = 145
+defense = 92
+special_attack = 75
+special_defense = 86
+speed = 87

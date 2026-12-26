@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dqaamxvr01i5n"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_7kbft"]
+
+[resource]
+script = ExtResource("1_7kbft")
+types = Array[int]([0, 9])
+id = 18
+name = "Pidgeot"
+weight = 39.5
+height = 1.5
+abilities = Array[String](["KEENEYE", "TANGLEDFEET"])
+hidden_abilities = Array[String](["BIGPECKS"])
+catch_rate = 45.0
+specie_category = "Bird"
+pokedex_description = "Pidgeot has gorgeous, glossy feathers. Many trainers are so captivated by the beautiful feathers on its head that they choose Pidgeot as their Pokémon."
+egg_groups = Array[String](["Flying"])
+generation = 1
+growth_rate = "Parabolic"
+base_exp = 240.0
+hatch_steps = 3840
+health_points = 83
+attack = 80
+defense = 75
+special_attack = 70
+special_defense = 70
+speed = 101

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bkw0740w7daf7"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_kr6j6"]
+
+[resource]
+script = ExtResource("1_kr6j6")
+types = Array[int]([0])
+id = 916
+name = "Oinkologne"
+weight = 120.0
+height = 1.0
+abilities = Array[String](["LINGERINGAROMA", "GLUTTONY"])
+hidden_abilities = Array[String](["THICKFAT"])
+catch_rate = 100.0
+specie_category = "Hog"
+pokedex_description = "Oinkologne is proud of its fine, glossy skin. It emits a concentrated scent from the tip of its tail."
+egg_groups = Array[String](["Field"])
+generation = 9
+growth_rate = "Medium"
+base_exp = 171.0
+hatch_steps = 3840
+health_points = 110
+attack = 100
+defense = 75
+special_attack = 59
+special_defense = 80
+speed = 65

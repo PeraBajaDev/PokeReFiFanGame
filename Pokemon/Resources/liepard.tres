@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dbyho0fo2m4xv"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_sujki"]
+
+[resource]
+script = ExtResource("1_sujki")
+types = Array[int]([15])
+id = 510
+name = "Liepard"
+weight = 37.5
+height = 1.1
+abilities = Array[String](["LIMBER", "UNBURDEN"])
+hidden_abilities = Array[String](["PRANKSTER"])
+catch_rate = 90.0
+specie_category = "Cruel"
+pokedex_description = "Stealthily, it sneaks up on its target, striking from behind before its victim has a chance to react."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 156.0
+hatch_steps = 5120
+health_points = 64
+attack = 88
+defense = 50
+special_attack = 88
+special_defense = 50
+speed = 106

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dwe074terg0sq"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_d8i28"]
+
+[resource]
+script = ExtResource("1_d8i28")
+types = Array[int]([13, 17])
+id = 778
+name = "Mimikyu"
+weight = 0.7
+height = 0.2
+abilities = Array[String](["DISGUISE"])
+catch_rate = 45.0
+specie_category = "Disguise"
+pokedex_description = "A lonely Pokémon, it conceals its terrifying appearance beneath an old rag so it can get closer to people and other Pokémon."
+egg_groups = Array[String](["Amorphous"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 167.0
+hatch_steps = 5120
+health_points = 55
+attack = 90
+defense = 80
+special_attack = 50
+special_defense = 105
+speed = 96

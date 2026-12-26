@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dnyfxt7kjcrlv"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_fknrh"]
+
+[resource]
+script = ExtResource("1_fknrh")
+types = Array[int]([10])
+id = 606
+name = "Beheeyem"
+weight = 34.5
+height = 1.0
+abilities = Array[String](["TELEPATHY", "SYNCHRONIZE"])
+hidden_abilities = Array[String](["ANALYTIC"])
+catch_rate = 90.0
+specie_category = "Cerebral"
+pokedex_description = "It uses psychic power to control an opponent's brain and tamper with its memories."
+egg_groups = Array[String](["Humanlike"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 170.0
+hatch_steps = 5120
+health_points = 75
+attack = 75
+defense = 75
+special_attack = 125
+special_defense = 95
+speed = 40

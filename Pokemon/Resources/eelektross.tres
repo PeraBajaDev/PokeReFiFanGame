@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://b76oki2owgpdj"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_hxrkt"]
+
+[resource]
+script = ExtResource("1_hxrkt")
+types = Array[int]([3])
+id = 604
+name = "Eelektross"
+weight = 80.5
+height = 2.1
+abilities = Array[String](["LEVITATE"])
+catch_rate = 30.0
+specie_category = "EleFish"
+pokedex_description = "With their sucker mouths, they suck in prey. Then they use their fangs to shock the prey with electricity."
+egg_groups = Array[String](["Amorphous"])
+generation = 5
+growth_rate = "Slow"
+base_exp = 258.0
+hatch_steps = 5120
+health_points = 85
+attack = 115
+defense = 80
+special_attack = 105
+special_defense = 80
+speed = 50

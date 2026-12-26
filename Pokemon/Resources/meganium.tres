@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://g2ixedenxwto"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_wk7uo"]
+
+[resource]
+script = ExtResource("1_wk7uo")
+types = Array[int]([4])
+id = 154
+name = "Meganium"
+weight = 100.5
+height = 1.8
+abilities = Array[String](["OVERGROW"])
+hidden_abilities = Array[String](["LEAFGUARD"])
+catch_rate = 45.0
+specie_category = "Herb"
+pokedex_description = "The fragrance of a Meganium's flower soothes and calms emotions. In battle, it gives off more of its becalming scent to blunt the foe's fighting spirit."
+egg_groups = Array[String](["Monster", "Grass"])
+generation = 2
+growth_rate = "Parabolic"
+base_exp = 263.0
+hatch_steps = 5120
+health_points = 80
+attack = 82
+defense = 100
+special_attack = 83
+special_defense = 100
+speed = 80

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dnorxi6yna04a"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_vvnoo"]
+
+[resource]
+script = ExtResource("1_vvnoo")
+types = Array[int]([5, 8])
+id = 221
+name = "Piloswine"
+weight = 55.8
+height = 1.1
+abilities = Array[String](["OBLIVIOUS", "SNOWCLOAK"])
+hidden_abilities = Array[String](["THICKFAT"])
+catch_rate = 75.0
+specie_category = "Swine"
+pokedex_description = "A Piloswine is covered by a thick coat of long hair for enduring freezing cold. It uses its tusks to dig up food that has been buried under ice."
+egg_groups = Array[String](["Field"])
+generation = 2
+growth_rate = "Slow"
+base_exp = 158.0
+hatch_steps = 5120
+health_points = 100
+attack = 100
+defense = 80
+special_attack = 60
+special_defense = 60
+speed = 50

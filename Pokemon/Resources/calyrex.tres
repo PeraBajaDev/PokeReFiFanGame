@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://d4g8jpfy24rlk"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_snp5o"]
+
+[resource]
+script = ExtResource("1_snp5o")
+types = Array[int]([10, 4])
+id = 898
+name = "Calyrex"
+weight = 7.7
+height = 1.1
+abilities = Array[String](["UNNERVE"])
+catch_rate = 3.0
+specie_category = "King"
+pokedex_description = "Calyrex is a merciful Pokémon, capable of providing healing and blessings. It reigned over the Galar region in times of yore."
+egg_groups = Array[String](["Undiscovered"])
+generation = 8
+growth_rate = "Slow"
+base_exp = 250.0
+hatch_steps = 30720
+health_points = 100
+attack = 80
+defense = 80
+special_attack = 80
+special_defense = 80
+speed = 80

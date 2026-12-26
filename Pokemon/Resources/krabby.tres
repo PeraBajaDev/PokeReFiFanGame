@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dln62idbnm56l"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_m11r6"]
+
+[resource]
+script = ExtResource("1_m11r6")
+types = Array[int]([2])
+id = 98
+name = "Krabby"
+weight = 6.5
+height = 0.4
+abilities = Array[String](["HYPERCUTTER", "SHELLARMOR"])
+hidden_abilities = Array[String](["SHEERFORCE"])
+catch_rate = 225.0
+specie_category = "River Crab"
+pokedex_description = "Krabby live in holes dug into beaches. On sandy shores with little in the way of food, they can be seen squabbling with each other over territory."
+egg_groups = Array[String](["Water3"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 65.0
+hatch_steps = 5120
+health_points = 30
+attack = 105
+defense = 90
+special_attack = 25
+special_defense = 25
+speed = 50

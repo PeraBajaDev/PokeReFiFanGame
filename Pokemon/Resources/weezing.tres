@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dmunl4gd0eipf"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_wtw4y"]
+
+[resource]
+script = ExtResource("1_wtw4y")
+types = Array[int]([7])
+id = 110
+name = "Weezing"
+weight = 9.5
+height = 1.2
+abilities = Array[String](["LEVITATE", "NEUTRALIZINGGAS"])
+hidden_abilities = Array[String](["STENCH"])
+catch_rate = 60.0
+specie_category = "Poison Gas"
+pokedex_description = "By diluting its toxic gases with a special process, the highest grade of perfume can be made. To Weezing, gases emanating from garbage are the ultimate feast."
+egg_groups = Array[String](["Amorphous"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 172.0
+hatch_steps = 5120
+health_points = 65
+attack = 90
+defense = 120
+special_attack = 85
+special_defense = 70
+speed = 60

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://b48xpfbpa6xyd"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_hxocu"]
+
+[resource]
+script = ExtResource("1_hxocu")
+types = Array[int]([11, 2])
+id = 768
+name = "Golisopod"
+weight = 108.0
+height = 2.0
+abilities = Array[String](["EMERGENCYEXIT"])
+catch_rate = 45.0
+specie_category = "Hard Scale"
+pokedex_description = "It battles skillfully with its six arms, but spends most of its time peacefully meditating in caves deep beneath the sea."
+egg_groups = Array[String](["Bug", "Water3"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 186.0
+hatch_steps = 5120
+health_points = 75
+attack = 125
+defense = 140
+special_attack = 60
+special_defense = 90
+speed = 40

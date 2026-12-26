@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://duqds2aur61tk"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_o58qb"]
+
+[resource]
+script = ExtResource("1_o58qb")
+types = Array[int]([6])
+id = 852
+name = "Clobbopus"
+weight = 4.0
+height = 0.6
+abilities = Array[String](["LIMBER"])
+hidden_abilities = Array[String](["TECHNICIAN"])
+catch_rate = 180.0
+specie_category = "Tantrum"
+pokedex_description = "It's very curious, but its means of investigating things is to try to punch them with its tentacles. The search for food is what brings it onto land."
+egg_groups = Array[String](["Water1", "Humanlike"])
+generation = 8
+growth_rate = "Parabolic"
+base_exp = 62.0
+hatch_steps = 6400
+health_points = 50
+attack = 68
+defense = 60
+special_attack = 50
+special_defense = 50
+speed = 32

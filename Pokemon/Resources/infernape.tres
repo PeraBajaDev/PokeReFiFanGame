@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cu6tcresskehy"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_g36tl"]
+
+[resource]
+script = ExtResource("1_g36tl")
+types = Array[int]([1, 6])
+id = 392
+name = "Infernape"
+weight = 55.0
+height = 1.2
+abilities = Array[String](["BLAZE"])
+hidden_abilities = Array[String](["IRONFIST"])
+catch_rate = 45.0
+specie_category = "Flame"
+pokedex_description = "It uses a special kind of martial arts involving all its limbs. Its fire never goes out."
+egg_groups = Array[String](["Field", "Humanlike"])
+generation = 4
+growth_rate = "Parabolic"
+base_exp = 267.0
+hatch_steps = 5120
+health_points = 76
+attack = 104
+defense = 71
+special_attack = 104
+special_defense = 71
+speed = 108

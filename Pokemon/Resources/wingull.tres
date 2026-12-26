@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://blnpfnjcju7yx"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_flk2r"]
+
+[resource]
+script = ExtResource("1_flk2r")
+types = Array[int]([2, 9])
+id = 278
+name = "Wingull"
+weight = 9.5
+height = 0.6
+abilities = Array[String](["KEENEYE", "HYDRATION"])
+hidden_abilities = Array[String](["RAINDISH"])
+catch_rate = 190.0
+specie_category = "Seagull"
+pokedex_description = "It makes its nest on a sheer cliff at the edge of the sea. It has trouble keeping its wings flapping in flight. Instead, it soars on updrafts."
+egg_groups = Array[String](["Water1", "Flying"])
+generation = 3
+growth_rate = "Medium"
+base_exp = 54.0
+hatch_steps = 5120
+health_points = 40
+attack = 30
+defense = 30
+special_attack = 55
+special_defense = 30
+speed = 85

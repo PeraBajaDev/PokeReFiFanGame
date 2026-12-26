@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dkcmu714kia6e"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_liuq7"]
+
+[resource]
+script = ExtResource("1_liuq7")
+types = Array[int]([3, 6])
+id = 923
+name = "Pawmot"
+weight = 41.0
+height = 0.9
+abilities = Array[String](["VOLTABSORB", "NATURALCURE"])
+hidden_abilities = Array[String](["IRONFIST"])
+catch_rate = 45.0
+specie_category = "Hands-On"
+pokedex_description = "This Pokémon normally is slow to react, but once it enters battle, it will strike down its enemies with lightning-fast movements."
+egg_groups = Array[String](["Field"])
+generation = 9
+growth_rate = "Medium"
+base_exp = 245.0
+hatch_steps = 3840
+health_points = 70
+attack = 115
+defense = 70
+special_attack = 70
+special_defense = 60
+speed = 105

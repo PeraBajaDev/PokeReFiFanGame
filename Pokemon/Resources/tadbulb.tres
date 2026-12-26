@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://e8bqcylgiyxa"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_0s7ct"]
+
+[resource]
+script = ExtResource("1_0s7ct")
+types = Array[int]([3])
+id = 938
+name = "Tadbulb"
+weight = 0.4
+height = 0.3
+abilities = Array[String](["OWNTEMPO", "STATIC"])
+hidden_abilities = Array[String](["DAMP"])
+catch_rate = 190.0
+specie_category = "EleTadpole"
+pokedex_description = "It floats using the electricity stored in its body. When thunderclouds are around, Tadbulb will float higher off the ground."
+egg_groups = Array[String](["Water1"])
+generation = 9
+growth_rate = "Medium"
+base_exp = 54.0
+hatch_steps = 5120
+health_points = 61
+attack = 31
+defense = 41
+special_attack = 59
+special_defense = 35
+speed = 45

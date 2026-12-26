@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dknht1aoiah6v"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_1xb12"]
+
+[resource]
+script = ExtResource("1_1xb12")
+types = Array[int]([0])
+id = 161
+name = "Sentret"
+weight = 6.0
+height = 0.8
+abilities = Array[String](["RUNAWAY", "KEENEYE"])
+hidden_abilities = Array[String](["FRISK"])
+catch_rate = 255.0
+specie_category = "Scout"
+pokedex_description = "They take turns standing guard when it is time to sleep. The sentry awakens the others if it senses danger. If one gets separated, it turns sleepless with fear."
+egg_groups = Array[String](["Field"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 43.0
+hatch_steps = 3840
+health_points = 35
+attack = 46
+defense = 34
+special_attack = 35
+special_defense = 45
+speed = 20

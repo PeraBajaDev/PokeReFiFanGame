@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cu2spc7quveq1"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_trdnb"]
+
+[resource]
+script = ExtResource("1_trdnb")
+types = Array[int]([7, 8])
+id = 980
+name = "Clodsire"
+weight = 223.0
+height = 1.8
+abilities = Array[String](["POISONPOINT", "WATERABSORB"])
+hidden_abilities = Array[String](["UNAWARE"])
+catch_rate = 90.0
+specie_category = "Spiny Fish"
+pokedex_description = "When attacked, this Pokémon will retaliate by sticking thick spines out from its body. It's a risky move that puts everything on the line."
+egg_groups = Array[String](["Water1", "Field"])
+generation = 9
+growth_rate = "Medium"
+base_exp = 151.0
+hatch_steps = 5120
+health_points = 130
+attack = 75
+defense = 60
+special_attack = 45
+special_defense = 100
+speed = 20

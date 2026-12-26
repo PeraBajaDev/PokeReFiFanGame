@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dsvumywa4nyhn"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_4pd7j"]
+
+[resource]
+script = ExtResource("1_4pd7j")
+types = Array[int]([4])
+id = 191
+name = "Sunkern"
+weight = 1.8
+height = 0.3
+abilities = Array[String](["CHLOROPHYLL", "SOLARPOWER"])
+hidden_abilities = Array[String](["EARLYBIRD"])
+catch_rate = 235.0
+specie_category = "Seed"
+pokedex_description = "Sunkern try to minimize movement to conserve the nutrients they have stored in their bodies for evolution. They will not eat, subsisting only on morning dew."
+egg_groups = Array[String](["Grass"])
+generation = 2
+growth_rate = "Parabolic"
+base_exp = 36.0
+hatch_steps = 5120
+health_points = 30
+attack = 30
+defense = 30
+special_attack = 30
+special_defense = 30
+speed = 30

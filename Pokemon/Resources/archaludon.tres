@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dm7nei15to74k"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_2x7lw"]
+
+[resource]
+script = ExtResource("1_2x7lw")
+types = Array[int]([16, 14])
+id = 1018
+name = "Archaludon"
+weight = 60.0
+height = 2.0
+abilities = Array[String](["STAMINA", "STURDY"])
+hidden_abilities = Array[String](["STALWART"])
+catch_rate = 10.0
+specie_category = "Alloy"
+pokedex_description = "It gathers static electricity from its surroundings. The beams it launches when down on all fours are tremendously powerful."
+egg_groups = Array[String](["Mineral", "Dragon"])
+generation = 9
+growth_rate = "Medium"
+base_exp = 300.0
+hatch_steps = 3840
+health_points = 90
+attack = 105
+defense = 130
+special_attack = 125
+special_defense = 65
+speed = 85

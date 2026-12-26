@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dsbtgnbug2vpy"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_cbl2k"]
+
+[resource]
+script = ExtResource("1_cbl2k")
+types = Array[int]([2, 8])
+id = 260
+name = "Swampert"
+weight = 81.9
+height = 1.5
+abilities = Array[String](["TORRENT"])
+hidden_abilities = Array[String](["DAMP"])
+catch_rate = 45.0
+specie_category = "Mud Fish"
+pokedex_description = "If it senses the approach of a storm and a tidal wave, it protects its seaside nest by piling up boulders. It swims as fast as a jet ski."
+egg_groups = Array[String](["Monster", "Water1"])
+generation = 3
+growth_rate = "Parabolic"
+base_exp = 268.0
+hatch_steps = 5120
+health_points = 100
+attack = 110
+defense = 90
+special_attack = 85
+special_defense = 90
+speed = 60

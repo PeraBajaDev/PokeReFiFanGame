@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bo452o3v3hnb"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_s7yn1"]
+
+[resource]
+script = ExtResource("1_s7yn1")
+types = Array[int]([2])
+id = 501
+name = "Oshawott"
+weight = 5.9
+height = 0.5
+abilities = Array[String](["TORRENT"])
+hidden_abilities = Array[String](["SHELLARMOR"])
+catch_rate = 45.0
+specie_category = "Sea Otter"
+pokedex_description = "The scalchop on its stomach is made from the same elements as claws. It detaches the scalchop for use as a blade."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 62.0
+hatch_steps = 5120
+health_points = 55
+attack = 55
+defense = 45
+special_attack = 63
+special_defense = 45
+speed = 45

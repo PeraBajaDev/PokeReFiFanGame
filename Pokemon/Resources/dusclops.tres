@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cn2gamlgdkxmn"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_hee6k"]
+
+[resource]
+script = ExtResource("1_hee6k")
+types = Array[int]([13])
+id = 356
+name = "Dusclops"
+weight = 30.6
+height = 1.6
+abilities = Array[String](["PRESSURE"])
+hidden_abilities = Array[String](["FRISK"])
+catch_rate = 90.0
+specie_category = "Beckon"
+pokedex_description = "It is thought that its body is hollow with only a spectral ball of fire burning inside. However, no one has been able to confirm this theory as fact."
+egg_groups = Array[String](["Amorphous"])
+generation = 3
+growth_rate = "Fast"
+base_exp = 159.0
+hatch_steps = 6400
+health_points = 40
+attack = 70
+defense = 130
+special_attack = 60
+special_defense = 130
+speed = 25

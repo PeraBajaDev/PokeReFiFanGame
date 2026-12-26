@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cnu6jwkguvxx7"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_4kubt"]
+
+[resource]
+script = ExtResource("1_4kubt")
+types = Array[int]([0])
+id = 295
+name = "Exploud"
+weight = 84.0
+height = 1.5
+abilities = Array[String](["SOUNDPROOF"])
+hidden_abilities = Array[String](["SCRAPPY"])
+catch_rate = 45.0
+specie_category = "Loud Noise"
+pokedex_description = "It has sound-generating organs all over its body. It communicates with others by adjusting the tone and volume of the cries it emits."
+egg_groups = Array[String](["Monster", "Field"])
+generation = 3
+growth_rate = "Parabolic"
+base_exp = 245.0
+hatch_steps = 5120
+health_points = 104
+attack = 91
+defense = 63
+special_attack = 91
+special_defense = 73
+speed = 68

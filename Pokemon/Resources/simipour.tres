@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://db1rkq0g01k0l"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_yw1wn"]
+
+[resource]
+script = ExtResource("1_yw1wn")
+types = Array[int]([2])
+id = 516
+name = "Simipour"
+weight = 29.0
+height = 1.0
+abilities = Array[String](["GLUTTONY"])
+hidden_abilities = Array[String](["TORRENT"])
+catch_rate = 75.0
+specie_category = "Geyser"
+pokedex_description = "The high-pressure water expelled from its tail is so powerful, it can destroy a concrete wall."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 174.0
+hatch_steps = 5120
+health_points = 75
+attack = 98
+defense = 63
+special_attack = 98
+special_defense = 63
+speed = 101

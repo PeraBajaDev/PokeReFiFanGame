@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c4b578nr1ed3p"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_3xtgv"]
+
+[resource]
+script = ExtResource("1_3xtgv")
+types = Array[int]([3])
+id = 939
+name = "Bellibolt"
+weight = 113.0
+height = 1.2
+abilities = Array[String](["ELECTROMORPHOSIS", "STATIC"])
+hidden_abilities = Array[String](["DAMP"])
+catch_rate = 50.0
+specie_category = "EleFrog"
+pokedex_description = "When this Pokémon expands and contracts its wobbly body, the belly-button dynamo in its stomach produces a huge amount of electricity."
+egg_groups = Array[String](["Water1"])
+generation = 9
+growth_rate = "Medium"
+base_exp = 173.0
+hatch_steps = 5120
+health_points = 109
+attack = 64
+defense = 91
+special_attack = 103
+special_defense = 83
+speed = 45

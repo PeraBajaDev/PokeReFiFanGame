@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://mwswx6ckb7x7"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_fkwyt"]
+
+[resource]
+script = ExtResource("1_fkwyt")
+types = Array[int]([3])
+id = 179
+name = "Mareep"
+weight = 7.8
+height = 0.6
+abilities = Array[String](["STATIC"])
+hidden_abilities = Array[String](["PLUS"])
+catch_rate = 235.0
+specie_category = "Wool"
+pokedex_description = "Its fluffy wool rubs together and builds a static charge. The more energy is charged, the more brightly the lightbulb at the tip of its tail glows."
+egg_groups = Array[String](["Monster", "Field"])
+generation = 2
+growth_rate = "Parabolic"
+base_exp = 56.0
+hatch_steps = 5120
+health_points = 55
+attack = 40
+defense = 40
+special_attack = 65
+special_defense = 45
+speed = 35

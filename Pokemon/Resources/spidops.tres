@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dcmtoh0et4sx"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_hur2a"]
+
+[resource]
+script = ExtResource("1_hur2a")
+types = Array[int]([11])
+id = 918
+name = "Spidops"
+weight = 16.5
+height = 1.0
+abilities = Array[String](["INSOMNIA"])
+hidden_abilities = Array[String](["STAKEOUT"])
+catch_rate = 120.0
+specie_category = "Trap"
+pokedex_description = "It clings to branches and ceilings using its threads and moves without a sound. It takes out its prey before the prey even notices it."
+egg_groups = Array[String](["Bug"])
+generation = 9
+growth_rate = "Erratic"
+base_exp = 141.0
+hatch_steps = 3840
+health_points = 60
+attack = 79
+defense = 92
+special_attack = 52
+special_defense = 86
+speed = 35

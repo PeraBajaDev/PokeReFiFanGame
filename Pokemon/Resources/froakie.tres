@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://ctmsooyrradgk"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_tvtnw"]
+
+[resource]
+script = ExtResource("1_tvtnw")
+types = Array[int]([2])
+id = 656
+name = "Froakie"
+weight = 7.0
+height = 0.3
+abilities = Array[String](["TORRENT"])
+hidden_abilities = Array[String](["PROTEAN"])
+catch_rate = 45.0
+specie_category = "Bubble Frog"
+pokedex_description = "It protects its skin by covering its body in delicate bubbles. Beneath its happy-go-lucky air, it keeps a watchful eye on its surroundings."
+egg_groups = Array[String](["Water1"])
+generation = 6
+growth_rate = "Parabolic"
+base_exp = 63.0
+hatch_steps = 5120
+health_points = 41
+attack = 56
+defense = 40
+special_attack = 62
+special_defense = 44
+speed = 71

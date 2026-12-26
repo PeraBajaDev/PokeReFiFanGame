@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://ckfl6wrabo0w5"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_s0sid"]
+
+[resource]
+script = ExtResource("1_s0sid")
+types = Array[int]([5])
+id = 712
+name = "Bergmite"
+weight = 99.5
+height = 1.0
+abilities = Array[String](["OWNTEMPO", "ICEBODY"])
+hidden_abilities = Array[String](["STURDY"])
+catch_rate = 190.0
+specie_category = "Ice Chunk"
+pokedex_description = "It blocks opponents' attacks with the ice that shields its body. It uses cold air to repair any cracks with new ice."
+egg_groups = Array[String](["Monster", "Mineral"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 61.0
+hatch_steps = 5120
+health_points = 55
+attack = 69
+defense = 85
+special_attack = 32
+special_defense = 35
+speed = 28

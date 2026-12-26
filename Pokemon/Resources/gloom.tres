@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cnp24cnmqs74e"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_xdsga"]
+
+[resource]
+script = ExtResource("1_xdsga")
+types = Array[int]([4, 7])
+id = 44
+name = "Gloom"
+weight = 8.6
+height = 0.8
+abilities = Array[String](["CHLOROPHYLL"])
+hidden_abilities = Array[String](["STENCH"])
+catch_rate = 120.0
+specie_category = "Weed"
+pokedex_description = "A horribly noxious honey drools from its mouth. One whiff of the honey can result in memory loss. Some fans are said to enjoy this overwhelming stink, however."
+egg_groups = Array[String](["Grass"])
+generation = 1
+growth_rate = "Parabolic"
+base_exp = 138.0
+hatch_steps = 5120
+health_points = 60
+attack = 65
+defense = 70
+special_attack = 85
+special_defense = 75
+speed = 40

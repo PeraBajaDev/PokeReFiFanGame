@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://ymuusk078bhf"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_3xs81"]
+
+[resource]
+script = ExtResource("1_3xs81")
+types = Array[int]([12, 14])
+id = 697
+name = "Tyrantrum"
+weight = 270.0
+height = 2.5
+abilities = Array[String](["STRONGJAW"])
+hidden_abilities = Array[String](["ROCKHEAD"])
+catch_rate = 45.0
+specie_category = "Despot"
+pokedex_description = "Thanks to its gargantuan jaws, which could shred thick metal plates as if they were paper, it was invincible in the ancient world it once inhabited."
+egg_groups = Array[String](["Monster", "Dragon"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 182.0
+hatch_steps = 7680
+health_points = 82
+attack = 121
+defense = 119
+special_attack = 69
+special_defense = 59
+speed = 71

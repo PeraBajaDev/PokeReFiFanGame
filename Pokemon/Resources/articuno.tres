@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://b1wrp23l60skq"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_1i8xk"]
+
+[resource]
+script = ExtResource("1_1i8xk")
+types = Array[int]([5, 9])
+id = 144
+name = "Articuno"
+weight = 55.4
+height = 1.7
+abilities = Array[String](["PRESSURE"])
+hidden_abilities = Array[String](["SNOWCLOAK"])
+catch_rate = 3.0
+specie_category = "Freeze"
+pokedex_description = "Articuno is a legendary bird Pokémon that can control ice. The flapping of its wings chills the air. As a result, it is said that when this Pokémon flies, snow will fall."
+egg_groups = Array[String](["Undiscovered"])
+generation = 1
+growth_rate = "Slow"
+base_exp = 290.0
+hatch_steps = 20480
+health_points = 90
+attack = 85
+defense = 100
+special_attack = 95
+special_defense = 125
+speed = 85

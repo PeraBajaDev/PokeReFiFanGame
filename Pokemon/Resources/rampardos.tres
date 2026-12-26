@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://2p70h8m20rxo"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ej8ss"]
+
+[resource]
+script = ExtResource("1_ej8ss")
+types = Array[int]([12])
+id = 409
+name = "Rampardos"
+weight = 102.5
+height = 1.6
+abilities = Array[String](["MOLDBREAKER"])
+hidden_abilities = Array[String](["SHEERFORCE"])
+catch_rate = 45.0
+specie_category = "Head Butt"
+pokedex_description = "Its powerful head butt has enough power to shatter even the most durable things upon impact."
+egg_groups = Array[String](["Monster"])
+generation = 4
+growth_rate = "Erratic"
+base_exp = 173.0
+hatch_steps = 7680
+health_points = 97
+attack = 165
+defense = 60
+special_attack = 65
+special_defense = 50
+speed = 58

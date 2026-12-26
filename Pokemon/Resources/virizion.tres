@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dq14k0i60jdet"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_b6yj1"]
+
+[resource]
+script = ExtResource("1_b6yj1")
+types = Array[int]([4, 6])
+id = 640
+name = "Virizion"
+weight = 200.0
+height = 2.0
+abilities = Array[String](["JUSTIFIED"])
+catch_rate = 3.0
+specie_category = "Grassland"
+pokedex_description = "Its head sprouts horns as sharp as blades. Using whirlwind-like movements, it confounds and swiftly cuts opponents."
+egg_groups = Array[String](["Undiscovered"])
+generation = 5
+growth_rate = "Slow"
+base_exp = 290.0
+hatch_steps = 20480
+health_points = 91
+attack = 90
+defense = 72
+special_attack = 90
+special_defense = 129
+speed = 108

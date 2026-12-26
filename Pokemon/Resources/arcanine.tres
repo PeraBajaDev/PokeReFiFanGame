@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bqikvm5cofkub"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_av50l"]
+
+[resource]
+script = ExtResource("1_av50l")
+types = Array[int]([1])
+id = 59
+name = "Arcanine"
+weight = 155.0
+height = 1.9
+abilities = Array[String](["INTIMIDATE", "FLASHFIRE"])
+hidden_abilities = Array[String](["JUSTIFIED"])
+catch_rate = 75.0
+specie_category = "Legendary"
+pokedex_description = "This fleet-footed Pokémon is said to run over 6,200 miles in a single day and night. The fire that blazes wildly within its body is its source of power."
+egg_groups = Array[String](["Field"])
+generation = 1
+growth_rate = "Slow"
+base_exp = 194.0
+hatch_steps = 5120
+health_points = 90
+attack = 110
+defense = 80
+special_attack = 100
+special_defense = 80
+speed = 95

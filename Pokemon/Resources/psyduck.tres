@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c3l84cesmcsys"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_478xg"]
+
+[resource]
+script = ExtResource("1_478xg")
+types = Array[int]([2])
+id = 54
+name = "Psyduck"
+weight = 19.6
+height = 0.8
+abilities = Array[String](["DAMP", "CLOUDNINE"])
+hidden_abilities = Array[String](["SWIFTSWIM"])
+catch_rate = 190.0
+specie_category = "Duck"
+pokedex_description = "When its headache intensifies, it starts using strange powers. However, it has no recollection of its powers, so it always looks befuddled and bewildered."
+egg_groups = Array[String](["Water1", "Field"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 64.0
+hatch_steps = 5120
+health_points = 50
+attack = 52
+defense = 48
+special_attack = 65
+special_defense = 50
+speed = 55

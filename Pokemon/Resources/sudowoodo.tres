@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cjb0w8nj8mb21"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_rjbf1"]
+
+[resource]
+script = ExtResource("1_rjbf1")
+types = Array[int]([12])
+id = 185
+name = "Sudowoodo"
+weight = 38.0
+height = 1.2
+abilities = Array[String](["STURDY", "ROCKHEAD"])
+hidden_abilities = Array[String](["RATTLED"])
+catch_rate = 65.0
+specie_category = "Imitation"
+pokedex_description = "It mimics a tree to avoid being attacked by enemies. But since its forelegs remain green throughout the year, it is easily identified as a fake in the winter."
+egg_groups = Array[String](["Mineral"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 144.0
+hatch_steps = 5120
+health_points = 70
+attack = 100
+defense = 115
+special_attack = 30
+special_defense = 65
+speed = 30

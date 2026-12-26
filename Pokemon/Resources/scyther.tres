@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://b40jdvjffcwtn"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_5c4bm"]
+
+[resource]
+script = ExtResource("1_5c4bm")
+types = Array[int]([11, 9])
+id = 123
+name = "Scyther"
+weight = 56.0
+height = 1.5
+abilities = Array[String](["SWARM", "TECHNICIAN"])
+hidden_abilities = Array[String](["STEADFAST"])
+catch_rate = 45.0
+specie_category = "Mantis"
+pokedex_description = "Its blindingly fast speed adds to the sharpness of its twin forearm scythes. The scythes can slice through thick logs in one wicked stroke."
+egg_groups = Array[String](["Bug"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 100.0
+hatch_steps = 6400
+health_points = 70
+attack = 110
+defense = 80
+special_attack = 55
+special_defense = 80
+speed = 105

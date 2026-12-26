@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dc1xr6bgjihqm"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_mgb3o"]
+
+[resource]
+script = ExtResource("1_mgb3o")
+types = Array[int]([3])
+id = 309
+name = "Electrike"
+weight = 15.2
+height = 0.6
+abilities = Array[String](["STATIC", "LIGHTNINGROD"])
+hidden_abilities = Array[String](["MINUS"])
+catch_rate = 120.0
+specie_category = "Lightning"
+pokedex_description = "It generates electricity using friction from the atmosphere. In seasons with especially arid air, its entire body blazes with violent showers of sparks."
+egg_groups = Array[String](["Field"])
+generation = 3
+growth_rate = "Slow"
+base_exp = 59.0
+hatch_steps = 5120
+health_points = 40
+attack = 45
+defense = 40
+special_attack = 65
+special_defense = 40
+speed = 65

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dwmgwdq01wwb6"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_674h2"]
+
+[resource]
+script = ExtResource("1_674h2")
+types = Array[int]([2, 4])
+id = 270
+name = "Lotad"
+weight = 2.6
+height = 0.5
+abilities = Array[String](["SWIFTSWIM", "RAINDISH"])
+hidden_abilities = Array[String](["OWNTEMPO"])
+catch_rate = 255.0
+specie_category = "Water Weed"
+pokedex_description = "This Pokémon lives in ponds with clean water. It is known to ferry small Pokémon across ponds by carrying them on the broad leaf on its head."
+egg_groups = Array[String](["Water1", "Grass"])
+generation = 3
+growth_rate = "Parabolic"
+base_exp = 44.0
+hatch_steps = 3840
+health_points = 40
+attack = 30
+defense = 30
+special_attack = 40
+special_defense = 50
+speed = 30

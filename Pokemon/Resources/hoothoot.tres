@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bfu4w3hs3uw5c"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_1s7vy"]
+
+[resource]
+script = ExtResource("1_1s7vy")
+types = Array[int]([0, 9])
+id = 163
+name = "Hoothoot"
+weight = 21.2
+height = 0.7
+abilities = Array[String](["INSOMNIA", "KEENEYE"])
+hidden_abilities = Array[String](["TINTEDLENS"])
+catch_rate = 255.0
+specie_category = "Owl"
+pokedex_description = "It has an internal organ that senses the earth's rotation. Using this special organ, a Hoothoot begins hooting at precisely the same time every day."
+egg_groups = Array[String](["Flying"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 52.0
+hatch_steps = 3840
+health_points = 60
+attack = 30
+defense = 30
+special_attack = 36
+special_defense = 56
+speed = 50

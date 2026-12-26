@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bd58djtcno7ca"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_3ogvx"]
+
+[resource]
+script = ExtResource("1_3ogvx")
+types = Array[int]([15, 14])
+id = 633
+name = "Deino"
+weight = 17.3
+height = 0.8
+abilities = Array[String](["HUSTLE"])
+catch_rate = 45.0
+specie_category = "Irate"
+pokedex_description = "They cannot see, so they tackle and bite to learn about their surroundings. Their bodies are covered in wounds."
+egg_groups = Array[String](["Dragon"])
+generation = 5
+growth_rate = "Slow"
+base_exp = 60.0
+hatch_steps = 10240
+health_points = 52
+attack = 65
+defense = 50
+special_attack = 45
+special_defense = 50
+speed = 38

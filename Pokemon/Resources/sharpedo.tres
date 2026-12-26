@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dqn05lc3rftyl"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_3o8lh"]
+
+[resource]
+script = ExtResource("1_3o8lh")
+types = Array[int]([2, 15])
+id = 319
+name = "Sharpedo"
+weight = 88.8
+height = 1.8
+abilities = Array[String](["ROUGHSKIN"])
+hidden_abilities = Array[String](["SPEEDBOOST"])
+catch_rate = 60.0
+specie_category = "Brutal"
+pokedex_description = "The vicious and sly gangster of the sea. Its skin is specially textured to minimize drag in water. Its speed tops out at over 75 miles per hour."
+egg_groups = Array[String](["Water2"])
+generation = 3
+growth_rate = "Slow"
+base_exp = 161.0
+hatch_steps = 5120
+health_points = 70
+attack = 120
+defense = 40
+special_attack = 95
+special_defense = 40
+speed = 95

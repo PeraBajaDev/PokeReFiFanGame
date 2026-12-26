@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://b4fe65rfuoq8i"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_22cxf"]
+
+[resource]
+script = ExtResource("1_22cxf")
+types = Array[int]([2, 10])
+id = 199
+name = "Slowking"
+weight = 79.5
+height = 2.0
+abilities = Array[String](["OBLIVIOUS", "OWNTEMPO"])
+hidden_abilities = Array[String](["REGENERATOR"])
+catch_rate = 70.0
+specie_category = "Royal"
+pokedex_description = "It undertakes research every day to solve the mysteries of the world. However, it apparently forgets everything if the Shellder on its head comes off."
+egg_groups = Array[String](["Monster", "Water1"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 172.0
+hatch_steps = 5120
+health_points = 95
+attack = 75
+defense = 80
+special_attack = 100
+special_defense = 110
+speed = 30

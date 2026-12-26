@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bjgtp0kfy7tqt"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_oiakf"]
+
+[resource]
+script = ExtResource("1_oiakf")
+types = Array[int]([14])
+id = 147
+name = "Dratini"
+weight = 3.3
+height = 1.8
+abilities = Array[String](["SHEDSKIN"])
+hidden_abilities = Array[String](["MARVELSCALE"])
+catch_rate = 45.0
+specie_category = "Dragon"
+pokedex_description = "A Dratini continually molts and sloughs off its old skin. It does so because the life energy within its body steadily builds to reach uncontrollable levels."
+egg_groups = Array[String](["Water1", "Dragon"])
+generation = 1
+growth_rate = "Slow"
+base_exp = 60.0
+hatch_steps = 10240
+health_points = 41
+attack = 64
+defense = 45
+special_attack = 50
+special_defense = 50
+speed = 50

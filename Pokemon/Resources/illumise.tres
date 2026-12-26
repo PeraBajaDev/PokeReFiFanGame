@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dq8uq3xt6o8vs"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_sqcvo"]
+
+[resource]
+script = ExtResource("1_sqcvo")
+types = Array[int]([11])
+id = 314
+name = "Illumise"
+weight = 17.7
+height = 0.6
+abilities = Array[String](["OBLIVIOUS", "TINTEDLENS"])
+hidden_abilities = Array[String](["PRANKSTER"])
+catch_rate = 150.0
+specie_category = "Firefly"
+pokedex_description = "A nocturnal Pokémon that becomes active upon nightfall. It leads a Volbeat swarm to draw patterns in the night sky. Over 200 different patterns have been seen."
+egg_groups = Array[String](["Bug", "Humanlike"])
+generation = 3
+growth_rate = "Fluctuating"
+base_exp = 151.0
+hatch_steps = 3840
+health_points = 65
+attack = 47
+defense = 75
+special_attack = 73
+special_defense = 85
+speed = 85

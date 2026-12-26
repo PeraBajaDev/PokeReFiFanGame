@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://j6jw2qf87j6d"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_m20vp"]
+
+[resource]
+script = ExtResource("1_m20vp")
+types = Array[int]([17])
+id = 927
+name = "Dachsbun"
+weight = 14.9
+height = 0.5
+abilities = Array[String](["WELLBAKEDBODY"])
+hidden_abilities = Array[String](["AROMAVEIL"])
+catch_rate = 90.0
+specie_category = "Dog"
+pokedex_description = "The pleasant aroma that emanates from this Pokémon's body helps wheat grow, so Dachsbun has been treasured by farming villages."
+egg_groups = Array[String](["Field", "Mineral"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 167.0
+hatch_steps = 5120
+health_points = 57
+attack = 80
+defense = 115
+special_attack = 50
+special_defense = 80
+speed = 95

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c10pmy1o533mj"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_2yjk6"]
+
+[resource]
+script = ExtResource("1_2yjk6")
+types = Array[int]([4, 15])
+id = 908
+name = "Meowscarada"
+weight = 31.2
+height = 1.5
+abilities = Array[String](["OVERGROW"])
+hidden_abilities = Array[String](["PROTEAN"])
+catch_rate = 45.0
+specie_category = "Magician"
+pokedex_description = "This Pokémon uses the reflective fur lining in its cape to camouflage the stem of its flower, creating the illusion that the flower is floating."
+egg_groups = Array[String](["Field", "Grass"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 265.0
+hatch_steps = 5120
+health_points = 76
+attack = 110
+defense = 70
+special_attack = 81
+special_defense = 70
+speed = 123

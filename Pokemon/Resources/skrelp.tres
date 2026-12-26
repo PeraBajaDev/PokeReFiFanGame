@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://btcpgw7bqf87i"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_vyt3p"]
+
+[resource]
+script = ExtResource("1_vyt3p")
+types = Array[int]([7, 2])
+id = 690
+name = "Skrelp"
+weight = 7.3
+height = 0.5
+abilities = Array[String](["POISONPOINT", "POISONTOUCH"])
+hidden_abilities = Array[String](["ADAPTABILITY"])
+catch_rate = 225.0
+specie_category = "Mock Kelp"
+pokedex_description = "Camouflaged as rotten kelp, they spray liquid poison on prey that approaches unawares and then finish it off."
+egg_groups = Array[String](["Water1", "Dragon"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 64.0
+hatch_steps = 5120
+health_points = 50
+attack = 60
+defense = 60
+special_attack = 60
+special_defense = 60
+speed = 30

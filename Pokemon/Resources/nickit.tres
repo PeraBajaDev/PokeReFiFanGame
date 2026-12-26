@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dpcl30ivu7t4y"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_jhqnj"]
+
+[resource]
+script = ExtResource("1_jhqnj")
+types = Array[int]([15])
+id = 827
+name = "Nickit"
+weight = 8.9
+height = 0.6
+abilities = Array[String](["RUNAWAY", "UNBURDEN"])
+hidden_abilities = Array[String](["STAKEOUT"])
+catch_rate = 255.0
+specie_category = "Fox"
+pokedex_description = "Aided by the soft pads on its feet, it silently raids the food stores of other Pokémon. It survives off its ill-gotten gains."
+egg_groups = Array[String](["Field"])
+generation = 8
+growth_rate = "Fast"
+base_exp = 49.0
+hatch_steps = 3840
+health_points = 40
+attack = 28
+defense = 28
+special_attack = 47
+special_defense = 52
+speed = 50

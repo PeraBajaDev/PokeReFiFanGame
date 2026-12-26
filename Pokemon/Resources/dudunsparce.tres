@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bcu8ahdxogkrq"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_qmigo"]
+
+[resource]
+script = ExtResource("1_qmigo")
+types = Array[int]([0])
+id = 982
+name = "Dudunsparce"
+weight = 39.2
+height = 3.6
+abilities = Array[String](["SERENEGRACE", "RUNAWAY"])
+hidden_abilities = Array[String](["RATTLED"])
+catch_rate = 45.0
+specie_category = "Land Snake"
+pokedex_description = "This Pokémon uses its hard tail to make its nest by boring holes into bedrock deep underground. The nest can reach lengths of over six miles."
+egg_groups = Array[String](["Field"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 182.0
+hatch_steps = 5120
+health_points = 125
+attack = 100
+defense = 80
+special_attack = 85
+special_defense = 75
+speed = 55

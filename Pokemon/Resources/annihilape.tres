@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bb3j31dmpa2lx"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_qju76"]
+
+[resource]
+script = ExtResource("1_qju76")
+types = Array[int]([6, 13])
+id = 979
+name = "Annihilape"
+weight = 56.0
+height = 1.2
+abilities = Array[String](["VITALSPIRIT", "INNERFOCUS"])
+hidden_abilities = Array[String](["DEFIANT"])
+catch_rate = 45.0
+specie_category = "Rage Monkey"
+pokedex_description = "When its anger rose beyond a critical point, this Pokémon gained power that is unfettered by the limits of its physical body."
+egg_groups = Array[String](["Field"])
+generation = 9
+growth_rate = "Medium"
+base_exp = 268.0
+hatch_steps = 5120
+health_points = 110
+attack = 115
+defense = 80
+special_attack = 50
+special_defense = 90
+speed = 90

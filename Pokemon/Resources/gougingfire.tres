@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dx4ygy5jrc3mw"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_c7x6s"]
+
+[resource]
+script = ExtResource("1_c7x6s")
+types = Array[int]([1, 14])
+id = 1020
+name = "Gouging Fire"
+weight = 590.0
+height = 3.5
+abilities = Array[String](["PROTOSYNTHESIS"])
+catch_rate = 10.0
+specie_category = "Paradox"
+pokedex_description = "There are scant few reports of this creature being sighted. One short video shows it rampaging and spouting pillars of flame."
+egg_groups = Array[String](["Undiscovered"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 295.0
+hatch_steps = 12800
+health_points = 105
+attack = 115
+defense = 121
+special_attack = 65
+special_defense = 93
+speed = 91

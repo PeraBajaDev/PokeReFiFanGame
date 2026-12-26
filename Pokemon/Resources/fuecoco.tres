@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://5v433plmkugt"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_i0geh"]
+
+[resource]
+script = ExtResource("1_i0geh")
+types = Array[int]([1])
+id = 909
+name = "Fuecoco"
+weight = 9.8
+height = 0.4
+abilities = Array[String](["BLAZE"])
+hidden_abilities = Array[String](["UNAWARE"])
+catch_rate = 45.0
+specie_category = "Fire Croc"
+pokedex_description = "Its flame sac is small, so energy is always leaking out. This energy is released from the dent atop Fuecoco's head and flickers to and fro."
+egg_groups = Array[String](["Field"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 62.0
+hatch_steps = 5120
+health_points = 67
+attack = 45
+defense = 59
+special_attack = 63
+special_defense = 40
+speed = 36

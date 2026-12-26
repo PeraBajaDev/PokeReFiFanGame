@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bg34be0mm2jc6"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_w1s6v"]
+
+[resource]
+script = ExtResource("1_w1s6v")
+types = Array[int]([14])
+id = 621
+name = "Druddigon"
+weight = 139.0
+height = 1.6
+abilities = Array[String](["ROUGHSKIN", "SHEERFORCE"])
+hidden_abilities = Array[String](["MOLDBREAKER"])
+catch_rate = 45.0
+specie_category = "Cave"
+pokedex_description = "It races through narrow caves, using its sharp claws to catch prey. Then skin on its face is harder than a rock."
+egg_groups = Array[String](["Monster", "Dragon"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 170.0
+hatch_steps = 7680
+health_points = 77
+attack = 120
+defense = 90
+special_attack = 60
+special_defense = 90
+speed = 48

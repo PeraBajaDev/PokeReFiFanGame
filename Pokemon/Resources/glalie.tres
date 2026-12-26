@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://clhc5hn0mbddw"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_8c4p3"]
+
+[resource]
+script = ExtResource("1_8c4p3")
+types = Array[int]([5])
+id = 362
+name = "Glalie"
+weight = 256.5
+height = 1.5
+abilities = Array[String](["INNERFOCUS", "ICEBODY"])
+hidden_abilities = Array[String](["MOODY"])
+catch_rate = 75.0
+specie_category = "Face"
+pokedex_description = "A Glalie has the power to instantaneously freeze moisture in the atmosphere. A dazzling cloud of diamondlike ice crystals forms around its body."
+egg_groups = Array[String](["Fairy", "Mineral"])
+generation = 3
+growth_rate = "Medium"
+base_exp = 168.0
+hatch_steps = 5120
+health_points = 80
+attack = 80
+defense = 80
+special_attack = 80
+special_defense = 80
+speed = 80

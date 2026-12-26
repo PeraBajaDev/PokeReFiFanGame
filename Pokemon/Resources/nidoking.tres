@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://brv1ntt1rul"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_lanfe"]
+
+[resource]
+script = ExtResource("1_lanfe")
+types = Array[int]([7, 8])
+id = 34
+name = "Nidoking"
+weight = 62.0
+height = 1.4
+abilities = Array[String](["POISONPOINT", "RIVALRY"])
+hidden_abilities = Array[String](["SHEERFORCE"])
+catch_rate = 45.0
+specie_category = "Drill"
+pokedex_description = "A Nidoking's thick tail packs enormously destructive power capable of toppling a metal transmission tower. Once it goes on a rampage, there is no stopping it."
+egg_groups = Array[String](["Monster", "Field"])
+generation = 1
+growth_rate = "Parabolic"
+base_exp = 253.0
+hatch_steps = 5120
+health_points = 81
+attack = 102
+defense = 77
+special_attack = 85
+special_defense = 75
+speed = 85

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bxebtggdj3hlp"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_gyemx"]
+
+[resource]
+script = ExtResource("1_gyemx")
+types = Array[int]([5])
+id = 582
+name = "Vanillite"
+weight = 5.7
+height = 0.4
+abilities = Array[String](["ICEBODY", "SNOWCLOAK"])
+hidden_abilities = Array[String](["WEAKARMOR"])
+catch_rate = 255.0
+specie_category = "Fresh Snow"
+pokedex_description = "This Pokémon formed from icicles bathed in energy from the morning sun. It sleeps buried in snow."
+egg_groups = Array[String](["Mineral"])
+generation = 5
+growth_rate = "Slow"
+base_exp = 61.0
+hatch_steps = 5120
+health_points = 36
+attack = 50
+defense = 50
+special_attack = 65
+special_defense = 60
+speed = 44

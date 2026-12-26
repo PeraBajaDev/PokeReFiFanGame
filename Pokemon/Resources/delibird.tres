@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dqp638mmvtyrg"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_tvjxu"]
+
+[resource]
+script = ExtResource("1_tvjxu")
+types = Array[int]([5, 9])
+id = 225
+name = "Delibird"
+weight = 16.0
+height = 0.9
+abilities = Array[String](["VITALSPIRIT", "HUSTLE"])
+hidden_abilities = Array[String](["INSOMNIA"])
+catch_rate = 45.0
+specie_category = "Delivery"
+pokedex_description = "It carries food bundled up in its tail. There was a famous explorer who managed to scale Mt. Everest thanks to a Delibird sharing its food."
+egg_groups = Array[String](["Water1", "Field"])
+generation = 2
+growth_rate = "Fast"
+base_exp = 116.0
+hatch_steps = 5120
+health_points = 45
+attack = 55
+defense = 45
+special_attack = 65
+special_defense = 45
+speed = 75

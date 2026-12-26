@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bxxe500sajlwa"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_cuc2h"]
+
+[resource]
+script = ExtResource("1_cuc2h")
+types = Array[int]([0, 10])
+id = 981
+name = "Farigiraf"
+weight = 160.0
+height = 3.2
+abilities = Array[String](["CUDCHEW", "ARMORTAIL"])
+hidden_abilities = Array[String](["SAPSIPPER"])
+catch_rate = 45.0
+specie_category = "Long Neck"
+pokedex_description = "The hardened head from the tail protects the head of the main body as Farigiraf whips its long neck around to headbutt enemies."
+egg_groups = Array[String](["Field"])
+generation = 9
+growth_rate = "Medium"
+base_exp = 260.0
+hatch_steps = 5120
+health_points = 120
+attack = 90
+defense = 70
+special_attack = 110
+special_defense = 70
+speed = 60

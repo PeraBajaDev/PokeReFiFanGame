@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://iqvyweawgmfg"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_2ypyf"]
+
+[resource]
+script = ExtResource("1_2ypyf")
+types = Array[int]([13])
+id = 429
+name = "Mismagius"
+weight = 4.4
+height = 0.9
+abilities = Array[String](["LEVITATE"])
+catch_rate = 45.0
+specie_category = "Magical"
+pokedex_description = "Its cries sound like incantations. Those hearing it are tormented by headaches and hallucinations."
+egg_groups = Array[String](["Amorphous"])
+generation = 4
+growth_rate = "Fast"
+base_exp = 173.0
+hatch_steps = 6400
+health_points = 60
+attack = 60
+defense = 60
+special_attack = 105
+special_defense = 105
+speed = 105

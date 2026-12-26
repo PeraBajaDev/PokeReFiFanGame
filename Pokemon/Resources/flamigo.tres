@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://poajklw40oqa"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_dkoko"]
+
+[resource]
+script = ExtResource("1_dkoko")
+types = Array[int]([9, 6])
+id = 973
+name = "Flamigo"
+weight = 37.0
+height = 1.6
+abilities = Array[String](["SCRAPPY", "TANGLEDFEET"])
+hidden_abilities = Array[String](["COSTAR"])
+catch_rate = 100.0
+specie_category = "Synchronize"
+pokedex_description = "This Pokémon apparently ties the base of its neck into a knot so that the energy stored in its belly does not escape from its beak."
+egg_groups = Array[String](["Flying"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 175.0
+hatch_steps = 5120
+health_points = 82
+attack = 115
+defense = 74
+special_attack = 75
+special_defense = 64
+speed = 90

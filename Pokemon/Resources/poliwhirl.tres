@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://daxnsgv0sbkt3"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_t01w0"]
+
+[resource]
+script = ExtResource("1_t01w0")
+types = Array[int]([2])
+id = 61
+name = "Poliwhirl"
+weight = 20.0
+height = 1.0
+abilities = Array[String](["WATERABSORB", "DAMP"])
+hidden_abilities = Array[String](["SWIFTSWIM"])
+catch_rate = 120.0
+specie_category = "Tadpole"
+pokedex_description = "Its body surface is always wet and slick with an oily fluid. Because of this greasy covering, it can easily slip and slide out of the clutches of any enemy in battle."
+egg_groups = Array[String](["Water1"])
+generation = 1
+growth_rate = "Parabolic"
+base_exp = 135.0
+hatch_steps = 5120
+health_points = 65
+attack = 65
+defense = 65
+special_attack = 50
+special_defense = 50
+speed = 90

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dc0ha7wtsdyxg"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_rsirf"]
+
+[resource]
+script = ExtResource("1_rsirf")
+types = Array[int]([12, 10])
+id = 338
+name = "Solrock"
+weight = 154.0
+height = 1.2
+abilities = Array[String](["LEVITATE"])
+catch_rate = 45.0
+specie_category = "Meteorite"
+pokedex_description = "Solar energy is the source of this Pokémon's power. On sunny days, groups of Solrock line up facing the sun and absorb its light."
+egg_groups = Array[String](["Mineral"])
+generation = 3
+growth_rate = "Fast"
+base_exp = 161.0
+hatch_steps = 6400
+health_points = 90
+attack = 95
+defense = 85
+special_attack = 55
+special_defense = 65
+speed = 70

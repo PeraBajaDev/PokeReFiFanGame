@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bvgdjp06i4l0o"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_fry2o"]
+
+[resource]
+script = ExtResource("1_fry2o")
+types = Array[int]([11])
+id = 588
+name = "Karrablast"
+weight = 5.9
+height = 0.5
+abilities = Array[String](["SWARM", "SHEDSKIN"])
+hidden_abilities = Array[String](["NOGUARD"])
+catch_rate = 200.0
+specie_category = "Clamping"
+pokedex_description = "When they feel threatened, they spit an acidic liquid to drive attackers away. This Pokémon targets Shelmet."
+egg_groups = Array[String](["Bug"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 63.0
+hatch_steps = 3840
+health_points = 50
+attack = 75
+defense = 45
+special_attack = 40
+special_defense = 45
+speed = 60

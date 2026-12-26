@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dku2axvyd3vf7"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_vgmnj"]
+
+[resource]
+script = ExtResource("1_vgmnj")
+types = Array[int]([6])
+id = 533
+name = "Gurdurr"
+weight = 40.0
+height = 1.2
+abilities = Array[String](["GUTS", "SHEERFORCE"])
+hidden_abilities = Array[String](["IRONFIST"])
+catch_rate = 90.0
+specie_category = "Muscular"
+pokedex_description = "They strengthen their bodies by carrying steel beams. They show off their big muscles to their friends."
+egg_groups = Array[String](["Humanlike"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 142.0
+hatch_steps = 5120
+health_points = 85
+attack = 105
+defense = 85
+special_attack = 40
+special_defense = 50
+speed = 40

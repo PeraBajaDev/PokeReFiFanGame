@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bs0ll2onyv2j"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_d0e3s"]
+
+[resource]
+script = ExtResource("1_d0e3s")
+types = Array[int]([8])
+id = 232
+name = "Donphan"
+weight = 120.0
+height = 1.1
+abilities = Array[String](["STURDY"])
+hidden_abilities = Array[String](["SANDVEIL"])
+catch_rate = 60.0
+specie_category = "Armor"
+pokedex_description = "A Donphan is so strong it can easily haul a dump truck. Its hide has toughened to a rock-hard state. An ordinary sort of attack won't even leave a scratch."
+egg_groups = Array[String](["Field"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 175.0
+hatch_steps = 5120
+health_points = 90
+attack = 120
+defense = 120
+special_attack = 60
+special_defense = 60
+speed = 50

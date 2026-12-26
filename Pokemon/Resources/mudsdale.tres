@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://lbnvch0fsf4w"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_mjatn"]
+
+[resource]
+script = ExtResource("1_mjatn")
+types = Array[int]([8])
+id = 750
+name = "Mudsdale"
+weight = 920.0
+height = 2.5
+abilities = Array[String](["OWNTEMPO", "STAMINA"])
+hidden_abilities = Array[String](["INNERFOCUS"])
+catch_rate = 60.0
+specie_category = "Draft Horse"
+pokedex_description = "It remains calm and unmoving no matter the situation. It mixes dirt with the saliva in its mouth to make a special kind of mud."
+egg_groups = Array[String](["Field"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 175.0
+hatch_steps = 5120
+health_points = 100
+attack = 125
+defense = 100
+special_attack = 55
+special_defense = 85
+speed = 35

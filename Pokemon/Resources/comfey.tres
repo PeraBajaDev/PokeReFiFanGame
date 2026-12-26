@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c3w2bsj1k2ejj"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_qxumq"]
+
+[resource]
+script = ExtResource("1_qxumq")
+types = Array[int]([17])
+id = 764
+name = "Comfey"
+weight = 0.3
+height = 0.1
+abilities = Array[String](["FLOWERVEIL", "TRIAGE"])
+hidden_abilities = Array[String](["NATURALCURE"])
+catch_rate = 60.0
+specie_category = "Posy Picker"
+pokedex_description = "Baths prepared with the flowers from its vine have a relaxing effect, so this Pokémon is a hit with many people."
+egg_groups = Array[String](["Grass"])
+generation = 7
+growth_rate = "Fast"
+base_exp = 170.0
+hatch_steps = 5120
+health_points = 51
+attack = 52
+defense = 90
+special_attack = 82
+special_defense = 110
+speed = 100

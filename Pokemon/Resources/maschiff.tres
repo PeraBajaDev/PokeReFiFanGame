@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://lolvp45dg02e"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_kup06"]
+
+[resource]
+script = ExtResource("1_kup06")
+types = Array[int]([15])
+id = 942
+name = "Maschiff"
+weight = 16.0
+height = 0.5
+abilities = Array[String](["INTIMIDATE", "RUNAWAY"])
+hidden_abilities = Array[String](["STAKEOUT"])
+catch_rate = 150.0
+specie_category = "Rascal"
+pokedex_description = "Its well-developed jaw and fangs are strong enough to crunch through boulders, and its thick fat makes for an excellent defense."
+egg_groups = Array[String](["Field"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 68.0
+hatch_steps = 5120
+health_points = 60
+attack = 78
+defense = 60
+special_attack = 40
+special_defense = 51
+speed = 51

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bhp83emvrmq8u"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_exvgp"]
+
+[resource]
+script = ExtResource("1_exvgp")
+types = Array[int]([8, 14])
+id = 330
+name = "Flygon"
+weight = 82.0
+height = 2.0
+abilities = Array[String](["LEVITATE"])
+catch_rate = 45.0
+specie_category = "Mystic"
+pokedex_description = "The flapping of its wings sounds like singing. To prevent detection by enemies, it hides itself by flapping up a cloud of desert sand."
+egg_groups = Array[String](["Bug", "Dragon"])
+generation = 3
+growth_rate = "Parabolic"
+base_exp = 260.0
+hatch_steps = 5120
+health_points = 80
+attack = 100
+defense = 80
+special_attack = 80
+special_defense = 80
+speed = 100

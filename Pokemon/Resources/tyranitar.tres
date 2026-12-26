@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dqjfcpnm7rfra"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_nmc1c"]
+
+[resource]
+script = ExtResource("1_nmc1c")
+types = Array[int]([12, 15])
+id = 248
+name = "Tyranitar"
+weight = 202.0
+height = 2.0
+abilities = Array[String](["SANDSTREAM"])
+hidden_abilities = Array[String](["UNNERVE"])
+catch_rate = 45.0
+specie_category = "Armor"
+pokedex_description = "A Tyranitar is so overwhelmingly powerful, it can bring down a whole mountain to make its nest. It roams in mountains seeking new opponents to fight."
+egg_groups = Array[String](["Monster"])
+generation = 2
+growth_rate = "Slow"
+base_exp = 300.0
+hatch_steps = 10240
+health_points = 100
+attack = 134
+defense = 110
+special_attack = 95
+special_defense = 100
+speed = 61

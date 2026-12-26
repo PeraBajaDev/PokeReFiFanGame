@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://daaxj8n7wcrj6"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_nwojw"]
+
+[resource]
+script = ExtResource("1_nwojw")
+types = Array[int]([11, 9])
+id = 415
+name = "Combee"
+weight = 5.5
+height = 0.3
+abilities = Array[String](["HONEYGATHER"])
+hidden_abilities = Array[String](["HUSTLE"])
+catch_rate = 120.0
+specie_category = "Tiny Bee"
+pokedex_description = "A Pokémon formed by three others. It busily carries sweet floral honey to Vespiquen."
+egg_groups = Array[String](["Bug"])
+generation = 4
+growth_rate = "Parabolic"
+base_exp = 49.0
+hatch_steps = 3840
+health_points = 30
+attack = 30
+defense = 42
+special_attack = 30
+special_defense = 42
+speed = 70

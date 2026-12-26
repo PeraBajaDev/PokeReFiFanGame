@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c3ertsdac28wg"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_mxbww"]
+
+[resource]
+script = ExtResource("1_mxbww")
+types = Array[int]([14, 9])
+id = 149
+name = "Dragonite"
+weight = 210.0
+height = 2.2
+abilities = Array[String](["INNERFOCUS"])
+hidden_abilities = Array[String](["MULTISCALE"])
+catch_rate = 45.0
+specie_category = "Dragon"
+pokedex_description = "It can circle the globe in just 16 hours. It is a kindhearted Pokémon that leads lost and foundering ships in a storm to the safety of land."
+egg_groups = Array[String](["Water1", "Dragon"])
+generation = 1
+growth_rate = "Slow"
+base_exp = 300.0
+hatch_steps = 10240
+health_points = 91
+attack = 134
+defense = 95
+special_attack = 100
+special_defense = 100
+speed = 80

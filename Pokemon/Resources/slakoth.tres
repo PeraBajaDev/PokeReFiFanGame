@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dfryqfvdwk3ny"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_8qqrr"]
+
+[resource]
+script = ExtResource("1_8qqrr")
+types = Array[int]([0])
+id = 287
+name = "Slakoth"
+weight = 24.0
+height = 0.8
+abilities = Array[String](["TRUANT"])
+catch_rate = 255.0
+specie_category = "Slacker"
+pokedex_description = "It sleeps virtually all day and night long. It doesn't change its nest its entire life, but it sometimes travels great distances by swimming in rivers."
+egg_groups = Array[String](["Field"])
+generation = 3
+growth_rate = "Slow"
+base_exp = 56.0
+hatch_steps = 3840
+health_points = 60
+attack = 60
+defense = 60
+special_attack = 35
+special_defense = 35
+speed = 30

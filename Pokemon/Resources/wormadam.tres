@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bofkwop2grndt"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_2wp32"]
+
+[resource]
+script = ExtResource("1_2wp32")
+types = Array[int]([11, 4])
+id = 413
+name = "Wormadam"
+weight = 6.5
+height = 0.5
+abilities = Array[String](["ANTICIPATION"])
+hidden_abilities = Array[String](["OVERCOAT"])
+catch_rate = 45.0
+specie_category = "Bagworm"
+pokedex_description = "When Burmy evolved, its cloak became a part of this Pokémon's body. The cloak is never shed."
+egg_groups = Array[String](["Bug"])
+generation = 4
+growth_rate = "Medium"
+base_exp = 148.0
+hatch_steps = 3840
+health_points = 60
+attack = 59
+defense = 85
+special_attack = 79
+special_defense = 105
+speed = 36

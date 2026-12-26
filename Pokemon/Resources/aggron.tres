@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cye5ld6853opx"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_gr7mo"]
+
+[resource]
+script = ExtResource("1_gr7mo")
+types = Array[int]([16, 12])
+id = 306
+name = "Aggron"
+weight = 360.0
+height = 2.1
+abilities = Array[String](["STURDY", "ROCKHEAD"])
+hidden_abilities = Array[String](["HEAVYMETAL"])
+catch_rate = 45.0
+specie_category = "Iron Armor"
+pokedex_description = "Its iron horns grow longer a little at a time. They are used to determine the Aggron's age. The gouges in its armor are worn with pride as mementos from battles."
+egg_groups = Array[String](["Monster"])
+generation = 3
+growth_rate = "Slow"
+base_exp = 265.0
+hatch_steps = 8960
+health_points = 70
+attack = 110
+defense = 180
+special_attack = 60
+special_defense = 60
+speed = 50

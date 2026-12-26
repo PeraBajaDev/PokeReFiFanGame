@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://blqagxqjm1bp"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_qi16c"]
+
+[resource]
+script = ExtResource("1_qi16c")
+types = Array[int]([6])
+id = 57
+name = "Primeape"
+weight = 32.0
+height = 1.0
+abilities = Array[String](["VITALSPIRIT", "ANGERPOINT"])
+hidden_abilities = Array[String](["DEFIANT"])
+catch_rate = 75.0
+specie_category = "Pig Monkey"
+pokedex_description = "When it becomes furious, its blood circulation becomes more robust, and its muscles are made stronger. But it also becomes much less intelligent."
+egg_groups = Array[String](["Field"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 159.0
+hatch_steps = 5120
+health_points = 65
+attack = 105
+defense = 60
+special_attack = 60
+special_defense = 70
+speed = 95

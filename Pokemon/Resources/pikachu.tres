@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://da17vrlufoiv8"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_l8037"]
+
+[resource]
+script = ExtResource("1_l8037")
+types = Array[int]([3])
+id = 25
+name = "Pikachu"
+weight = 6.0
+height = 0.4
+abilities = Array[String](["STATIC"])
+hidden_abilities = Array[String](["LIGHTNINGROD"])
+catch_rate = 190.0
+specie_category = "Mouse"
+pokedex_description = "It stores electricity in the electric sacs on its cheeks. When it releases pent-up energy in a burst, the electric power is equal to a lightning bolt."
+egg_groups = Array[String](["Field", "Fairy"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 112.0
+hatch_steps = 2560
+health_points = 35
+attack = 55
+defense = 40
+special_attack = 50
+special_defense = 50
+speed = 90

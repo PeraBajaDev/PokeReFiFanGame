@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://clbhaex7b7w5g"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_6i1aq"]
+
+[resource]
+script = ExtResource("1_6i1aq")
+types = Array[int]([1, 10])
+id = 655
+name = "Delphox"
+weight = 39.0
+height = 1.5
+abilities = Array[String](["BLAZE"])
+hidden_abilities = Array[String](["MAGICIAN"])
+catch_rate = 45.0
+specie_category = "Fox"
+pokedex_description = "It gazes into the flame at the tip of its branch to achieve a focused state, which allows it to see into the future."
+egg_groups = Array[String](["Field"])
+generation = 6
+growth_rate = "Parabolic"
+base_exp = 267.0
+hatch_steps = 5120
+health_points = 75
+attack = 69
+defense = 72
+special_attack = 114
+special_defense = 100
+speed = 104

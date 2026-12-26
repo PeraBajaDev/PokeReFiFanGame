@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dwi6qv28w5c13"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_3wnni"]
+
+[resource]
+script = ExtResource("1_3wnni")
+types = Array[int]([4])
+id = 907
+name = "Floragato"
+weight = 12.2
+height = 0.9
+abilities = Array[String](["OVERGROW"])
+hidden_abilities = Array[String](["PROTEAN"])
+catch_rate = 45.0
+specie_category = "Grass Cat"
+pokedex_description = "Floragato deftly wields the vine hidden beneath its long fur, slamming the hard flower bud against its opponents."
+egg_groups = Array[String](["Field", "Grass"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 144.0
+hatch_steps = 5120
+health_points = 61
+attack = 80
+defense = 63
+special_attack = 60
+special_defense = 63
+speed = 83

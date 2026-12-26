@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://131h7cout02e"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_y0hy3"]
+
+[resource]
+script = ExtResource("1_y0hy3")
+types = Array[int]([2])
+id = 117
+name = "Seadra"
+weight = 25.0
+height = 1.2
+abilities = Array[String](["POISONPOINT", "SNIPER"])
+hidden_abilities = Array[String](["DAMP"])
+catch_rate = 75.0
+specie_category = "Dragon"
+pokedex_description = "The poisonous barbs all over its body are highly valued as ingredients for making traditional herbal medicine. It shows no mercy to anything approaching its nest."
+egg_groups = Array[String](["Water1", "Dragon"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 154.0
+hatch_steps = 5120
+health_points = 55
+attack = 65
+defense = 95
+special_attack = 95
+special_defense = 45
+speed = 85

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bkuwch0dn3t41"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_sw1sm"]
+
+[resource]
+script = ExtResource("1_sw1sm")
+types = Array[int]([11])
+id = 664
+name = "Scatterbug"
+weight = 2.5
+height = 0.3
+abilities = Array[String](["SHIELDDUST", "COMPOUNDEYES"])
+hidden_abilities = Array[String](["FRIENDGUARD"])
+catch_rate = 255.0
+specie_category = "Scatterdust"
+pokedex_description = "When under attack from bird Pokémon, it spews a poisonous black powder that causes paralysis on contact."
+egg_groups = Array[String](["Bug"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 40.0
+hatch_steps = 3840
+health_points = 38
+attack = 35
+defense = 40
+special_attack = 27
+special_defense = 25
+speed = 35

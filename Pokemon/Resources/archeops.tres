@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cmaeff4tejccb"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ou2q7"]
+
+[resource]
+script = ExtResource("1_ou2q7")
+types = Array[int]([12, 9])
+id = 567
+name = "Archeops"
+weight = 32.0
+height = 1.4
+abilities = Array[String](["DEFEATIST"])
+catch_rate = 45.0
+specie_category = "First Bird"
+pokedex_description = "It runs better than it flies. It catches prey by running at speeds comparable to those of an automobile."
+egg_groups = Array[String](["Flying", "Water3"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 177.0
+hatch_steps = 7680
+health_points = 75
+attack = 140
+defense = 65
+special_attack = 112
+special_defense = 65
+speed = 110

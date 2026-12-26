@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cmpomno28u2w2"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_x6uls"]
+
+[resource]
+script = ExtResource("1_x6uls")
+types = Array[int]([11, 13])
+id = 292
+name = "Shedinja"
+weight = 1.2
+height = 0.8
+abilities = Array[String](["WONDERGUARD"])
+catch_rate = 45.0
+specie_category = "Shed"
+pokedex_description = "A peculiar Pokémon that floats in air even though its wings remain completely still. The inside of its body is hollow and utterly dark."
+egg_groups = Array[String](["Mineral"])
+generation = 3
+growth_rate = "Erratic"
+base_exp = 83.0
+hatch_steps = 3840
+health_points = 1
+attack = 90
+defense = 45
+special_attack = 30
+special_defense = 30
+speed = 40

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://5mmfu51h5khh"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_t4tpm"]
+
+[resource]
+script = ExtResource("1_t4tpm")
+types = Array[int]([4, 0])
+id = 928
+name = "Smoliv"
+weight = 6.5
+height = 0.3
+abilities = Array[String](["EARLYBIRD"])
+hidden_abilities = Array[String](["HARVEST"])
+catch_rate = 255.0
+specie_category = "Olive"
+pokedex_description = "It protects itself from enemies by emitting oil from the fruit on its head. This oil is bitter and astringent enough to make someone flinch."
+egg_groups = Array[String](["Grass"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 52.0
+hatch_steps = 5120
+health_points = 41
+attack = 35
+defense = 45
+special_attack = 58
+special_defense = 51
+speed = 30

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cwm0eqqoivx6s"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_mfyrs"]
+
+[resource]
+script = ExtResource("1_mfyrs")
+types = Array[int]([17])
+id = 36
+name = "Clefable"
+weight = 40.0
+height = 1.3
+abilities = Array[String](["CUTECHARM", "MAGICGUARD"])
+hidden_abilities = Array[String](["UNAWARE"])
+catch_rate = 25.0
+specie_category = "Fairy"
+pokedex_description = "A Clefable uses its wings to skip lightly as if it were flying. Its bouncy step lets it even walk on water. On quiet, moonlit nights, it strolls on lakes."
+egg_groups = Array[String](["Fairy"])
+generation = 1
+growth_rate = "Fast"
+base_exp = 242.0
+hatch_steps = 2560
+health_points = 95
+attack = 70
+defense = 73
+special_attack = 95
+special_defense = 90
+speed = 60

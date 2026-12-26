@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://boyeghbb6pu1t"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_nblxs"]
+
+[resource]
+script = ExtResource("1_nblxs")
+types = Array[int]([2])
+id = 960
+name = "Wiglett"
+weight = 1.8
+height = 1.2
+abilities = Array[String](["GOOEY", "RATTLED"])
+hidden_abilities = Array[String](["SANDVEIL"])
+catch_rate = 255.0
+specie_category = "Garden Eel"
+pokedex_description = "This Pokémon can pick up the scent of a Veluza just over 65 feet away and will hide itself in the sand."
+egg_groups = Array[String](["Water3"])
+generation = 9
+growth_rate = "Medium"
+base_exp = 49.0
+hatch_steps = 5120
+health_points = 10
+attack = 55
+defense = 25
+special_attack = 35
+special_defense = 25
+speed = 95

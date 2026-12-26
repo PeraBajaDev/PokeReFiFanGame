@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cl1f11vnlsb07"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_g1neq"]
+
+[resource]
+script = ExtResource("1_g1neq")
+types = Array[int]([0, 17])
+id = 39
+name = "Jigglypuff"
+weight = 5.5
+height = 0.5
+abilities = Array[String](["CUTECHARM", "COMPETITIVE"])
+hidden_abilities = Array[String](["FRIENDGUARD"])
+catch_rate = 170.0
+specie_category = "Balloon"
+pokedex_description = "Nothing can avoid falling asleep hearing a Jigglypuff's song. The sound waves of its singing voice match the brain waves of someone in a deep sleep."
+egg_groups = Array[String](["Fairy"])
+generation = 1
+growth_rate = "Fast"
+base_exp = 95.0
+hatch_steps = 2560
+health_points = 115
+attack = 45
+defense = 20
+special_attack = 45
+special_defense = 25
+speed = 20

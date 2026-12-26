@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c4detbcl7uynb"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_d6v0w"]
+
+[resource]
+script = ExtResource("1_d6v0w")
+types = Array[int]([15, 9])
+id = 629
+name = "Vullaby"
+weight = 9.0
+height = 0.5
+abilities = Array[String](["BIGPECKS", "OVERCOAT"])
+hidden_abilities = Array[String](["WEAKARMOR"])
+catch_rate = 190.0
+specie_category = "Diapered"
+pokedex_description = "They tend to guard their posteriors with suitable bones they have found. They pursue weak Pokémon."
+egg_groups = Array[String](["Flying"])
+generation = 5
+growth_rate = "Slow"
+base_exp = 74.0
+hatch_steps = 5120
+health_points = 70
+attack = 55
+defense = 75
+special_attack = 45
+special_defense = 65
+speed = 60

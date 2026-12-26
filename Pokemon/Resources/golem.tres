@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cgnqydr6du8uq"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_bnup0"]
+
+[resource]
+script = ExtResource("1_bnup0")
+types = Array[int]([12, 8])
+id = 76
+name = "Golem"
+weight = 300.0
+height = 1.4
+abilities = Array[String](["ROCKHEAD", "STURDY"])
+hidden_abilities = Array[String](["SANDVEIL"])
+catch_rate = 45.0
+specie_category = "Megaton"
+pokedex_description = "It is said to live in volcanic craters on mountain peaks. Once a year, it sheds its hide and grows larger. The shed hide crumbles and returns to the soil."
+egg_groups = Array[String](["Mineral"])
+generation = 1
+growth_rate = "Parabolic"
+base_exp = 248.0
+hatch_steps = 3840
+health_points = 80
+attack = 120
+defense = 130
+special_attack = 55
+special_defense = 65
+speed = 45

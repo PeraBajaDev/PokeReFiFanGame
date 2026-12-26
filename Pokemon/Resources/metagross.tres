@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://pyeithnwtfbj"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_720wj"]
+
+[resource]
+script = ExtResource("1_720wj")
+types = Array[int]([16, 10])
+id = 376
+name = "Metagross"
+weight = 550.0
+height = 1.6
+abilities = Array[String](["CLEARBODY"])
+hidden_abilities = Array[String](["LIGHTMETAL"])
+catch_rate = 3.0
+specie_category = "Iron Leg"
+pokedex_description = "Metagross has four brains that are joined by a complex neural network. As a result of integration, this Pokémon is smarter than a supercomputer."
+egg_groups = Array[String](["Mineral"])
+generation = 3
+growth_rate = "Slow"
+base_exp = 300.0
+hatch_steps = 10240
+health_points = 80
+attack = 135
+defense = 130
+special_attack = 95
+special_defense = 90
+speed = 70

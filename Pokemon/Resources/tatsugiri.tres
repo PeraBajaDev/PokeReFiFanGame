@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://do2hn7hbpvffn"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_5lt7n"]
+
+[resource]
+script = ExtResource("1_5lt7n")
+types = Array[int]([14, 2])
+id = 978
+name = "Tatsugiri"
+weight = 8.0
+height = 0.3
+abilities = Array[String](["COMMANDER"])
+hidden_abilities = Array[String](["STORMDRAIN"])
+catch_rate = 100.0
+specie_category = "Mimicry"
+pokedex_description = "Tatsugiri is an extremely cunning Pokémon. It feigns weakness to lure in prey, then orders its partner to attack."
+egg_groups = Array[String](["Water2"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 166.0
+hatch_steps = 8960
+health_points = 68
+attack = 50
+defense = 60
+special_attack = 120
+special_defense = 95
+speed = 82

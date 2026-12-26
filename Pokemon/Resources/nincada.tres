@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://uq4h0yrmlloa"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_yolld"]
+
+[resource]
+script = ExtResource("1_yolld")
+types = Array[int]([11, 8])
+id = 290
+name = "Nincada"
+weight = 5.5
+height = 0.5
+abilities = Array[String](["COMPOUNDEYES"])
+hidden_abilities = Array[String](["RUNAWAY"])
+catch_rate = 255.0
+specie_category = "Trainee"
+pokedex_description = "It makes its nest at the roots of a mighty tree. Using its whiskerlike antennae, it probes its surroundings in the pitch-black darkness of soil."
+egg_groups = Array[String](["Bug"])
+generation = 3
+growth_rate = "Erratic"
+base_exp = 53.0
+hatch_steps = 3840
+health_points = 31
+attack = 45
+defense = 90
+special_attack = 30
+special_defense = 30
+speed = 40

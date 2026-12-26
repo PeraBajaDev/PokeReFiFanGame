@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://n1qs7kv81f51"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_lm1r4"]
+
+[resource]
+script = ExtResource("1_lm1r4")
+types = Array[int]([4, 13])
+id = 947
+name = "Brambleghast"
+weight = 6.0
+height = 1.2
+abilities = Array[String](["WINDRIDER"])
+hidden_abilities = Array[String](["INFILTRATOR"])
+catch_rate = 45.0
+specie_category = "Tumbleweed"
+pokedex_description = "It will open the branches of its head to envelop its prey. Once it absorbs all the life energy it needs, it expels the prey and discards it."
+egg_groups = Array[String](["Grass"])
+generation = 9
+growth_rate = "Medium"
+base_exp = 168.0
+hatch_steps = 5120
+health_points = 55
+attack = 115
+defense = 70
+special_attack = 80
+special_defense = 70
+speed = 90

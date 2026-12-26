@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bxrk6twfg33hx"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ukbia"]
+
+[resource]
+script = ExtResource("1_ukbia")
+types = Array[int]([4, 13])
+id = 946
+name = "Bramblin"
+weight = 0.6
+height = 0.6
+abilities = Array[String](["WINDRIDER"])
+hidden_abilities = Array[String](["INFILTRATOR"])
+catch_rate = 190.0
+specie_category = "Tumbleweed"
+pokedex_description = "A soul unable to move on to the afterlife was blown around by the wind until it got tangled up with dried grass and became a Pokémon."
+egg_groups = Array[String](["Grass"])
+generation = 9
+growth_rate = "Medium"
+base_exp = 55.0
+hatch_steps = 5120
+health_points = 40
+attack = 65
+defense = 30
+special_attack = 45
+special_defense = 35
+speed = 60

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bpm23qscql3gc"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_elh6h"]
+
+[resource]
+script = ExtResource("1_elh6h")
+types = Array[int]([0])
+id = 293
+name = "Whismur"
+weight = 16.3
+height = 0.6
+abilities = Array[String](["SOUNDPROOF"])
+hidden_abilities = Array[String](["RATTLED"])
+catch_rate = 190.0
+specie_category = "Whisper"
+pokedex_description = "Its cries equal a jet plane in volume. It inhales through its ear canals. Because of this system, it can cry continually without having to catch its breath."
+egg_groups = Array[String](["Monster", "Field"])
+generation = 3
+growth_rate = "Parabolic"
+base_exp = 48.0
+hatch_steps = 5120
+health_points = 64
+attack = 51
+defense = 23
+special_attack = 51
+special_defense = 23
+speed = 28

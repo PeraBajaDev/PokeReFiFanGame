@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://yewe6ldrjnoj"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ujivx"]
+
+[resource]
+script = ExtResource("1_ujivx")
+types = Array[int]([11])
+id = 127
+name = "Pinsir"
+weight = 55.0
+height = 1.5
+abilities = Array[String](["HYPERCUTTER", "MOLDBREAKER"])
+hidden_abilities = Array[String](["MOXIE"])
+catch_rate = 45.0
+specie_category = "Stag Beetle"
+pokedex_description = "Their pincers are strong enough to shatter thick logs. Because they dislike cold, Pinsir burrow and sleep under the ground on chilly nights."
+egg_groups = Array[String](["Bug"])
+generation = 1
+growth_rate = "Slow"
+base_exp = 175.0
+hatch_steps = 6400
+health_points = 65
+attack = 125
+defense = 100
+special_attack = 55
+special_defense = 70
+speed = 85

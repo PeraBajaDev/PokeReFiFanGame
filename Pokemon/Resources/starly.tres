@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://p5dhp8c64yoy"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_68mij"]
+
+[resource]
+script = ExtResource("1_68mij")
+types = Array[int]([0, 9])
+id = 396
+name = "Starly"
+weight = 2.0
+height = 0.3
+abilities = Array[String](["KEENEYE"])
+hidden_abilities = Array[String](["RECKLESS"])
+catch_rate = 255.0
+specie_category = "Starling"
+pokedex_description = "They flock in great numbers. Though small, they flap their wings with great power."
+egg_groups = Array[String](["Flying"])
+generation = 4
+growth_rate = "Parabolic"
+base_exp = 49.0
+hatch_steps = 3840
+health_points = 40
+attack = 55
+defense = 30
+special_attack = 30
+special_defense = 30
+speed = 60

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://book7w4pohr6y"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_euput"]
+
+[resource]
+script = ExtResource("1_euput")
+types = Array[int]([2, 4])
+id = 272
+name = "Ludicolo"
+weight = 55.0
+height = 1.5
+abilities = Array[String](["SWIFTSWIM", "RAINDISH"])
+hidden_abilities = Array[String](["OWNTEMPO"])
+catch_rate = 45.0
+specie_category = "Carefree"
+pokedex_description = "When it hears festive music, all the cells in its body become stimulated, and it begins moving in rhythm. It does not quail even when it faces a tough opponent."
+egg_groups = Array[String](["Water1", "Grass"])
+generation = 3
+growth_rate = "Parabolic"
+base_exp = 240.0
+hatch_steps = 3840
+health_points = 80
+attack = 70
+defense = 70
+special_attack = 90
+special_defense = 100
+speed = 70

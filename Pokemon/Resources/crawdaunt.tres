@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bh02hx76f2xp0"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_vj3pe"]
+
+[resource]
+script = ExtResource("1_vj3pe")
+types = Array[int]([2, 15])
+id = 342
+name = "Crawdaunt"
+weight = 32.8
+height = 1.1
+abilities = Array[String](["HYPERCUTTER", "SHELLARMOR"])
+hidden_abilities = Array[String](["ADAPTABILITY"])
+catch_rate = 155.0
+specie_category = "Rogue"
+pokedex_description = "A brutish Pokémon that loves to battle. A veteran Crawdaunt that has prevailed in hundreds of battles has giant pincers marked with countless scars."
+egg_groups = Array[String](["Water1", "Water3"])
+generation = 3
+growth_rate = "Fluctuating"
+base_exp = 164.0
+hatch_steps = 3840
+health_points = 63
+attack = 120
+defense = 85
+special_attack = 90
+special_defense = 55
+speed = 55

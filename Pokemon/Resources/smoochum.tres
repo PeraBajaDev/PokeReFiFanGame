@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://gnuou8wc17uu"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_dp2bc"]
+
+[resource]
+script = ExtResource("1_dp2bc")
+types = Array[int]([5, 10])
+id = 238
+name = "Smoochum"
+weight = 6.0
+height = 0.4
+abilities = Array[String](["OBLIVIOUS", "FOREWARN"])
+hidden_abilities = Array[String](["HYDRATION"])
+catch_rate = 45.0
+specie_category = "Kiss"
+pokedex_description = "It actively runs about, but also falls often. Whenever it falls, it will check its reflection on a lake's surface to make sure its face hasn't become dirty."
+egg_groups = Array[String](["Undiscovered"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 61.0
+hatch_steps = 6400
+health_points = 45
+attack = 30
+defense = 15
+special_attack = 85
+special_defense = 65
+speed = 65

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://0g8ryij4mlrb"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_okxs0"]
+
+[resource]
+script = ExtResource("1_okxs0")
+types = Array[int]([4])
+id = 906
+name = "Sprigatito"
+weight = 4.1
+height = 0.4
+abilities = Array[String](["OVERGROW"])
+hidden_abilities = Array[String](["PROTEAN"])
+catch_rate = 45.0
+specie_category = "Grass Cat"
+pokedex_description = "The sweet scent its body gives off mesmerizes those around it. The scent grows stronger when this Pokémon is in the sun."
+egg_groups = Array[String](["Field", "Grass"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 62.0
+hatch_steps = 5120
+health_points = 40
+attack = 61
+defense = 54
+special_attack = 45
+special_defense = 45
+speed = 65

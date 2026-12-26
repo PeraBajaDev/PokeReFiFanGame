@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://ntcdmhs8r4vg"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_tpm18"]
+
+[resource]
+script = ExtResource("1_tpm18")
+types = Array[int]([8])
+id = 529
+name = "Drilbur"
+weight = 8.5
+height = 0.3
+abilities = Array[String](["SANDRUSH", "SANDFORCE"])
+hidden_abilities = Array[String](["MOLDBREAKER"])
+catch_rate = 120.0
+specie_category = "Mole"
+pokedex_description = "It makes its way swiftly through the soil by putting both claws together and rotating at high speed."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 66.0
+hatch_steps = 5120
+health_points = 60
+attack = 85
+defense = 40
+special_attack = 30
+special_defense = 45
+speed = 68

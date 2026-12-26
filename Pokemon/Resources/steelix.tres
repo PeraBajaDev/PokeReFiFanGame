@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://g8htjjrapo0i"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_r0w4i"]
+
+[resource]
+script = ExtResource("1_r0w4i")
+types = Array[int]([16, 8])
+id = 208
+name = "Steelix"
+weight = 400.0
+height = 9.2
+abilities = Array[String](["ROCKHEAD", "STURDY"])
+hidden_abilities = Array[String](["SHEERFORCE"])
+catch_rate = 25.0
+specie_category = "Iron Snake"
+pokedex_description = "Steelix live even further underground than Onix. This Pokémon is known to dig toward the earth's core, reaching a depth of over six-tenths of a mile underground."
+egg_groups = Array[String](["Mineral"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 179.0
+hatch_steps = 6400
+health_points = 75
+attack = 85
+defense = 200
+special_attack = 55
+special_defense = 65
+speed = 30

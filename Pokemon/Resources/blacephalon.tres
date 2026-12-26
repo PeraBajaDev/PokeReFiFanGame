@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://s6x6sfyptrb0"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_4hleg"]
+
+[resource]
+script = ExtResource("1_4hleg")
+types = Array[int]([1, 13])
+id = 806
+name = "Blacephalon"
+weight = 13.0
+height = 1.8
+abilities = Array[String](["BEASTBOOST"])
+catch_rate = 30.0
+specie_category = "Fireworks"
+pokedex_description = "It slithers toward people. Then, without warning, it triggers the explosion of its own head. It's apparently one kind of Ultra Beast."
+egg_groups = Array[String](["Undiscovered"])
+generation = 7
+growth_rate = "Slow"
+base_exp = 285.0
+hatch_steps = 30720
+health_points = 53
+attack = 127
+defense = 53
+special_attack = 151
+special_defense = 79
+speed = 107

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://daqfsus2f7jpc"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_s17x0"]
+
+[resource]
+script = ExtResource("1_s17x0")
+types = Array[int]([12])
+id = 932
+name = "Nacli"
+weight = 16.0
+height = 0.4
+abilities = Array[String](["PURIFYINGSALT", "STURDY"])
+hidden_abilities = Array[String](["CLEARBODY"])
+catch_rate = 255.0
+specie_category = "Rock Salt"
+pokedex_description = "The ground scrapes its body as it travels, causing it to leave salt behind. Salt is constantly being created and replenished inside Nacli's body."
+egg_groups = Array[String](["Mineral"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 56.0
+hatch_steps = 5120
+health_points = 55
+attack = 55
+defense = 75
+special_attack = 35
+special_defense = 35
+speed = 25

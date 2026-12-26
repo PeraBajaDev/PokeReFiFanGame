@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://v455ywfga1yk"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_g7h51"]
+
+[resource]
+script = ExtResource("1_g7h51")
+types = Array[int]([15, 5])
+id = 461
+name = "Weavile"
+weight = 34.0
+height = 1.1
+abilities = Array[String](["PRESSURE"])
+hidden_abilities = Array[String](["PICKPOCKET"])
+catch_rate = 45.0
+specie_category = "Sharp Claw"
+pokedex_description = "They live in cold regions, forming groups of four or five that hunt prey with impressive coordination."
+egg_groups = Array[String](["Field"])
+generation = 4
+growth_rate = "Parabolic"
+base_exp = 179.0
+hatch_steps = 5120
+health_points = 70
+attack = 120
+defense = 65
+special_attack = 45
+special_defense = 85
+speed = 125

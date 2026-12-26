@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cedtft5ab1car"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ydobr"]
+
+[resource]
+script = ExtResource("1_ydobr")
+types = Array[int]([4, 7])
+id = 1
+name = "Bulbasaur"
+weight = 6.9
+height = 0.7
+abilities = Array[String](["OVERGROW"])
+hidden_abilities = Array[String](["CHLOROPHYLL"])
+catch_rate = 45.0
+specie_category = "Seed"
+pokedex_description = "Bulbasaur can be seen napping in bright sunlight. There is a seed on its back. By soaking up the sun's rays, the seed grows progressively larger."
+egg_groups = Array[String](["Monster", "Grass"])
+generation = 1
+growth_rate = "Parabolic"
+base_exp = 64.0
+hatch_steps = 5120
+health_points = 45
+attack = 49
+defense = 49
+special_attack = 65
+special_defense = 65
+speed = 45

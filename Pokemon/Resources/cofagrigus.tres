@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://wiw5kysoalpj"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_jsi04"]
+
+[resource]
+script = ExtResource("1_jsi04")
+types = Array[int]([13])
+id = 563
+name = "Cofagrigus"
+weight = 76.5
+height = 1.7
+abilities = Array[String](["MUMMY"])
+catch_rate = 90.0
+specie_category = "Coffin"
+pokedex_description = "They pretend to be elaborate coffins to teach lessons to grave robbers. Their bodies are covered in pure gold."
+egg_groups = Array[String](["Mineral", "Amorphous"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 169.0
+hatch_steps = 6400
+health_points = 58
+attack = 50
+defense = 145
+special_attack = 95
+special_defense = 105
+speed = 30

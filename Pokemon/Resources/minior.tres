@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://b73r12pi38xnj"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_3h5eh"]
+
+[resource]
+script = ExtResource("1_3h5eh")
+types = Array[int]([12, 9])
+id = 774
+name = "Minior"
+weight = 40.0
+height = 0.3
+abilities = Array[String](["SHIELDSDOWN"])
+catch_rate = 30.0
+specie_category = "Meteor"
+pokedex_description = "Originally making its home in the ozone layer, it hurtles to the ground when the shell enclosing its body grows too heavy."
+egg_groups = Array[String](["Mineral"])
+generation = 7
+growth_rate = "Parabolic"
+base_exp = 154.0
+hatch_steps = 6400
+health_points = 60
+attack = 60
+defense = 100
+special_attack = 60
+special_defense = 100
+speed = 60

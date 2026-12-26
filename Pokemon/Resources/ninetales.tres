@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://i5u1wqacieev"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_sadno"]
+
+[resource]
+script = ExtResource("1_sadno")
+types = Array[int]([1])
+id = 38
+name = "Ninetales"
+weight = 19.9
+height = 1.1
+abilities = Array[String](["FLASHFIRE"])
+hidden_abilities = Array[String](["DROUGHT"])
+catch_rate = 75.0
+specie_category = "Fox"
+pokedex_description = "It has long been said that each of the nine tails embody an enchanted power. A long-lived Ninetales will have fur that shines like gold."
+egg_groups = Array[String](["Field"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 177.0
+hatch_steps = 5120
+health_points = 73
+attack = 76
+defense = 75
+special_attack = 81
+special_defense = 100
+speed = 100

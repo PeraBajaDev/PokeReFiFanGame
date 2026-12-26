@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bvxgxv3ybu7pw"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_wtkrc"]
+
+[resource]
+script = ExtResource("1_wtkrc")
+types = Array[int]([5])
+id = 713
+name = "Avalugg"
+weight = 505.0
+height = 2.0
+abilities = Array[String](["OWNTEMPO", "ICEBODY"])
+hidden_abilities = Array[String](["STURDY"])
+catch_rate = 55.0
+specie_category = "Iceberg"
+pokedex_description = "Its ice-covered body is as hard as steel. Its cumbersome frame crushes anything that stands in its way."
+egg_groups = Array[String](["Monster", "Mineral"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 180.0
+hatch_steps = 5120
+health_points = 95
+attack = 117
+defense = 184
+special_attack = 44
+special_defense = 46
+speed = 28

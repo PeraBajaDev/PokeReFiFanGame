@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dffhchoi8d1nu"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_hb8b8"]
+
+[resource]
+script = ExtResource("1_hb8b8")
+types = Array[int]([4])
+id = 810
+name = "Grookey"
+weight = 5.0
+height = 0.3
+abilities = Array[String](["OVERGROW"])
+hidden_abilities = Array[String](["GRASSYSURGE"])
+catch_rate = 45.0
+specie_category = "Chimp"
+pokedex_description = "When it uses its special stick to strike up a beat, the sound waves produced carry revitalizing energy to the plants and flowers in the area."
+egg_groups = Array[String](["Field", "Grass"])
+generation = 8
+growth_rate = "Parabolic"
+base_exp = 62.0
+hatch_steps = 5120
+health_points = 50
+attack = 65
+defense = 50
+special_attack = 40
+special_defense = 40
+speed = 65

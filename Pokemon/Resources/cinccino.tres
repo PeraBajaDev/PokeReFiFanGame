@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://btlq1xehb8qpq"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_2gc0r"]
+
+[resource]
+script = ExtResource("1_2gc0r")
+types = Array[int]([0])
+id = 573
+name = "Cinccino"
+weight = 7.5
+height = 0.5
+abilities = Array[String](["CUTECHARM", "TECHNICIAN"])
+hidden_abilities = Array[String](["SKILLLINK"])
+catch_rate = 60.0
+specie_category = "Scarf"
+pokedex_description = "Their white fur feels amazing to touch. Their fur repels dust and prevents static electricity from building up."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Fast"
+base_exp = 165.0
+hatch_steps = 3840
+health_points = 75
+attack = 95
+defense = 60
+special_attack = 65
+special_defense = 60
+speed = 115

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://88x0q7dpjs22"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_dxgs5"]
+
+[resource]
+script = ExtResource("1_dxgs5")
+types = Array[int]([0, 14])
+id = 780
+name = "Drampa"
+weight = 185.0
+height = 3.0
+abilities = Array[String](["BERSERK", "SAPSIPPER"])
+hidden_abilities = Array[String](["CLOUDNINE"])
+catch_rate = 70.0
+specie_category = "Placid"
+pokedex_description = "This Pokémon is friendly to people and loves children most of all. It comes from deep in the mountains to play with children it likes in town."
+egg_groups = Array[String](["Monster", "Dragon"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 170.0
+hatch_steps = 5120
+health_points = 78
+attack = 60
+defense = 85
+special_attack = 135
+special_defense = 91
+speed = 36

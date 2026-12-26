@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://clq1k1qcmhhtn"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_m4g1p"]
+
+[resource]
+script = ExtResource("1_m4g1p")
+types = Array[int]([0, 6])
+id = 760
+name = "Bewear"
+weight = 135.0
+height = 2.1
+abilities = Array[String](["FLUFFY", "KLUTZ"])
+hidden_abilities = Array[String](["UNNERVE"])
+catch_rate = 70.0
+specie_category = "Strong Arm"
+pokedex_description = "It waves its hands wildly in intimidation and warning. Life is over for anyone who doesn't run away as fast as possible."
+egg_groups = Array[String](["Field"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 175.0
+hatch_steps = 3840
+health_points = 120
+attack = 125
+defense = 80
+special_attack = 55
+special_defense = 60
+speed = 60

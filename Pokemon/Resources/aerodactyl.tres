@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bson66nadvpfn"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ebiua"]
+
+[resource]
+script = ExtResource("1_ebiua")
+types = Array[int]([12, 9])
+id = 142
+name = "Aerodactyl"
+weight = 59.0
+height = 1.8
+abilities = Array[String](["ROCKHEAD", "PRESSURE"])
+hidden_abilities = Array[String](["UNNERVE"])
+catch_rate = 45.0
+specie_category = "Fossil"
+pokedex_description = "Aerodactyl is a Pokémon from the age of dinosaurs. It was regenerated from DNA extracted from amber. It is imagined to have been the king of the skies."
+egg_groups = Array[String](["Flying"])
+generation = 1
+growth_rate = "Slow"
+base_exp = 180.0
+hatch_steps = 8960
+health_points = 80
+attack = 105
+defense = 65
+special_attack = 60
+special_defense = 75
+speed = 130

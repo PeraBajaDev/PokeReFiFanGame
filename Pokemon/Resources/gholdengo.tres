@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://brj7ugrk4ob5m"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_0rw1q"]
+
+[resource]
+script = ExtResource("1_0rw1q")
+types = Array[int]([16, 13])
+id = 1000
+name = "Gholdengo"
+weight = 30.0
+height = 1.2
+abilities = Array[String](["GOODASGOLD"])
+catch_rate = 45.0
+specie_category = "Coin Entity"
+pokedex_description = "Its body seems to be made up of 1,000 coins. This Pokémon gets along well with others and is quick to make friends with anybody."
+egg_groups = Array[String](["Undiscovered"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 275.0
+hatch_steps = 12800
+health_points = 87
+attack = 60
+defense = 95
+special_attack = 133
+special_defense = 91
+speed = 84

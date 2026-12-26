@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bw0moctfvgp0y"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_4mr5f"]
+
+[resource]
+script = ExtResource("1_4mr5f")
+types = Array[int]([0, 9])
+id = 519
+name = "Pidove"
+weight = 2.1
+height = 0.3
+abilities = Array[String](["BIGPECKS", "SUPERLUCK"])
+hidden_abilities = Array[String](["RIVALRY"])
+catch_rate = 255.0
+specie_category = "Tiny Pigeon"
+pokedex_description = "These Pokémon live in cities. They are accustomed to people. Flocks often gather in parks and plazas."
+egg_groups = Array[String](["Flying"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 53.0
+hatch_steps = 3840
+health_points = 50
+attack = 55
+defense = 50
+special_attack = 36
+special_defense = 30
+speed = 43

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cmmlfmd10gsnf"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_xaop7"]
+
+[resource]
+script = ExtResource("1_xaop7")
+types = Array[int]([15, 7])
+id = 904
+name = "Overqwil"
+weight = 60.5
+height = 2.5
+abilities = Array[String](["POISONPOINT", "SWIFTSWIM"])
+hidden_abilities = Array[String](["INTIMIDATE"])
+catch_rate = 45.0
+specie_category = "Pin Cluster"
+pokedex_description = "Overqwil's poisonous spikes will reflexively react even while Overqwil sleeps, stabbing any moving thing that approaches."
+egg_groups = Array[String](["Water2"])
+generation = 8
+growth_rate = "Medium"
+base_exp = 179.0
+hatch_steps = 5120
+health_points = 85
+attack = 115
+defense = 95
+special_attack = 65
+special_defense = 65
+speed = 85

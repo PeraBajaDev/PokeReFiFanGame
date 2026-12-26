@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bdiijiyh7wqpr"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_sppdr"]
+
+[resource]
+script = ExtResource("1_sppdr")
+types = Array[int]([6])
+id = 296
+name = "Makuhita"
+weight = 86.4
+height = 1.0
+abilities = Array[String](["THICKFAT", "GUTS"])
+hidden_abilities = Array[String](["SHEERFORCE"])
+catch_rate = 180.0
+specie_category = "Guts"
+pokedex_description = "It loves to toughen up its body above all else. If you hear quaking rumbles in a cave, it is the sound of Makuhita undertaking strenuous training."
+egg_groups = Array[String](["Humanlike"])
+generation = 3
+growth_rate = "Fluctuating"
+base_exp = 47.0
+hatch_steps = 5120
+health_points = 72
+attack = 60
+defense = 30
+special_attack = 20
+special_defense = 30
+speed = 25

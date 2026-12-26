@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://1jcmnhy41bea"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ewlws"]
+
+[resource]
+script = ExtResource("1_ewlws")
+types = Array[int]([8])
+id = 28
+name = "Sandslash"
+weight = 29.5
+height = 1.0
+abilities = Array[String](["SANDVEIL"])
+hidden_abilities = Array[String](["SANDRUSH"])
+catch_rate = 90.0
+specie_category = "Mouse"
+pokedex_description = "It curls up in a ball to protect itself from enemy attacks. It also curls up to prevent heatstroke during the daytime when temperatures rise sharply."
+egg_groups = Array[String](["Field"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 158.0
+hatch_steps = 5120
+health_points = 75
+attack = 100
+defense = 110
+special_attack = 45
+special_defense = 55
+speed = 65

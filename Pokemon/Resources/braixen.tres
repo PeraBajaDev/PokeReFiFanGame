@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://1ikhpuqome0r"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_n5hy2"]
+
+[resource]
+script = ExtResource("1_n5hy2")
+types = Array[int]([1])
+id = 654
+name = "Braixen"
+weight = 14.5
+height = 1.0
+abilities = Array[String](["BLAZE"])
+hidden_abilities = Array[String](["MAGICIAN"])
+catch_rate = 45.0
+specie_category = "Fox"
+pokedex_description = "When the twig is plucked from its tail, friction sets the twig alight. The flame is used to send signals to its allies."
+egg_groups = Array[String](["Field"])
+generation = 6
+growth_rate = "Parabolic"
+base_exp = 143.0
+hatch_steps = 5120
+health_points = 59
+attack = 59
+defense = 58
+special_attack = 90
+special_defense = 70
+speed = 73

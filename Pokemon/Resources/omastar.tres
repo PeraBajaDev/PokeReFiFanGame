@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bkw8kfutw5gng"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_f2ibh"]
+
+[resource]
+script = ExtResource("1_f2ibh")
+types = Array[int]([12, 2])
+id = 139
+name = "Omastar"
+weight = 35.0
+height = 1.0
+abilities = Array[String](["SWIFTSWIM", "SHELLARMOR"])
+hidden_abilities = Array[String](["WEAKARMOR"])
+catch_rate = 45.0
+specie_category = "Spiral"
+pokedex_description = "An Omastar uses its tentacles to capture its prey. It is believed to have become extinct because its shell grew too large, making its movements slow and ponderous."
+egg_groups = Array[String](["Water1", "Water3"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 173.0
+hatch_steps = 7680
+health_points = 70
+attack = 60
+defense = 125
+special_attack = 115
+special_defense = 70
+speed = 55

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://b6p643wls5l3e"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_bct6i"]
+
+[resource]
+script = ExtResource("1_bct6i")
+types = Array[int]([4, 6])
+id = 652
+name = "Chesnaught"
+weight = 90.0
+height = 1.6
+abilities = Array[String](["OVERGROW"])
+hidden_abilities = Array[String](["BULLETPROOF"])
+catch_rate = 45.0
+specie_category = "Spiny Armor"
+pokedex_description = "Its Tackle is forceful enough to flip a 50-ton tank. It shields its allies from danger with its own body."
+egg_groups = Array[String](["Field"])
+generation = 6
+growth_rate = "Parabolic"
+base_exp = 265.0
+hatch_steps = 5120
+health_points = 88
+attack = 107
+defense = 122
+special_attack = 74
+special_defense = 75
+speed = 64

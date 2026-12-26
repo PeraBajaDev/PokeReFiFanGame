@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://iysjgfbairnv"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_fagip"]
+
+[resource]
+script = ExtResource("1_fagip")
+types = Array[int]([8, 13])
+id = 867
+name = "Runerigus"
+weight = 66.6
+height = 1.6
+abilities = Array[String](["WANDERINGSPIRIT"])
+catch_rate = 90.0
+specie_category = "Grudge"
+pokedex_description = "A powerful curse was woven into an ancient painting. After absorbing the spirit of a Yamask, the painting began to move."
+egg_groups = Array[String](["Mineral", "Amorphous"])
+generation = 8
+growth_rate = "Medium"
+base_exp = 169.0
+hatch_steps = 6400
+health_points = 58
+attack = 95
+defense = 145
+special_attack = 50
+special_defense = 105
+speed = 30

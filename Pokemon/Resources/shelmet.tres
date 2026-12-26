@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cku7hplj1kb8w"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_64mhd"]
+
+[resource]
+script = ExtResource("1_64mhd")
+types = Array[int]([11])
+id = 616
+name = "Shelmet"
+weight = 7.7
+height = 0.4
+abilities = Array[String](["HYDRATION", "SHELLARMOR"])
+hidden_abilities = Array[String](["OVERCOAT"])
+catch_rate = 200.0
+specie_category = "Snail"
+pokedex_description = "It evolves when bathed in an electric-like energy along with Karrablast. The reason is still unknown."
+egg_groups = Array[String](["Bug"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 61.0
+hatch_steps = 3840
+health_points = 50
+attack = 40
+defense = 85
+special_attack = 40
+special_defense = 65
+speed = 25

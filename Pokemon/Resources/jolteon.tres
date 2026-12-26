@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://07vi482tnivj"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_tbcxw"]
+
+[resource]
+script = ExtResource("1_tbcxw")
+types = Array[int]([3])
+id = 135
+name = "Jolteon"
+weight = 24.5
+height = 0.8
+abilities = Array[String](["VOLTABSORB"])
+hidden_abilities = Array[String](["QUICKFEET"])
+catch_rate = 45.0
+specie_category = "Lightning"
+pokedex_description = "Its cells generate weak power that is amplified by its fur's static electricity to drop thunderbolts. The bristling fur is made of electrically charged needles."
+egg_groups = Array[String](["Field"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 184.0
+hatch_steps = 8960
+health_points = 65
+attack = 65
+defense = 60
+special_attack = 110
+special_defense = 95
+speed = 130

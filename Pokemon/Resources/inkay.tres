@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dom46hxqlt0oj"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_s41ea"]
+
+[resource]
+script = ExtResource("1_s41ea")
+types = Array[int]([15, 10])
+id = 686
+name = "Inkay"
+weight = 3.5
+height = 0.4
+abilities = Array[String](["CONTRARY", "SUCTIONCUPS"])
+hidden_abilities = Array[String](["INFILTRATOR"])
+catch_rate = 190.0
+specie_category = "Revolving"
+pokedex_description = "It flashes the light-emitting spots on its body, which drains its opponent's will to fight. It takes the opportunity to scuttle away and hide."
+egg_groups = Array[String](["Water1", "Water2"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 58.0
+hatch_steps = 5120
+health_points = 53
+attack = 54
+defense = 53
+special_attack = 37
+special_defense = 46
+speed = 45

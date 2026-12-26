@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cu0muh81ro2pa"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_mp06t"]
+
+[resource]
+script = ExtResource("1_mp06t")
+types = Array[int]([11])
+id = 919
+name = "Nymble"
+weight = 1.0
+height = 0.2
+abilities = Array[String](["SWARM"])
+hidden_abilities = Array[String](["TINTEDLENS"])
+catch_rate = 190.0
+specie_category = "Grasshopper"
+pokedex_description = "It has its third set of legs folded up. When it's in a tough spot, this Pokémon jumps over 30 feet using the strength of its legs."
+egg_groups = Array[String](["Bug"])
+generation = 9
+growth_rate = "Medium"
+base_exp = 42.0
+hatch_steps = 5120
+health_points = 33
+attack = 46
+defense = 40
+special_attack = 21
+special_defense = 25
+speed = 45

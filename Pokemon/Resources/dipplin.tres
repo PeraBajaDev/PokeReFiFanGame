@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cy4tprnqgmojj"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_lld3i"]
+
+[resource]
+script = ExtResource("1_lld3i")
+types = Array[int]([4, 14])
+id = 1011
+name = "Dipplin"
+weight = 4.4
+height = 0.4
+abilities = Array[String](["SUPERSWEETSYRUP", "GLUTTONY"])
+hidden_abilities = Array[String](["STICKYHOLD"])
+catch_rate = 45.0
+specie_category = "Candy Apple"
+pokedex_description = "The head sticking out belongs to the fore-wyrm, while the tail belongs to the core-wyrm. The two share one apple and help each other out."
+egg_groups = Array[String](["Grass", "Dragon"])
+generation = 9
+growth_rate = "Erratic"
+base_exp = 170.0
+hatch_steps = 5120
+health_points = 80
+attack = 80
+defense = 110
+special_attack = 95
+special_defense = 80
+speed = 40

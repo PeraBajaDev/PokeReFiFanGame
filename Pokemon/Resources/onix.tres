@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cnk5nvrome6js"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_o6k1c"]
+
+[resource]
+script = ExtResource("1_o6k1c")
+types = Array[int]([12, 8])
+id = 95
+name = "Onix"
+weight = 210.0
+height = 8.8
+abilities = Array[String](["ROCKHEAD", "STURDY"])
+hidden_abilities = Array[String](["WEAKARMOR"])
+catch_rate = 45.0
+specie_category = "Rock Snake"
+pokedex_description = "There is a magnet in its brain that prevents an Onix from losing direction while tunneling. As it grows older, its body becomes steadily rounder and smoother."
+egg_groups = Array[String](["Mineral"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 77.0
+hatch_steps = 6400
+health_points = 35
+attack = 45
+defense = 160
+special_attack = 30
+special_defense = 45
+speed = 70

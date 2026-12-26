@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://vy27vq7grful"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_nf0ni"]
+
+[resource]
+script = ExtResource("1_nf0ni")
+types = Array[int]([10])
+id = 575
+name = "Gothorita"
+weight = 18.0
+height = 0.7
+abilities = Array[String](["FRISK", "COMPETITIVE"])
+hidden_abilities = Array[String](["SHADOWTAG"])
+catch_rate = 100.0
+specie_category = "Manipulate"
+pokedex_description = "Starlight is the source of their power. At night, they mark star positions by using psychic power to float stones."
+egg_groups = Array[String](["Humanlike"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 137.0
+hatch_steps = 5120
+health_points = 60
+attack = 45
+defense = 70
+special_attack = 75
+special_defense = 85
+speed = 55

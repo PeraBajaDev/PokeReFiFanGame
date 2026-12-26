@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://73jaqwt3jpko"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_yndte"]
+
+[resource]
+script = ExtResource("1_yndte")
+types = Array[int]([16, 7])
+id = 965
+name = "Varoom"
+weight = 35.0
+height = 1.0
+abilities = Array[String](["OVERCOAT"])
+hidden_abilities = Array[String](["SLOWSTART"])
+catch_rate = 190.0
+specie_category = "Single-Cyl"
+pokedex_description = "The steel section is Varoom's actual body. This Pokémon clings to rocks and converts the minerals within into energy to fuel its activities."
+egg_groups = Array[String](["Mineral"])
+generation = 9
+growth_rate = "Medium"
+base_exp = 60.0
+hatch_steps = 5120
+health_points = 45
+attack = 70
+defense = 63
+special_attack = 30
+special_defense = 45
+speed = 47

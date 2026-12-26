@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cg1xirl1u57h0"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ftaa0"]
+
+[resource]
+script = ExtResource("1_ftaa0")
+types = Array[int]([4])
+id = 951
+name = "Capsakid"
+weight = 3.0
+height = 0.3
+abilities = Array[String](["CHLOROPHYLL", "INSOMNIA"])
+hidden_abilities = Array[String](["KLUTZ"])
+catch_rate = 190.0
+specie_category = "Spicy Pepper"
+pokedex_description = "The more sunlight this Pokémon bathes in, the more spicy chemicals are produced by its body, and thus the spicier its moves become."
+egg_groups = Array[String](["Grass"])
+generation = 9
+growth_rate = "Medium"
+base_exp = 61.0
+hatch_steps = 5120
+health_points = 50
+attack = 62
+defense = 40
+special_attack = 62
+special_defense = 40
+speed = 50

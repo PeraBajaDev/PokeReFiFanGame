@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dt15nw2j3kpdo"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_t2rap"]
+
+[resource]
+script = ExtResource("1_t2rap")
+types = Array[int]([10])
+id = 677
+name = "Espurr"
+weight = 3.5
+height = 0.3
+abilities = Array[String](["KEENEYE", "INFILTRATOR"])
+hidden_abilities = Array[String](["OWNTEMPO"])
+catch_rate = 190.0
+specie_category = "Restraint"
+pokedex_description = "The organ that emits its intense psychic power is sheltered by its ears to keep power from leaking out."
+egg_groups = Array[String](["Field"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 71.0
+hatch_steps = 5120
+health_points = 62
+attack = 48
+defense = 54
+special_attack = 63
+special_defense = 60
+speed = 68

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://8gt3jprskvlu"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_w4k6h"]
+
+[resource]
+script = ExtResource("1_w4k6h")
+types = Array[int]([13])
+id = 562
+name = "Yamask"
+weight = 1.5
+height = 0.5
+abilities = Array[String](["MUMMY"])
+catch_rate = 190.0
+specie_category = "Spirit"
+pokedex_description = "These Pokémon arose from the spirits of people interred in graves in past ages. Each retains memories of its former life."
+egg_groups = Array[String](["Mineral", "Amorphous"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 61.0
+hatch_steps = 6400
+health_points = 38
+attack = 30
+defense = 85
+special_attack = 55
+special_defense = 65
+speed = 30

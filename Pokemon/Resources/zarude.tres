@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://uw5h5dwkcmi1"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_772q3"]
+
+[resource]
+script = ExtResource("1_772q3")
+types = Array[int]([15, 4])
+id = 893
+name = "Zarude"
+weight = 70.0
+height = 1.8
+abilities = Array[String](["LEAFGUARD"])
+catch_rate = 3.0
+specie_category = "Rogue Monkey"
+pokedex_description = "Once the vines on Zarude's body tear off, they become nutrients in the soil. This helps the plants of the forest grow."
+egg_groups = Array[String](["Undiscovered"])
+generation = 8
+growth_rate = "Slow"
+base_exp = 300.0
+hatch_steps = 30720
+health_points = 105
+attack = 120
+defense = 105
+special_attack = 70
+special_defense = 95
+speed = 105

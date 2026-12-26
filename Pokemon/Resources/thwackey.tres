@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c6uwjhkxqtav2"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_fpa4y"]
+
+[resource]
+script = ExtResource("1_fpa4y")
+types = Array[int]([4])
+id = 811
+name = "Thwackey"
+weight = 14.0
+height = 0.7
+abilities = Array[String](["OVERGROW"])
+hidden_abilities = Array[String](["GRASSYSURGE"])
+catch_rate = 45.0
+specie_category = "Beat"
+pokedex_description = "When it's drumming out rapid beats in battle, it gets so caught up in the rhythm that it won't even notice that it's already knocked out its opponent."
+egg_groups = Array[String](["Field", "Grass"])
+generation = 8
+growth_rate = "Parabolic"
+base_exp = 147.0
+hatch_steps = 5120
+health_points = 70
+attack = 85
+defense = 70
+special_attack = 55
+special_defense = 60
+speed = 80

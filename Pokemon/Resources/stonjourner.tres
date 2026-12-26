@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://y6fljbws44vf"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_22frj"]
+
+[resource]
+script = ExtResource("1_22frj")
+types = Array[int]([12])
+id = 874
+name = "Stonjourner"
+weight = 520.0
+height = 2.5
+abilities = Array[String](["POWERSPOT"])
+catch_rate = 60.0
+specie_category = "Big Rock"
+pokedex_description = "Once a year, on a specific date and at a specific time, they gather out of nowhere and form up in a circle."
+egg_groups = Array[String](["Mineral"])
+generation = 8
+growth_rate = "Slow"
+base_exp = 165.0
+hatch_steps = 6400
+health_points = 100
+attack = 125
+defense = 135
+special_attack = 20
+special_defense = 20
+speed = 70

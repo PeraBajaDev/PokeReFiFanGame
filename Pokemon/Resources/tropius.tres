@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dlypapfi171ht"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_771ya"]
+
+[resource]
+script = ExtResource("1_771ya")
+types = Array[int]([4, 9])
+id = 357
+name = "Tropius"
+weight = 100.0
+height = 2.0
+abilities = Array[String](["CHLOROPHYLL", "SOLARPOWER"])
+hidden_abilities = Array[String](["HARVEST"])
+catch_rate = 200.0
+specie_category = "Fruit"
+pokedex_description = "It flies by flapping its broad leaves. The bunch of fruit that grows around its neck is deliciously sweet. In the spring, it scatters pollen from its neck."
+egg_groups = Array[String](["Monster", "Grass"])
+generation = 3
+growth_rate = "Slow"
+base_exp = 161.0
+hatch_steps = 6400
+health_points = 99
+attack = 68
+defense = 83
+special_attack = 72
+special_defense = 87
+speed = 51

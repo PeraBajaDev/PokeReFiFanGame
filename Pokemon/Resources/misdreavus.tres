@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bb67e6ljjeedq"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_bemht"]
+
+[resource]
+script = ExtResource("1_bemht")
+types = Array[int]([13])
+id = 200
+name = "Misdreavus"
+weight = 1.0
+height = 0.7
+abilities = Array[String](["LEVITATE"])
+catch_rate = 45.0
+specie_category = "Screech"
+pokedex_description = "A Misdreavus frightens people with a creepy, sobbing cry. It apparently uses its red spheres to absorb the fear of foes as its nutrition."
+egg_groups = Array[String](["Amorphous"])
+generation = 2
+growth_rate = "Fast"
+base_exp = 87.0
+hatch_steps = 6400
+health_points = 60
+attack = 60
+defense = 60
+special_attack = 85
+special_defense = 85
+speed = 85

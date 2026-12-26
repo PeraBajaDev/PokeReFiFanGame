@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dnets7v727i7q"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_lgu36"]
+
+[resource]
+script = ExtResource("1_lgu36")
+types = Array[int]([2, 8])
+id = 537
+name = "Seismitoad"
+weight = 62.0
+height = 1.5
+abilities = Array[String](["SWIFTSWIM", "POISONTOUCH"])
+hidden_abilities = Array[String](["WATERABSORB"])
+catch_rate = 45.0
+specie_category = "Vibration"
+pokedex_description = "It increases the power of its punches by vibrating the bumps on its fists. It can turn a boulder to rubble with one punch."
+egg_groups = Array[String](["Water1"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 255.0
+hatch_steps = 5120
+health_points = 105
+attack = 95
+defense = 75
+special_attack = 85
+special_defense = 75
+speed = 74

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://wb12egghxd4i"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_2313w"]
+
+[resource]
+script = ExtResource("1_2313w")
+types = Array[int]([11, 3])
+id = 596
+name = "Galvantula"
+weight = 14.3
+height = 0.8
+abilities = Array[String](["COMPOUNDEYES", "UNNERVE"])
+hidden_abilities = Array[String](["SWARM"])
+catch_rate = 75.0
+specie_category = "EleSpider"
+pokedex_description = "They employ an electrically charged web to trap their prey. While it is immobilized by shock, they leisurely consume it."
+egg_groups = Array[String](["Bug"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 165.0
+hatch_steps = 5120
+health_points = 70
+attack = 77
+defense = 60
+special_attack = 97
+special_defense = 60
+speed = 108

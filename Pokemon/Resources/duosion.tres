@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cyectskeomkmo"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_2s4q2"]
+
+[resource]
+script = ExtResource("1_2s4q2")
+types = Array[int]([10])
+id = 578
+name = "Duosion"
+weight = 8.0
+height = 0.6
+abilities = Array[String](["OVERCOAT", "MAGICGUARD"])
+hidden_abilities = Array[String](["REGENERATOR"])
+catch_rate = 100.0
+specie_category = "Mitosis"
+pokedex_description = "When their brains, now divided in two, are thinking the same thoughts, these Pokémon exhibit their maximum power."
+egg_groups = Array[String](["Amorphous"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 130.0
+hatch_steps = 5120
+health_points = 65
+attack = 40
+defense = 50
+special_attack = 125
+special_defense = 60
+speed = 30

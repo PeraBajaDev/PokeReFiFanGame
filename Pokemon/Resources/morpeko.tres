@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://b0bpiaawpcrp8"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_eehew"]
+
+[resource]
+script = ExtResource("1_eehew")
+types = Array[int]([3, 15])
+id = 877
+name = "Morpeko"
+weight = 3.0
+height = 0.3
+abilities = Array[String](["HUNGERSWITCH"])
+catch_rate = 180.0
+specie_category = "Two-Sided"
+pokedex_description = "As it eats the seeds stored up in its pocket-like pouches, this Pokémon is not just satisfying its constant hunger. It's also generating electricity."
+egg_groups = Array[String](["Field", "Fairy"])
+generation = 8
+growth_rate = "Medium"
+base_exp = 153.0
+hatch_steps = 2560
+health_points = 58
+attack = 95
+defense = 58
+special_attack = 70
+special_defense = 58
+speed = 97

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://jwlt5bmxdwid"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_tkbt0"]
+
+[resource]
+script = ExtResource("1_tkbt0")
+types = Array[int]([1, 7])
+id = 994
+name = "Iron Moth"
+weight = 36.0
+height = 1.2
+abilities = Array[String](["QUARKDRIVE"])
+catch_rate = 30.0
+specie_category = "Paradox"
+pokedex_description = "This Pokémon resembles an unknown object described in a paranormal magazine as a UFO sent to observe humanity."
+egg_groups = Array[String](["Undiscovered"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 285.0
+hatch_steps = 12800
+health_points = 80
+attack = 70
+defense = 60
+special_attack = 140
+special_defense = 110
+speed = 110

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cahvrn6sgd4kb"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_nnc71"]
+
+[resource]
+script = ExtResource("1_nnc71")
+types = Array[int]([5, 2])
+id = 991
+name = "Iron Bundle"
+weight = 11.0
+height = 0.6
+abilities = Array[String](["QUARKDRIVE"])
+catch_rate = 50.0
+specie_category = "Paradox"
+pokedex_description = "Its shape is similar to a robot featured in a paranormal magazine article. The robot was said to have been created by an ancient civilization."
+egg_groups = Array[String](["Undiscovered"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 285.0
+hatch_steps = 12800
+health_points = 56
+attack = 80
+defense = 114
+special_attack = 124
+special_defense = 60
+speed = 136

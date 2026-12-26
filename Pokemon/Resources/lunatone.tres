@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://g8peav3od22i"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ufg2t"]
+
+[resource]
+script = ExtResource("1_ufg2t")
+types = Array[int]([12, 10])
+id = 337
+name = "Lunatone"
+weight = 168.0
+height = 1.0
+abilities = Array[String](["LEVITATE"])
+catch_rate = 45.0
+specie_category = "Meteorite"
+pokedex_description = "It becomes very active on the night of a full moon. This Pokémon was first discovered 40 years ago at the site of a meteor strike."
+egg_groups = Array[String](["Mineral"])
+generation = 3
+growth_rate = "Fast"
+base_exp = 161.0
+hatch_steps = 6400
+health_points = 90
+attack = 55
+defense = 65
+special_attack = 95
+special_defense = 85
+speed = 70

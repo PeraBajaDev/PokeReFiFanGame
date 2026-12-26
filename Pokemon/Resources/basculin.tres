@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://crsuhkbjg1w1"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_qlkns"]
+
+[resource]
+script = ExtResource("1_qlkns")
+types = Array[int]([2])
+id = 550
+name = "Basculin"
+weight = 18.0
+height = 1.0
+abilities = Array[String](["RECKLESS", "ADAPTABILITY"])
+hidden_abilities = Array[String](["MOLDBREAKER"])
+catch_rate = 25.0
+specie_category = "Hostile"
+pokedex_description = "Savage, violent Pokémon, red and blue Basculin are always fighting each other over territory."
+egg_groups = Array[String](["Water2"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 161.0
+hatch_steps = 10240
+health_points = 70
+attack = 92
+defense = 65
+special_attack = 80
+special_defense = 55
+speed = 98

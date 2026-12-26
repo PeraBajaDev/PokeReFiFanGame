@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://q0anq1xyskxm"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_mjs0f"]
+
+[resource]
+script = ExtResource("1_mjs0f")
+types = Array[int]([13, 4])
+id = 781
+name = "Dhelmise"
+weight = 210.0
+height = 3.9
+abilities = Array[String](["STEELWORKER"])
+catch_rate = 25.0
+specie_category = "Sea Creeper"
+pokedex_description = "The soul of seaweed adrift in the waves became reborn as this Pokémon. It maintains itself with new infusions of seabed detritus and seaweed."
+egg_groups = Array[String](["Mineral"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 181.0
+hatch_steps = 6400
+health_points = 70
+attack = 131
+defense = 100
+special_attack = 86
+special_defense = 90
+speed = 40

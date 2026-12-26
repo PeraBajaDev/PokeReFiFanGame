@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cw6y88jgnr5q4"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_h5lj8"]
+
+[resource]
+script = ExtResource("1_h5lj8")
+types = Array[int]([12])
+id = 934
+name = "Garganacl"
+weight = 240.0
+height = 2.3
+abilities = Array[String](["PURIFYINGSALT", "STURDY"])
+hidden_abilities = Array[String](["CLEARBODY"])
+catch_rate = 45.0
+specie_category = "Rock Salt"
+pokedex_description = "Garganacl will rub its fingertips together and sprinkle injured Pokémon with salt. Even severe wounds will promptly heal afterward."
+egg_groups = Array[String](["Mineral"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 250.0
+hatch_steps = 5120
+health_points = 100
+attack = 100
+defense = 130
+special_attack = 45
+special_defense = 90
+speed = 35

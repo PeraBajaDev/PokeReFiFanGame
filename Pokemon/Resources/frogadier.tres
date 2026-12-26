@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://0b7qkr3aqoxr"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_x75mn"]
+
+[resource]
+script = ExtResource("1_x75mn")
+types = Array[int]([2])
+id = 657
+name = "Frogadier"
+weight = 10.9
+height = 0.6
+abilities = Array[String](["TORRENT"])
+hidden_abilities = Array[String](["PROTEAN"])
+catch_rate = 45.0
+specie_category = "Bubble Frog"
+pokedex_description = "It can throw bubble-covered pebbles with precise control, hitting empty cans up to a hundred feet away."
+egg_groups = Array[String](["Water1"])
+generation = 6
+growth_rate = "Parabolic"
+base_exp = 142.0
+hatch_steps = 5120
+health_points = 54
+attack = 63
+defense = 52
+special_attack = 83
+special_defense = 56
+speed = 97

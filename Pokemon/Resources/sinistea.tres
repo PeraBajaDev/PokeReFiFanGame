@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cwg86tgb1w0mx"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_4wrty"]
+
+[resource]
+script = ExtResource("1_4wrty")
+types = Array[int]([13])
+id = 854
+name = "Sinistea"
+weight = 0.2
+height = 0.1
+abilities = Array[String](["WEAKARMOR"])
+hidden_abilities = Array[String](["CURSEDBODY"])
+catch_rate = 120.0
+specie_category = "Black Tea"
+pokedex_description = "The teacup in which this Pokémon makes its home is a famous piece of antique tableware. Many forgeries are in circulation."
+egg_groups = Array[String](["Mineral", "Amorphous"])
+generation = 8
+growth_rate = "Medium"
+base_exp = 62.0
+hatch_steps = 5120
+health_points = 40
+attack = 45
+defense = 45
+special_attack = 74
+special_defense = 54
+speed = 50

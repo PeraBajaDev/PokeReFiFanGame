@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://xsrayuxedvak"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_vw5as"]
+
+[resource]
+script = ExtResource("1_vw5as")
+types = Array[int]([11, 6])
+id = 794
+name = "Buzzwole"
+weight = 333.6
+height = 2.4
+abilities = Array[String](["BEASTBOOST"])
+catch_rate = 45.0
+specie_category = "Swollen"
+pokedex_description = "This Ultra Beast appeared from another world. It shows off its body, but whether that display is a boast or a threat remains unclear."
+egg_groups = Array[String](["Undiscovered"])
+generation = 7
+growth_rate = "Slow"
+base_exp = 285.0
+hatch_steps = 30720
+health_points = 107
+attack = 139
+defense = 139
+special_attack = 53
+special_defense = 53
+speed = 79

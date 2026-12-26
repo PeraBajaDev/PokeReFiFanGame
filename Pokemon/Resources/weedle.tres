@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://ccis7q7alpvoq"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_w0s7s"]
+
+[resource]
+script = ExtResource("1_w0s7s")
+types = Array[int]([11, 7])
+id = 13
+name = "Weedle"
+weight = 3.2
+height = 0.3
+abilities = Array[String](["SHIELDDUST"])
+hidden_abilities = Array[String](["RUNAWAY"])
+catch_rate = 255.0
+specie_category = "Hairy Bug"
+pokedex_description = "A Weedle has an extremely acute sense of smell. It distinguishes its favorite kinds of leaves from those it dislikes by sniffing with its big red proboscis (nose)."
+egg_groups = Array[String](["Bug"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 39.0
+hatch_steps = 3840
+health_points = 40
+attack = 35
+defense = 30
+special_attack = 20
+special_defense = 20
+speed = 50

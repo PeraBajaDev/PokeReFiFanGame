@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bccaoflua6ppu"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_sghfn"]
+
+[resource]
+script = ExtResource("1_sghfn")
+types = Array[int]([1, 6])
+id = 256
+name = "Combusken"
+weight = 19.5
+height = 0.9
+abilities = Array[String](["BLAZE"])
+hidden_abilities = Array[String](["SPEEDBOOST"])
+catch_rate = 45.0
+specie_category = "Young Fowl"
+pokedex_description = "It lashes out with 10 kicks per second. Its strong fighting instinct compels it to keep up its offensive until the opponent gives up."
+egg_groups = Array[String](["Field"])
+generation = 3
+growth_rate = "Parabolic"
+base_exp = 142.0
+hatch_steps = 5120
+health_points = 60
+attack = 85
+defense = 60
+special_attack = 85
+special_defense = 60
+speed = 55

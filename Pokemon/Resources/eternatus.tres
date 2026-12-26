@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cwsxuv2o5kjx8"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_wofa7"]
+
+[resource]
+script = ExtResource("1_wofa7")
+types = Array[int]([7, 14])
+id = 890
+name = "Eternatus"
+weight = 950.0
+height = 20.0
+abilities = Array[String](["PRESSURE"])
+catch_rate = 255.0
+specie_category = "Gigantic"
+pokedex_description = "The core on its chest absorbs energy emanating from the lands of the Galar region. This energy is what allows Eternatus to stay active."
+egg_groups = Array[String](["Undiscovered"])
+generation = 8
+growth_rate = "Slow"
+base_exp = 345.0
+hatch_steps = 30720
+health_points = 140
+attack = 85
+defense = 95
+special_attack = 145
+special_defense = 95
+speed = 130

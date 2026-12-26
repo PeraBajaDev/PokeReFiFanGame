@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://de8m34nnxu8c8"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_x7qxc"]
+
+[resource]
+script = ExtResource("1_x7qxc")
+types = Array[int]([16, 7])
+id = 966
+name = "Revavroom"
+weight = 120.0
+height = 1.8
+abilities = Array[String](["OVERCOAT"])
+hidden_abilities = Array[String](["FILTER"])
+catch_rate = 75.0
+specie_category = "Multi-Cyl"
+pokedex_description = "Revavroom viciously threatens others with the sound of its exhaust. It sticks its tongue out from its cylindrical mouth and sprays toxic fluids."
+egg_groups = Array[String](["Mineral"])
+generation = 9
+growth_rate = "Medium"
+base_exp = 175.0
+hatch_steps = 5120
+health_points = 80
+attack = 119
+defense = 90
+special_attack = 54
+special_defense = 67
+speed = 90

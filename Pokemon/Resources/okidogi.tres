@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://s505wt4up20v"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_jrmar"]
+
+[resource]
+script = ExtResource("1_jrmar")
+types = Array[int]([7, 6])
+id = 1014
+name = "Okidogi"
+weight = 92.2
+height = 1.8
+abilities = Array[String](["TOXICCHAIN"])
+hidden_abilities = Array[String](["GUARDDOG"])
+catch_rate = 3.0
+specie_category = "Retainer"
+pokedex_description = "Okidogi is a ruffian with a short temper. It can pulverize anything by swinging around the chain on its neck."
+egg_groups = Array[String](["Undiscovered"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 278.0
+hatch_steps = 30720
+health_points = 88
+attack = 128
+defense = 115
+special_attack = 58
+special_defense = 86
+speed = 80

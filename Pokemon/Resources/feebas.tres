@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://buepwhvqnc3ei"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_dqujj"]
+
+[resource]
+script = ExtResource("1_dqujj")
+types = Array[int]([2])
+id = 349
+name = "Feebas"
+weight = 7.4
+height = 0.6
+abilities = Array[String](["SWIFTSWIM", "OBLIVIOUS"])
+hidden_abilities = Array[String](["ADAPTABILITY"])
+catch_rate = 255.0
+specie_category = "Fish"
+pokedex_description = "Feebas live in ponds that are heavily infested with weeds. Because of its hopelessly shabby appearance, it seems as if few trainers raise it."
+egg_groups = Array[String](["Water1", "Dragon"])
+generation = 3
+growth_rate = "Erratic"
+base_exp = 40.0
+hatch_steps = 5120
+health_points = 20
+attack = 15
+defense = 20
+special_attack = 10
+special_defense = 55
+speed = 80

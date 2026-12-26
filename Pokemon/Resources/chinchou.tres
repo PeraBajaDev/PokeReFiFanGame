@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://b7rv0l8dm81mb"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_yc5h5"]
+
+[resource]
+script = ExtResource("1_yc5h5")
+types = Array[int]([2, 3])
+id = 170
+name = "Chinchou"
+weight = 12.0
+height = 0.5
+abilities = Array[String](["VOLTABSORB", "ILLUMINATE"])
+hidden_abilities = Array[String](["WATERABSORB"])
+catch_rate = 190.0
+specie_category = "Angler"
+pokedex_description = "When it senses danger, it discharges positive and negative electricity from its two antennae. It lives in depths beyond sunlight's reach."
+egg_groups = Array[String](["Water2"])
+generation = 2
+growth_rate = "Slow"
+base_exp = 66.0
+hatch_steps = 5120
+health_points = 75
+attack = 38
+defense = 38
+special_attack = 56
+special_defense = 56
+speed = 67

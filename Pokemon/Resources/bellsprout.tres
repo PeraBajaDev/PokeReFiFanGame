@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bssryqgop1jas"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_y4u75"]
+
+[resource]
+script = ExtResource("1_y4u75")
+types = Array[int]([4, 7])
+id = 69
+name = "Bellsprout"
+weight = 4.0
+height = 0.7
+abilities = Array[String](["CHLOROPHYLL"])
+hidden_abilities = Array[String](["GLUTTONY"])
+catch_rate = 255.0
+specie_category = "Flower"
+pokedex_description = "A Bellsprout's thin and flexible body lets it bend and sway to avoid any attack, however strong it may be. From its mouth, it leaks a fluid that melts even iron."
+egg_groups = Array[String](["Grass"])
+generation = 1
+growth_rate = "Parabolic"
+base_exp = 60.0
+hatch_steps = 5120
+health_points = 50
+attack = 75
+defense = 35
+special_attack = 70
+special_defense = 30
+speed = 40

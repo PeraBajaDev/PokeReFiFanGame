@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dyaq8l1wvglwv"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_jyhpd"]
+
+[resource]
+script = ExtResource("1_jyhpd")
+types = Array[int]([8])
+id = 449
+name = "Hippopotas"
+weight = 49.5
+height = 0.8
+abilities = Array[String](["SANDSTREAM"])
+hidden_abilities = Array[String](["SANDFORCE"])
+catch_rate = 140.0
+specie_category = "Hippo"
+pokedex_description = "It lives in arid places. Instead of perspiration, it expels grainy sand from its body."
+egg_groups = Array[String](["Field"])
+generation = 4
+growth_rate = "Slow"
+base_exp = 66.0
+hatch_steps = 7680
+health_points = 68
+attack = 72
+defense = 78
+special_attack = 38
+special_defense = 42
+speed = 32

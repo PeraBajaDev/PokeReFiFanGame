@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bmwei8pwtg11s"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_82r8o"]
+
+[resource]
+script = ExtResource("1_82r8o")
+types = Array[int]([15, 4])
+id = 1001
+name = "Wo-Chien"
+weight = 74.2
+height = 1.5
+abilities = Array[String](["TABLETSOFRUIN"])
+catch_rate = 6.0
+specie_category = "Ruinous"
+pokedex_description = "It drains the life-force from vegetation, causing nearby forests to instantly wither and fields to turn barren."
+egg_groups = Array[String](["Undiscovered"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 285.0
+hatch_steps = 12800
+health_points = 85
+attack = 85
+defense = 100
+special_attack = 95
+special_defense = 135
+speed = 70

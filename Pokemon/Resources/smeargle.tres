@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://db14d3t1b4ube"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_cams6"]
+
+[resource]
+script = ExtResource("1_cams6")
+types = Array[int]([0])
+id = 235
+name = "Smeargle"
+weight = 58.0
+height = 1.2
+abilities = Array[String](["OWNTEMPO", "TECHNICIAN"])
+hidden_abilities = Array[String](["MOODY"])
+catch_rate = 45.0
+specie_category = "Painter"
+pokedex_description = "A Smeargle marks its territory using a fluid that leaks out from the tip of its tail. About 5,000 different marks left by this Pokémon have been found."
+egg_groups = Array[String](["Field"])
+generation = 2
+growth_rate = "Fast"
+base_exp = 88.0
+hatch_steps = 5120
+health_points = 55
+attack = 20
+defense = 35
+special_attack = 20
+special_defense = 45
+speed = 75

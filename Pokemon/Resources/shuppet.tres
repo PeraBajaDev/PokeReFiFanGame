@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cvop4ty4142np"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_pjpts"]
+
+[resource]
+script = ExtResource("1_pjpts")
+types = Array[int]([13])
+id = 353
+name = "Shuppet"
+weight = 2.3
+height = 0.6
+abilities = Array[String](["INSOMNIA", "FRISK"])
+hidden_abilities = Array[String](["CURSEDBODY"])
+catch_rate = 225.0
+specie_category = "Puppet"
+pokedex_description = "This Pokémon roams about deep in the night seeking such negative emotions as grudges and envy. It retreats to its nest when the sun begins to rise."
+egg_groups = Array[String](["Amorphous"])
+generation = 3
+growth_rate = "Fast"
+base_exp = 59.0
+hatch_steps = 6400
+health_points = 44
+attack = 75
+defense = 35
+special_attack = 63
+special_defense = 33
+speed = 45

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://ccvnq6pbjvsfb"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_vxi7y"]
+
+[resource]
+script = ExtResource("1_vxi7y")
+types = Array[int]([15])
+id = 828
+name = "Thievul"
+weight = 19.9
+height = 1.2
+abilities = Array[String](["RUNAWAY", "UNBURDEN"])
+hidden_abilities = Array[String](["STAKEOUT"])
+catch_rate = 127.0
+specie_category = "Fox"
+pokedex_description = "It secretly marks potential targets with a scent. By following the scent, it stalks its targets and steals from them when they least expect it."
+egg_groups = Array[String](["Field"])
+generation = 8
+growth_rate = "Fast"
+base_exp = 159.0
+hatch_steps = 3840
+health_points = 70
+attack = 58
+defense = 58
+special_attack = 87
+special_defense = 92
+speed = 90

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://3173i7c8nwt3"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_rji1v"]
+
+[resource]
+script = ExtResource("1_rji1v")
+types = Array[int]([7, 1])
+id = 758
+name = "Salazzle"
+weight = 22.2
+height = 1.2
+abilities = Array[String](["CORROSION"])
+hidden_abilities = Array[String](["OBLIVIOUS"])
+catch_rate = 45.0
+specie_category = "Toxic Lizard"
+pokedex_description = "Filled with pheromones, its poisonous gas can be diluted to use in the production of luscious perfumes."
+egg_groups = Array[String](["Monster", "Dragon"])
+generation = 7
+growth_rate = "Medium"
+base_exp = 168.0
+hatch_steps = 5120
+health_points = 68
+attack = 64
+defense = 60
+special_attack = 111
+special_defense = 60
+speed = 117

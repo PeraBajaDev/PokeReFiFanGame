@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://d2hrfeavjdkc6"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_a052d"]
+
+[resource]
+script = ExtResource("1_a052d")
+types = Array[int]([3, 9])
+id = 940
+name = "Wattrel"
+weight = 3.6
+height = 0.4
+abilities = Array[String](["WINDPOWER", "VOLTABSORB"])
+hidden_abilities = Array[String](["COMPETITIVE"])
+catch_rate = 180.0
+specie_category = "Storm Petrel"
+pokedex_description = "When its wings catch the wind, the bones within produce electricity. This Pokémon dives into the ocean, catching prey by electrocuting them."
+egg_groups = Array[String](["Water1", "Flying"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 56.0
+hatch_steps = 5120
+health_points = 40
+attack = 40
+defense = 35
+special_attack = 55
+special_defense = 40
+speed = 70

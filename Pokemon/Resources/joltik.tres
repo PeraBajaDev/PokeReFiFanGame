@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://b66iark7ldfna"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_13jpa"]
+
+[resource]
+script = ExtResource("1_13jpa")
+types = Array[int]([11, 3])
+id = 595
+name = "Joltik"
+weight = 0.6
+height = 0.1
+abilities = Array[String](["COMPOUNDEYES", "UNNERVE"])
+hidden_abilities = Array[String](["SWARM"])
+catch_rate = 190.0
+specie_category = "Attaching"
+pokedex_description = "They attach themselves to large-bodied Pokémon and absorb static electricity, which they store in an electric pouch."
+egg_groups = Array[String](["Bug"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 64.0
+hatch_steps = 5120
+health_points = 50
+attack = 47
+defense = 50
+special_attack = 57
+special_defense = 50
+speed = 65

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cs6hppo5okcbm"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_fvphk"]
+
+[resource]
+script = ExtResource("1_fvphk")
+types = Array[int]([1])
+id = 78
+name = "Rapidash"
+weight = 95.0
+height = 1.7
+abilities = Array[String](["RUNAWAY", "FLASHFIRE"])
+hidden_abilities = Array[String](["FLAMEBODY"])
+catch_rate = 60.0
+specie_category = "Fire Horse"
+pokedex_description = "It usually canters casually in the fields and plains. But once a Rapidash turns serious, its fiery manes flare and blaze as it gallops its way up to 150 mph."
+egg_groups = Array[String](["Field"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 175.0
+hatch_steps = 5120
+health_points = 65
+attack = 100
+defense = 70
+special_attack = 80
+special_defense = 80
+speed = 105

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bmb8i5se6ug1n"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_fgh17"]
+
+[resource]
+script = ExtResource("1_fgh17")
+types = Array[int]([12, 16])
+id = 410
+name = "Shieldon"
+weight = 57.0
+height = 0.5
+abilities = Array[String](["STURDY"])
+hidden_abilities = Array[String](["SOUNDPROOF"])
+catch_rate = 45.0
+specie_category = "Shield"
+pokedex_description = "A Pokémon that lived in jungles around 100 million years ago. Its facial hide is extremely hard."
+egg_groups = Array[String](["Monster"])
+generation = 4
+growth_rate = "Erratic"
+base_exp = 70.0
+hatch_steps = 7680
+health_points = 30
+attack = 42
+defense = 118
+special_attack = 42
+special_defense = 88
+speed = 30

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://tc5d76shy50c"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_cfhgv"]
+
+[resource]
+script = ExtResource("1_cfhgv")
+types = Array[int]([10])
+id = 196
+name = "Espeon"
+weight = 26.5
+height = 0.9
+abilities = Array[String](["SYNCHRONIZE"])
+hidden_abilities = Array[String](["MAGICBOUNCE"])
+catch_rate = 45.0
+specie_category = "Sun"
+pokedex_description = "An Espeon is extremely loyal to any trainer it considers to be worthy. It is said to have developed precognitive powers to protect its trainer from harm."
+egg_groups = Array[String](["Field"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 184.0
+hatch_steps = 8960
+health_points = 65
+attack = 65
+defense = 60
+special_attack = 130
+special_defense = 95
+speed = 110

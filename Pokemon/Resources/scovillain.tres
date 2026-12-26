@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bl7sc7usxjauu"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_dpywh"]
+
+[resource]
+script = ExtResource("1_dpywh")
+types = Array[int]([4, 1])
+id = 952
+name = "Scovillain"
+weight = 15.0
+height = 0.9
+abilities = Array[String](["CHLOROPHYLL", "INSOMNIA"])
+hidden_abilities = Array[String](["MOODY"])
+catch_rate = 75.0
+specie_category = "Spicy Pepper"
+pokedex_description = "The red head converts spicy chemicals into fire energy and blasts the surrounding area with a super spicy stream of flame."
+egg_groups = Array[String](["Grass"])
+generation = 9
+growth_rate = "Medium"
+base_exp = 170.0
+hatch_steps = 5120
+health_points = 65
+attack = 108
+defense = 65
+special_attack = 108
+special_defense = 65
+speed = 75

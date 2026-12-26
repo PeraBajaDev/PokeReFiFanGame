@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dfgsbno3ffqbh"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_vjpy3"]
+
+[resource]
+script = ExtResource("1_vjpy3")
+types = Array[int]([12, 8])
+id = 75
+name = "Graveler"
+weight = 105.0
+height = 1.0
+abilities = Array[String](["ROCKHEAD", "STURDY"])
+hidden_abilities = Array[String](["SANDVEIL"])
+catch_rate = 120.0
+specie_category = "Rock"
+pokedex_description = "They descend from mountains by tumbling down steep slopes. They are so brutal, they smash aside obstructing trees and huge boulders with thunderous tackles."
+egg_groups = Array[String](["Mineral"])
+generation = 1
+growth_rate = "Parabolic"
+base_exp = 137.0
+hatch_steps = 3840
+health_points = 55
+attack = 95
+defense = 115
+special_attack = 45
+special_defense = 45
+speed = 35

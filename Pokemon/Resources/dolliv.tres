@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://ce55pvk4ijx28"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ulcac"]
+
+[resource]
+script = ExtResource("1_ulcac")
+types = Array[int]([4, 0])
+id = 929
+name = "Dolliv"
+weight = 11.9
+height = 0.6
+abilities = Array[String](["EARLYBIRD"])
+hidden_abilities = Array[String](["HARVEST"])
+catch_rate = 120.0
+specie_category = "Olive"
+pokedex_description = "It basks in the sun to its heart's content until the fruits on its head ripen. After that, Dolliv departs from human settlements and goes on a journey."
+egg_groups = Array[String](["Grass"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 124.0
+hatch_steps = 5120
+health_points = 52
+attack = 53
+defense = 60
+special_attack = 78
+special_defense = 78
+speed = 33

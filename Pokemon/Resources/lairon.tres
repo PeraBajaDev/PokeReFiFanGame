@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://b34ltu2pv4fgk"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_fnngt"]
+
+[resource]
+script = ExtResource("1_fnngt")
+types = Array[int]([16, 12])
+id = 305
+name = "Lairon"
+weight = 120.0
+height = 0.9
+abilities = Array[String](["STURDY", "ROCKHEAD"])
+hidden_abilities = Array[String](["HEAVYMETAL"])
+catch_rate = 90.0
+specie_category = "Iron Armor"
+pokedex_description = "When two Lairon meet in the wild, they fight for territory by bashing into each other with their steel bodies. The sound of their collision carries for miles."
+egg_groups = Array[String](["Monster"])
+generation = 3
+growth_rate = "Slow"
+base_exp = 151.0
+hatch_steps = 8960
+health_points = 60
+attack = 90
+defense = 140
+special_attack = 50
+special_defense = 50
+speed = 40

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://8j12bnwh3m2q"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_cnmm7"]
+
+[resource]
+script = ExtResource("1_cnmm7")
+types = Array[int]([6])
+id = 539
+name = "Sawk"
+weight = 51.0
+height = 1.4
+abilities = Array[String](["STURDY", "INNERFOCUS"])
+hidden_abilities = Array[String](["MOLDBREAKER"])
+catch_rate = 45.0
+specie_category = "Karate"
+pokedex_description = "Tying their belts gets them pumped and makes their punches more destructive. Disturbing their training angers them."
+egg_groups = Array[String](["Humanlike"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 163.0
+hatch_steps = 5120
+health_points = 75
+attack = 125
+defense = 75
+special_attack = 30
+special_defense = 75
+speed = 85

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://yuw2vffiyswy"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_wnw0s"]
+
+[resource]
+script = ExtResource("1_wnw0s")
+types = Array[int]([2])
+id = 833
+name = "Chewtle"
+weight = 8.5
+height = 0.3
+abilities = Array[String](["STRONGJAW", "SHELLARMOR"])
+hidden_abilities = Array[String](["SWIFTSWIM"])
+catch_rate = 255.0
+specie_category = "Snapping"
+pokedex_description = "It starts off battles by attacking with its rock-hard horn, but as soon as the opponent flinches, this Pokémon bites down and never lets go."
+egg_groups = Array[String](["Monster", "Water1"])
+generation = 8
+growth_rate = "Medium"
+base_exp = 57.0
+hatch_steps = 5120
+health_points = 50
+attack = 64
+defense = 50
+special_attack = 38
+special_defense = 38
+speed = 44

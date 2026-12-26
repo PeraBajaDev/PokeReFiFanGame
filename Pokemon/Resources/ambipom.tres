@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://4l4kovs77n1w"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_mn7oo"]
+
+[resource]
+script = ExtResource("1_mn7oo")
+types = Array[int]([0])
+id = 424
+name = "Ambipom"
+weight = 20.3
+height = 1.2
+abilities = Array[String](["TECHNICIAN", "PICKUP"])
+hidden_abilities = Array[String](["SKILLLINK"])
+catch_rate = 45.0
+specie_category = "Long Tail"
+pokedex_description = "To eat, it deftly shucks nuts with its two tails. It rarely uses its arms now."
+egg_groups = Array[String](["Field"])
+generation = 4
+growth_rate = "Fast"
+base_exp = 169.0
+hatch_steps = 5120
+health_points = 75
+attack = 100
+defense = 66
+special_attack = 60
+special_defense = 66
+speed = 115

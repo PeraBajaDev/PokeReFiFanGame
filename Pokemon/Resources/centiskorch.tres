@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://ddfl70p1md1h3"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_4gero"]
+
+[resource]
+script = ExtResource("1_4gero")
+types = Array[int]([1, 11])
+id = 851
+name = "Centiskorch"
+weight = 120.0
+height = 3.0
+abilities = Array[String](["FLASHFIRE", "WHITESMOKE"])
+hidden_abilities = Array[String](["FLAMEBODY"])
+catch_rate = 75.0
+specie_category = "Radiator"
+pokedex_description = "While its burning body is already dangerous on its own, this excessively hostile Pokémon also has large and very sharp fangs."
+egg_groups = Array[String](["Bug"])
+generation = 8
+growth_rate = "Medium"
+base_exp = 184.0
+hatch_steps = 5120
+health_points = 100
+attack = 115
+defense = 65
+special_attack = 90
+special_defense = 90
+speed = 65

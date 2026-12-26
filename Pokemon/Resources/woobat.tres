@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c51ebaqwo66pw"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_0my3e"]
+
+[resource]
+script = ExtResource("1_0my3e")
+types = Array[int]([10, 9])
+id = 527
+name = "Woobat"
+weight = 2.1
+height = 0.4
+abilities = Array[String](["UNAWARE", "KLUTZ"])
+hidden_abilities = Array[String](["SIMPLE"])
+catch_rate = 190.0
+specie_category = "Bat"
+pokedex_description = "Suction from its nostrils enables it to stick to cave walls during sleep. It leaves a heart-shaped mark behind."
+egg_groups = Array[String](["Field", "Flying"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 65.0
+hatch_steps = 3840
+health_points = 65
+attack = 45
+defense = 43
+special_attack = 55
+special_defense = 43
+speed = 72

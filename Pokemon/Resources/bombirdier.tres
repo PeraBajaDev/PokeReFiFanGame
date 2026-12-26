@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dwrla07s2gtve"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_or2j4"]
+
+[resource]
+script = ExtResource("1_or2j4")
+types = Array[int]([9, 15])
+id = 962
+name = "Bombirdier"
+weight = 42.9
+height = 1.5
+abilities = Array[String](["BIGPECKS", "KEENEYE"])
+hidden_abilities = Array[String](["ROCKYPAYLOAD"])
+catch_rate = 25.0
+specie_category = "Item Drop"
+pokedex_description = "It gathers things up in an apron made from shed feathers added to the Pokémon's chest feathers, then drops those things from high places for fun."
+egg_groups = Array[String](["Flying"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 243.0
+hatch_steps = 8960
+health_points = 70
+attack = 103
+defense = 85
+special_attack = 60
+special_defense = 85
+speed = 82

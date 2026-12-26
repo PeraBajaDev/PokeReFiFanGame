@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c5ml2pi7kur5h"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_lvwyu"]
+
+[resource]
+script = ExtResource("1_lvwyu")
+types = Array[int]([4, 13])
+id = 1013
+name = "Sinistcha"
+weight = 2.2
+height = 0.2
+abilities = Array[String](["HOSPITALITY"])
+hidden_abilities = Array[String](["HEATPROOF"])
+catch_rate = 60.0
+specie_category = "Matcha"
+pokedex_description = "It pretends to be tea, trying to fool people into drinking it so it can drain their life-force. Its ruse is generally unsuccessful."
+egg_groups = Array[String](["Mineral", "Amorphous"])
+generation = 9
+growth_rate = "Medium"
+base_exp = 178.0
+hatch_steps = 5120
+health_points = 71
+attack = 60
+defense = 106
+special_attack = 121
+special_defense = 80
+speed = 70

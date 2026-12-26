@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://dvuke3ntjql86"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_0vmb1"]
+
+[resource]
+script = ExtResource("1_0vmb1")
+types = Array[int]([0])
+id = 115
+name = "Kangaskhan"
+weight = 80.0
+height = 2.2
+abilities = Array[String](["EARLYBIRD", "SCRAPPY"])
+hidden_abilities = Array[String](["INNERFOCUS"])
+catch_rate = 45.0
+specie_category = "Parent"
+pokedex_description = "If you come across a young Kangaskhan playing by itself, never try to catch it. The baby's parent is sure to be in the area, and it will become violently enraged."
+egg_groups = Array[String](["Monster"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 172.0
+hatch_steps = 5120
+health_points = 105
+attack = 95
+defense = 80
+special_attack = 40
+special_defense = 80
+speed = 90

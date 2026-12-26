@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bo34u1oqraw7r"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_yrb2n"]
+
+[resource]
+script = ExtResource("1_yrb2n")
+types = Array[int]([2])
+id = 746
+name = "Wishiwashi"
+weight = 0.3
+height = 0.2
+abilities = Array[String](["SCHOOLING"])
+catch_rate = 60.0
+specie_category = "Small Fry"
+pokedex_description = "It's awfully weak and notably tasty, so everyone is always out to get it. As it happens, anyone trying to bully it receives a painful lesson."
+egg_groups = Array[String](["Water2"])
+generation = 7
+growth_rate = "Fast"
+base_exp = 61.0
+hatch_steps = 3840
+health_points = 45
+attack = 20
+defense = 20
+special_attack = 25
+special_defense = 25
+speed = 40

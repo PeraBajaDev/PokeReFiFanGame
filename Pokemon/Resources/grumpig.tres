@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://clitrpo58xfkk"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_yr4jk"]
+
+[resource]
+script = ExtResource("1_yr4jk")
+types = Array[int]([10])
+id = 326
+name = "Grumpig"
+weight = 71.5
+height = 0.9
+abilities = Array[String](["THICKFAT", "OWNTEMPO"])
+hidden_abilities = Array[String](["GLUTTONY"])
+catch_rate = 60.0
+specie_category = "Manipulate"
+pokedex_description = "It stores power in the black pearls on its forehead. When it uses psychic power, it performs an odd dance step. Its style of dancing became hugely popular overseas."
+egg_groups = Array[String](["Field"])
+generation = 3
+growth_rate = "Fast"
+base_exp = 165.0
+hatch_steps = 5120
+health_points = 80
+attack = 45
+defense = 65
+special_attack = 90
+special_defense = 110
+speed = 80

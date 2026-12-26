@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://b82454omxodtm"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_w1pkx"]
+
+[resource]
+script = ExtResource("1_w1pkx")
+types = Array[int]([4])
+id = 812
+name = "Rillaboom"
+weight = 90.0
+height = 2.1
+abilities = Array[String](["OVERGROW"])
+hidden_abilities = Array[String](["GRASSYSURGE"])
+catch_rate = 45.0
+specie_category = "Drummer"
+pokedex_description = "By drumming, it taps into the power of its special tree stump. The roots of the stump follow its direction in battle."
+egg_groups = Array[String](["Field", "Grass"])
+generation = 8
+growth_rate = "Parabolic"
+base_exp = 265.0
+hatch_steps = 5120
+health_points = 100
+attack = 125
+defense = 90
+special_attack = 60
+special_defense = 70
+speed = 85

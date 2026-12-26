@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://csjgjirngrfbs"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_7c5c4"]
+
+[resource]
+script = ExtResource("1_7c5c4")
+types = Array[int]([1])
+id = 136
+name = "Flareon"
+weight = 25.0
+height = 0.9
+abilities = Array[String](["FLASHFIRE"])
+hidden_abilities = Array[String](["GUTS"])
+catch_rate = 45.0
+specie_category = "Flame"
+pokedex_description = "Flareon's fluffy fur releases heat into the air so that its body does not get excessively hot. Its body temperature can rise to a maximum of 1,650 degrees F."
+egg_groups = Array[String](["Field"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 184.0
+hatch_steps = 8960
+health_points = 65
+attack = 130
+defense = 60
+special_attack = 95
+special_defense = 110
+speed = 65

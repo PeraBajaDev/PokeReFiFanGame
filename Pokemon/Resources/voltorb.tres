@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cog12bp10a0ld"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_t3lw5"]
+
+[resource]
+script = ExtResource("1_t3lw5")
+types = Array[int]([3])
+id = 100
+name = "Voltorb"
+weight = 10.4
+height = 0.5
+abilities = Array[String](["SOUNDPROOF", "STATIC"])
+hidden_abilities = Array[String](["AFTERMATH"])
+catch_rate = 190.0
+specie_category = "Ball"
+pokedex_description = "It bears an uncanny and unexplained resemblance to a Poké Ball. Because it explodes at the slightest shock, even veteran trainers treat it with caution."
+egg_groups = Array[String](["Mineral"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 66.0
+hatch_steps = 5120
+health_points = 40
+attack = 30
+defense = 50
+special_attack = 55
+special_defense = 55
+speed = 100

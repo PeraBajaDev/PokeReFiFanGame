@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c3gy27eqr13w0"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ckxer"]
+
+[resource]
+script = ExtResource("1_ckxer")
+types = Array[int]([4, 7])
+id = 2
+name = "Ivysaur"
+weight = 13.0
+height = 1.0
+abilities = Array[String](["OVERGROW"])
+hidden_abilities = Array[String](["CHLOROPHYLL"])
+catch_rate = 45.0
+specie_category = "Seed"
+pokedex_description = "To support its bulb, Ivysaur's legs grow sturdy. If it spends more time lying in the sunlight, the bud will soon bloom into a large flower."
+egg_groups = Array[String](["Monster", "Grass"])
+generation = 1
+growth_rate = "Parabolic"
+base_exp = 142.0
+hatch_steps = 5120
+health_points = 60
+attack = 62
+defense = 63
+special_attack = 80
+special_defense = 80
+speed = 60

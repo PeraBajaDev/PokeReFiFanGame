@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://b4qx6c3dmmf0o"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_mfcui"]
+
+[resource]
+script = ExtResource("1_mfcui")
+types = Array[int]([8, 4])
+id = 949
+name = "Toedscruel"
+weight = 58.0
+height = 1.9
+abilities = Array[String](["MYCELIUMMIGHT"])
+catch_rate = 90.0
+specie_category = "Woodear"
+pokedex_description = "These Pokémon gather into groups and form colonies deep within forests. They absolutely hate it when strangers approach."
+egg_groups = Array[String](["Grass"])
+generation = 9
+growth_rate = "Parabolic"
+base_exp = 180.0
+hatch_steps = 5120
+health_points = 80
+attack = 70
+defense = 65
+special_attack = 80
+special_defense = 120
+speed = 100

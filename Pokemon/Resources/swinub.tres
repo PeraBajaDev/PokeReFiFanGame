@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://btswn1cmmyx66"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_80q1l"]
+
+[resource]
+script = ExtResource("1_80q1l")
+types = Array[int]([5, 8])
+id = 220
+name = "Swinub"
+weight = 6.5
+height = 0.4
+abilities = Array[String](["OBLIVIOUS", "SNOWCLOAK"])
+hidden_abilities = Array[String](["THICKFAT"])
+catch_rate = 225.0
+specie_category = "Pig"
+pokedex_description = "It roots for food by rubbing its snout against the ground. Its favorite food is a mushroom that grows under dried grass. It occasionally roots out hot springs."
+egg_groups = Array[String](["Field"])
+generation = 2
+growth_rate = "Slow"
+base_exp = 50.0
+hatch_steps = 5120
+health_points = 50
+attack = 50
+defense = 40
+special_attack = 30
+special_defense = 30
+speed = 50

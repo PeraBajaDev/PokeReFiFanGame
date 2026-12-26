@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://4uuu38ccr672"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_0lrqm"]
+
+[resource]
+script = ExtResource("1_0lrqm")
+types = Array[int]([15])
+id = 509
+name = "Purrloin"
+weight = 10.1
+height = 0.4
+abilities = Array[String](["LIMBER", "UNBURDEN"])
+hidden_abilities = Array[String](["PRANKSTER"])
+catch_rate = 255.0
+specie_category = "Devious"
+pokedex_description = "Its cute act is a ruse. When victims let down their guard, they find their items taken. It attacks with sharp claws."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 56.0
+hatch_steps = 5120
+health_points = 41
+attack = 50
+defense = 37
+special_attack = 50
+special_defense = 37
+speed = 66

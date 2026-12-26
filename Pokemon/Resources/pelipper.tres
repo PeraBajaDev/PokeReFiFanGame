@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://d052hk83bk6cd"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_6mtwa"]
+
+[resource]
+script = ExtResource("1_6mtwa")
+types = Array[int]([2, 9])
+id = 279
+name = "Pelipper"
+weight = 28.0
+height = 1.2
+abilities = Array[String](["KEENEYE", "DRIZZLE"])
+hidden_abilities = Array[String](["RAINDISH"])
+catch_rate = 45.0
+specie_category = "Water Bird"
+pokedex_description = "It skims the tops of waves as it flies. When it spots prey, it uses its large beak to scoop up the victim with water. It protects its eggs in its beak."
+egg_groups = Array[String](["Water1", "Flying"])
+generation = 3
+growth_rate = "Medium"
+base_exp = 154.0
+hatch_steps = 5120
+health_points = 60
+attack = 50
+defense = 100
+special_attack = 95
+special_defense = 70
+speed = 65

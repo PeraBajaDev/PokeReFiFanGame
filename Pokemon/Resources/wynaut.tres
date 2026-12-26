@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://b8wbo73abgoag"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_fn7qq"]
+
+[resource]
+script = ExtResource("1_fn7qq")
+types = Array[int]([10])
+id = 360
+name = "Wynaut"
+weight = 14.0
+height = 0.6
+abilities = Array[String](["SHADOWTAG"])
+hidden_abilities = Array[String](["TELEPATHY"])
+catch_rate = 125.0
+specie_category = "Bright"
+pokedex_description = "A Wynaut loves to eat sweet fruits. It cleverly picks fruits using its earlike arms. They gather in fruit gardens, drawn by the fragrance."
+egg_groups = Array[String](["Undiscovered"])
+generation = 3
+growth_rate = "Medium"
+base_exp = 52.0
+hatch_steps = 5120
+health_points = 95
+attack = 23
+defense = 48
+special_attack = 23
+special_defense = 48
+speed = 23

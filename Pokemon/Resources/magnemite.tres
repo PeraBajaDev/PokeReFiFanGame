@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://ctck0qgjugug7"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_13jdt"]
+
+[resource]
+script = ExtResource("1_13jdt")
+types = Array[int]([3, 16])
+id = 81
+name = "Magnemite"
+weight = 6.0
+height = 0.3
+abilities = Array[String](["MAGNETPULL", "STURDY"])
+hidden_abilities = Array[String](["ANALYTIC"])
+catch_rate = 190.0
+specie_category = "Magnet"
+pokedex_description = "The units at its sides are extremely powerful magnets. They generate enough magnetism to draw in iron objects from over 300 feet away."
+egg_groups = Array[String](["Mineral"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 65.0
+hatch_steps = 5120
+health_points = 25
+attack = 35
+defense = 70
+special_attack = 95
+special_defense = 55
+speed = 45

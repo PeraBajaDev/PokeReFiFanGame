@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c1trm1woqqant"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_kk2kk"]
+
+[resource]
+script = ExtResource("1_kk2kk")
+types = Array[int]([1])
+id = 631
+name = "Heatmor"
+weight = 58.0
+height = 1.4
+abilities = Array[String](["GLUTTONY", "FLASHFIRE"])
+hidden_abilities = Array[String](["WHITESMOKE"])
+catch_rate = 90.0
+specie_category = "Anteater"
+pokedex_description = "Using their very hot, flame-covered tongues, they burn through Durant's steel bodies and consume their insides."
+egg_groups = Array[String](["Field"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 169.0
+hatch_steps = 5120
+health_points = 85
+attack = 97
+defense = 66
+special_attack = 105
+special_defense = 66
+speed = 65

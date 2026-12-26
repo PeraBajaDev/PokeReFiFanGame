@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://eme8gvgao83e"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_thepy"]
+
+[resource]
+script = ExtResource("1_thepy")
+types = Array[int]([0])
+id = 819
+name = "Skwovet"
+weight = 2.5
+height = 0.3
+abilities = Array[String](["CHEEKPOUCH"])
+hidden_abilities = Array[String](["GLUTTONY"])
+catch_rate = 255.0
+specie_category = "Cheeky"
+pokedex_description = "It eats berries nonstop—a habit that has made it more resilient than it looks. It'll show up on farms, searching for yet more berries."
+egg_groups = Array[String](["Field"])
+generation = 8
+growth_rate = "Medium"
+base_exp = 55.0
+hatch_steps = 5120
+health_points = 70
+attack = 55
+defense = 55
+special_attack = 35
+special_defense = 35
+speed = 25

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://7wr6qso85h5m"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_cairo"]
+
+[resource]
+script = ExtResource("1_cairo")
+types = Array[int]([0, 9])
+id = 661
+name = "Fletchling"
+weight = 1.7
+height = 0.3
+abilities = Array[String](["BIGPECKS"])
+hidden_abilities = Array[String](["GALEWINGS"])
+catch_rate = 255.0
+specie_category = "Tiny Robin"
+pokedex_description = "These friendly Pokémon send signals to one another with beautiful chirps and tail-feather movements."
+egg_groups = Array[String](["Flying"])
+generation = 6
+growth_rate = "Parabolic"
+base_exp = 56.0
+hatch_steps = 3840
+health_points = 45
+attack = 50
+defense = 43
+special_attack = 40
+special_defense = 38
+speed = 62

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://beto22bs7xaud"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_g0hac"]
+
+[resource]
+script = ExtResource("1_g0hac")
+types = Array[int]([10])
+id = 433
+name = "Chingling"
+weight = 0.6
+height = 0.2
+abilities = Array[String](["LEVITATE"])
+catch_rate = 120.0
+specie_category = "Bell"
+pokedex_description = "It emits cries by agitating an orb at the back of its throat. It moves with flouncing hops."
+egg_groups = Array[String](["Undiscovered"])
+generation = 4
+growth_rate = "Fast"
+base_exp = 57.0
+hatch_steps = 6400
+health_points = 45
+attack = 30
+defense = 50
+special_attack = 65
+special_defense = 50
+speed = 45

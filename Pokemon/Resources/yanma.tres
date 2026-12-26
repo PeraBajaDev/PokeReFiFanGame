@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cifxnleks8leq"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_5d7cm"]
+
+[resource]
+script = ExtResource("1_5d7cm")
+types = Array[int]([11, 9])
+id = 193
+name = "Yanma"
+weight = 38.0
+height = 1.2
+abilities = Array[String](["SPEEDBOOST", "COMPOUNDEYES"])
+hidden_abilities = Array[String](["FRISK"])
+catch_rate = 75.0
+specie_category = "Clear Wing"
+pokedex_description = "It can see 360 degrees without moving its eyes. It is a great flier capable of making sudden stops and turning midair to quickly chase down targeted prey."
+egg_groups = Array[String](["Bug"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 78.0
+hatch_steps = 5120
+health_points = 65
+attack = 65
+defense = 45
+special_attack = 75
+special_defense = 45
+speed = 95

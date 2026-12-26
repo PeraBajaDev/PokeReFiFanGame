@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://peuymfe73ikj"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_m337v"]
+
+[resource]
+script = ExtResource("1_m337v")
+types = Array[int]([17])
+id = 682
+name = "Spritzee"
+weight = 0.5
+height = 0.2
+abilities = Array[String](["HEALER"])
+hidden_abilities = Array[String](["AROMAVEIL"])
+catch_rate = 200.0
+specie_category = "Perfume"
+pokedex_description = "It emits a scent that enraptures those who smell it. This fragrance changes depending on what it has eaten."
+egg_groups = Array[String](["Fairy"])
+generation = 6
+growth_rate = "Medium"
+base_exp = 68.0
+hatch_steps = 5120
+health_points = 78
+attack = 52
+defense = 60
+special_attack = 63
+special_defense = 65
+speed = 23

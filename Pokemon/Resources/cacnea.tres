@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://nwefr0nr3v6s"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_6v64l"]
+
+[resource]
+script = ExtResource("1_6v64l")
+types = Array[int]([4])
+id = 331
+name = "Cacnea"
+weight = 51.3
+height = 0.4
+abilities = Array[String](["SANDVEIL"])
+hidden_abilities = Array[String](["WATERABSORB"])
+catch_rate = 190.0
+specie_category = "Cactus"
+pokedex_description = "Cacnea live in deserts with virtually no rainfall. It battles by swinging its thick, spiked arms. Once a year, a yellow flower blooms."
+egg_groups = Array[String](["Grass", "Humanlike"])
+generation = 3
+growth_rate = "Parabolic"
+base_exp = 67.0
+hatch_steps = 5120
+health_points = 50
+attack = 85
+defense = 40
+special_attack = 85
+special_defense = 40
+speed = 35

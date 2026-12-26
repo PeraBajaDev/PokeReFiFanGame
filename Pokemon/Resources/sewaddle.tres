@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://p75b615oxku0"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_tf6pl"]
+
+[resource]
+script = ExtResource("1_tf6pl")
+types = Array[int]([11, 4])
+id = 540
+name = "Sewaddle"
+weight = 2.5
+height = 0.3
+abilities = Array[String](["SWARM", "CHLOROPHYLL"])
+hidden_abilities = Array[String](["OVERCOAT"])
+catch_rate = 255.0
+specie_category = "Sewing"
+pokedex_description = "This Pokémon makes clothes for itself. It chews up leaves and sews them with sticky thread extruded from its mouth."
+egg_groups = Array[String](["Bug"])
+generation = 5
+growth_rate = "Parabolic"
+base_exp = 62.0
+hatch_steps = 3840
+health_points = 45
+attack = 53
+defense = 70
+special_attack = 40
+special_defense = 60
+speed = 42

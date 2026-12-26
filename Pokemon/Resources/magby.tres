@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://coc3egk0qgkhi"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_dmcj7"]
+
+[resource]
+script = ExtResource("1_dmcj7")
+types = Array[int]([1])
+id = 240
+name = "Magby"
+weight = 21.4
+height = 0.7
+abilities = Array[String](["FLAMEBODY"])
+hidden_abilities = Array[String](["VITALSPIRIT"])
+catch_rate = 45.0
+specie_category = "Live Coal"
+pokedex_description = "If a Magby is spouting yellow flames from its mouth, it is in good health. When it is fatigued, black smoke will be mixed in with the flames."
+egg_groups = Array[String](["Undiscovered"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 73.0
+hatch_steps = 6400
+health_points = 45
+attack = 75
+defense = 37
+special_attack = 70
+special_defense = 55
+speed = 83

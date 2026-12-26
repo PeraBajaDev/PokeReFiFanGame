@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://0i7wj8axly06"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_oc60g"]
+
+[resource]
+script = ExtResource("1_oc60g")
+types = Array[int]([6, 14])
+id = 1007
+name = "Koraidon"
+weight = 303.0
+height = 2.5
+abilities = Array[String](["ORICHALCUMPULSE"])
+catch_rate = 3.0
+specie_category = "Paradox"
+pokedex_description = "This seems to be the Winged King mentioned in an old expedition journal. It was said to have split the land with its bare fists."
+egg_groups = Array[String](["Undiscovered"])
+generation = 9
+growth_rate = "Slow"
+base_exp = 335.0
+hatch_steps = 12800
+health_points = 100
+attack = 135
+defense = 115
+special_attack = 85
+special_defense = 100
+speed = 135

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://d57kk78u42me"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ppkdv"]
+
+[resource]
+script = ExtResource("1_ppkdv")
+types = Array[int]([0])
+id = 162
+name = "Furret"
+weight = 32.5
+height = 1.8
+abilities = Array[String](["RUNAWAY", "KEENEYE"])
+hidden_abilities = Array[String](["FRISK"])
+catch_rate = 90.0
+specie_category = "Long Body"
+pokedex_description = "A Furret has a very slim build. When under attack, it can squirm through narrow spaces and get away. In spite of its short limbs, it is very nimble and fleet."
+egg_groups = Array[String](["Field"])
+generation = 2
+growth_rate = "Medium"
+base_exp = 145.0
+hatch_steps = 3840
+health_points = 85
+attack = 76
+defense = 64
+special_attack = 45
+special_defense = 55
+speed = 90

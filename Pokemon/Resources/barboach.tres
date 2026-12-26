@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://begny86fnnfb6"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_75pn5"]
+
+[resource]
+script = ExtResource("1_75pn5")
+types = Array[int]([2, 8])
+id = 339
+name = "Barboach"
+weight = 1.9
+height = 0.4
+abilities = Array[String](["OBLIVIOUS", "ANTICIPATION"])
+hidden_abilities = Array[String](["HYDRATION"])
+catch_rate = 190.0
+specie_category = "Whiskers"
+pokedex_description = "Its body is covered with a slimy film. The film acts as a barrier to prevent germs in muddy water from entering the Barboach's body."
+egg_groups = Array[String](["Water2"])
+generation = 3
+growth_rate = "Medium"
+base_exp = 58.0
+hatch_steps = 5120
+health_points = 50
+attack = 48
+defense = 43
+special_attack = 46
+special_defense = 41
+speed = 60

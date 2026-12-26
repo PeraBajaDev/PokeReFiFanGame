@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cdi7pnl3315sl"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_6tn1l"]
+
+[resource]
+script = ExtResource("1_6tn1l")
+types = Array[int]([7])
+id = 23
+name = "Ekans"
+weight = 6.9
+height = 2.0
+abilities = Array[String](["INTIMIDATE", "SHEDSKIN"])
+hidden_abilities = Array[String](["UNNERVE"])
+catch_rate = 255.0
+specie_category = "Snake"
+pokedex_description = "An Ekans curls itself up in a spiral while it rests. This position allows it to quickly respond to an enemy from any direction with a threat from its upraised head."
+egg_groups = Array[String](["Field", "Dragon"])
+generation = 1
+growth_rate = "Medium"
+base_exp = 58.0
+hatch_steps = 5120
+health_points = 35
+attack = 60
+defense = 44
+special_attack = 40
+special_defense = 54
+speed = 55

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://75ifonco2j4g"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_irktv"]
+
+[resource]
+script = ExtResource("1_irktv")
+types = Array[int]([0, 9])
+id = 931
+name = "Squawkabilly"
+weight = 2.4
+height = 0.6
+abilities = Array[String](["INTIMIDATE", "HUSTLE"])
+hidden_abilities = Array[String](["GUTS"])
+catch_rate = 190.0
+specie_category = "Parrot"
+pokedex_description = "These Pokémon prefer to live in cities. They form flocks based on the color of their feathers, and they fight over territory."
+egg_groups = Array[String](["Flying"])
+generation = 9
+growth_rate = "Erratic"
+base_exp = 146.0
+hatch_steps = 3840
+health_points = 82
+attack = 96
+defense = 51
+special_attack = 45
+special_defense = 51
+speed = 92

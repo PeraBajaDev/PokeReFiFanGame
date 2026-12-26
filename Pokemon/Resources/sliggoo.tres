@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://brcjvckos4x1w"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_ifnnh"]
+
+[resource]
+script = ExtResource("1_ifnnh")
+types = Array[int]([14])
+id = 705
+name = "Sliggoo"
+weight = 17.5
+height = 0.8
+abilities = Array[String](["SAPSIPPER", "HYDRATION"])
+hidden_abilities = Array[String](["GOOEY"])
+catch_rate = 45.0
+specie_category = "Soft Tissue"
+pokedex_description = "This Pokémon's mucous can dissolve anything. Toothless, it sprays mucous on its prey. Once they're nicely dissolved, it slurps them up."
+egg_groups = Array[String](["Dragon"])
+generation = 6
+growth_rate = "Slow"
+base_exp = 158.0
+hatch_steps = 10240
+health_points = 68
+attack = 75
+defense = 53
+special_attack = 83
+special_defense = 113
+speed = 60

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bol4g1j054ri8"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_luiw4"]
+
+[resource]
+script = ExtResource("1_luiw4")
+types = Array[int]([2])
+id = 846
+name = "Arrokuda"
+weight = 1.0
+height = 0.5
+abilities = Array[String](["SWIFTSWIM"])
+hidden_abilities = Array[String](["PROPELLERTAIL"])
+catch_rate = 255.0
+specie_category = "Rush"
+pokedex_description = "If it sees any movement around it, this Pokémon charges for it straightaway, leading with its sharply pointed jaw. It's very proud of that jaw."
+egg_groups = Array[String](["Water2"])
+generation = 8
+growth_rate = "Slow"
+base_exp = 56.0
+hatch_steps = 5120
+health_points = 41
+attack = 63
+defense = 40
+special_attack = 40
+special_defense = 30
+speed = 66

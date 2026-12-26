@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://bs4ty7ppxk7mr"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_dcu24"]
+
+[resource]
+script = ExtResource("1_dcu24")
+types = Array[int]([4, 9])
+id = 723
+name = "Dartrix"
+weight = 16.0
+height = 0.7
+abilities = Array[String](["OVERGROW"])
+hidden_abilities = Array[String](["LONGREACH"])
+catch_rate = 45.0
+specie_category = "Blade Quill"
+pokedex_description = "A bit of a dandy, it spends its free time preening its wings. Its preoccupation with any dirt on its plumage can leave it unable to battle."
+egg_groups = Array[String](["Flying"])
+generation = 7
+growth_rate = "Parabolic"
+base_exp = 147.0
+hatch_steps = 3840
+health_points = 78
+attack = 75
+defense = 75
+special_attack = 70
+special_defense = 70
+speed = 52

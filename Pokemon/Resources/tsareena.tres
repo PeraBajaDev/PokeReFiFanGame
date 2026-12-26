@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://b5pb43wfd6lsj"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_51as8"]
+
+[resource]
+script = ExtResource("1_51as8")
+types = Array[int]([4])
+id = 763
+name = "Tsareena"
+weight = 21.4
+height = 1.2
+abilities = Array[String](["LEAFGUARD", "QUEENLYMAJESTY"])
+hidden_abilities = Array[String](["SWEETVEIL"])
+catch_rate = 45.0
+specie_category = "Fruit"
+pokedex_description = "A Pokémon with an aggressive personality and a mastery of kicking, it cackles every time it kicks an opponent."
+egg_groups = Array[String](["Grass"])
+generation = 7
+growth_rate = "Parabolic"
+base_exp = 255.0
+hatch_steps = 5120
+health_points = 72
+attack = 120
+defense = 98
+special_attack = 50
+special_defense = 98
+speed = 72

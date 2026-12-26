@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://v1wf2seov5mg"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_uxnfe"]
+
+[resource]
+script = ExtResource("1_uxnfe")
+types = Array[int]([5])
+id = 615
+name = "Cryogonal"
+weight = 148.0
+height = 1.1
+abilities = Array[String](["LEVITATE"])
+catch_rate = 25.0
+specie_category = "Crystallizing"
+pokedex_description = "They are born in snow clouds. They use chains made of ice crystals to capture prey."
+egg_groups = Array[String](["Mineral"])
+generation = 5
+growth_rate = "Medium"
+base_exp = 180.0
+hatch_steps = 6400
+health_points = 80
+attack = 50
+defense = 50
+special_attack = 95
+special_defense = 135
+speed = 105

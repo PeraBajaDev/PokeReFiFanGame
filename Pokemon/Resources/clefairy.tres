@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://cposujwr6txqu"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_7ed3l"]
+
+[resource]
+script = ExtResource("1_7ed3l")
+types = Array[int]([17])
+id = 35
+name = "Clefairy"
+weight = 7.5
+height = 0.6
+abilities = Array[String](["CUTECHARM", "MAGICGUARD"])
+hidden_abilities = Array[String](["FRIENDGUARD"])
+catch_rate = 150.0
+specie_category = "Fairy"
+pokedex_description = "On every night of a full moon, they come out to play. When dawn arrives, the tired Clefairy go to sleep nestled up against each other in deep and quiet mountains."
+egg_groups = Array[String](["Fairy"])
+generation = 1
+growth_rate = "Fast"
+base_exp = 113.0
+hatch_steps = 2560
+health_points = 70
+attack = 45
+defense = 48
+special_attack = 60
+special_defense = 65
+speed = 35

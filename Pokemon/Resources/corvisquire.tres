@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="PokemonResource" format=3 uid="uid://c4i04f7gux6rg"]
+
+[ext_resource type="Script" uid="uid://jwv5a1145keh" path="res://Pokemon/Scripts/pokemon_resource.gd" id="1_io37v"]
+
+[resource]
+script = ExtResource("1_io37v")
+types = Array[int]([9])
+id = 822
+name = "Corvisquire"
+weight = 16.0
+height = 0.8
+abilities = Array[String](["KEENEYE", "UNNERVE"])
+hidden_abilities = Array[String](["BIGPECKS"])
+catch_rate = 120.0
+specie_category = "Raven"
+pokedex_description = "Smart enough to use tools in battle, these Pokémon have been seen picking up rocks and flinging them or using ropes to wrap up enemies."
+egg_groups = Array[String](["Flying"])
+generation = 8
+growth_rate = "Parabolic"
+base_exp = 128.0
+hatch_steps = 3840
+health_points = 68
+attack = 67
+defense = 55
+special_attack = 43
+special_defense = 55
+speed = 77
